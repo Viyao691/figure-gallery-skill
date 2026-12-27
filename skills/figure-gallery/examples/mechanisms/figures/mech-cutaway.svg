@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Layers beneath a forest plot</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Layers beneath a forest plot</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">A cut corner exposes the depth and order of three subsurface layers.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Vertical thicknesses are proportional to depth. Horizontal distances are schematic.</text>
+<path d="M73.00,214.00L247.00,123.00L676.00,123.00L676.00,205.00L549.00,205.00L475.00,251.00L73.00,251.00Z" stroke="#173247" stroke-width="1.00" fill="#a4ccb0" opacity="1.000" stroke-linejoin="round"/>
+<path d="M676.00,205.00L549.00,205.00L549.00,245.00L676.00,245.00Z" stroke="#173247" stroke-width="1.00" fill="#fae7db" opacity="1.000" stroke-linejoin="round"/>
+<path d="M549.00,205.00L475.00,251.00L475.00,291.00L549.00,245.00Z" stroke="#173247" stroke-width="1.00" fill="#fae7db" opacity="1.000" stroke-linejoin="round"/>
+<path d="M549.00,205.00L475.00,251.00L475.00,291.00L549.00,245.00Z" stroke="none" stroke-width="1.00" fill="#173247" opacity="0.180" stroke-linejoin="round"/>
+<path d="M475.00,251.00L73.00,251.00L73.00,291.00L475.00,291.00Z" stroke="#173247" stroke-width="1.00" fill="#fae7db" opacity="1.000" stroke-linejoin="round"/>
+<text x="275.00" y="276.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Sand   4 m</text>
+<path d="M676.00,245.00L549.00,245.00L549.00,325.00L676.00,325.00Z" stroke="#173247" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M549.00,245.00L475.00,291.00L475.00,371.00L549.00,325.00Z" stroke="#173247" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M549.00,245.00L475.00,291.00L475.00,371.00L549.00,325.00Z" stroke="none" stroke-width="1.00" fill="#173247" opacity="0.180" stroke-linejoin="round"/>
+<path d="M475.00,291.00L73.00,291.00L73.00,371.00L475.00,371.00Z" stroke="#173247" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<text x="275.00" y="336.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Aquifer   8 m</text>
+<path d="M676.00,325.00L549.00,325.00L549.00,365.00L676.00,365.00Z" stroke="#173247" stroke-width="1.00" fill="#f0f5f7" opacity="1.000" stroke-linejoin="round"/>
+<path d="M549.00,325.00L475.00,371.00L475.00,411.00L549.00,365.00Z" stroke="#173247" stroke-width="1.00" fill="#f0f5f7" opacity="1.000" stroke-linejoin="round"/>
+<path d="M549.00,325.00L475.00,371.00L475.00,411.00L549.00,365.00Z" stroke="none" stroke-width="1.00" fill="#173247" opacity="0.180" stroke-linejoin="round"/>
+<path d="M475.00,371.00L73.00,371.00L73.00,411.00L475.00,411.00Z" stroke="#173247" stroke-width="1.00" fill="#f0f5f7" opacity="1.000" stroke-linejoin="round"/>
+<text x="275.00" y="396.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Clay   4 m</text>
+<path d="M205.00,214.00L205.00,170.60" stroke="#496375" stroke-width="3.65" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M193.22,175.56L205.00,152.00L216.78,175.56Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M191.64,186.10L205.00,162.54L218.36,186.10Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M190.06,196.64L205.00,173.08L219.94,196.64Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M287.00,191.00L287.00,147.60" stroke="#496375" stroke-width="3.65" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M275.22,152.56L287.00,129.00L298.78,152.56Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M273.64,163.10L287.00,139.54L300.36,163.10Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M272.06,173.64L287.00,150.08L301.94,173.64Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M398.00,215.00L398.00,171.60" stroke="#496375" stroke-width="3.65" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M386.22,176.56L398.00,153.00L409.78,176.56Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M384.64,187.10L398.00,163.54L411.36,187.10Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M383.06,197.64L398.00,174.08L412.94,197.64Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M430.00,173.00L430.00,129.60" stroke="#496375" stroke-width="3.65" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M418.22,134.56L430.00,111.00L441.78,134.56Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M416.64,145.10L430.00,121.54L443.36,145.10Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M415.06,155.64L430.00,132.08L444.94,155.64Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M708.00,205.00L708.00,365.00" stroke="#173247" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M697.00,205.00L719.00,205.00" stroke="#173247" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M697.00,365.00L719.00,365.00" stroke="#173247" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="722.00" y="290.00" text-anchor="start" fill="#173247" font-size="15" font-weight="400">16 m</text>
+</svg>

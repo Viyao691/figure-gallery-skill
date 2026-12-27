@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Tread wear survey</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Tread wear survey</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Measure across the tread from left to right with depth positive downward</text>
+  <text x="65" y="152" font-size="19" text-anchor="start" fill="#152f43" font-weight="bold">Sampling line</text>
+  <rect x="125" y="208" width="240" height="57" fill="#d7e3e3" stroke="#475f72" />
+  <polyline points="125.00,208.00 165.00,164.00 405.00,164.00 365.00,208.00 125.00,208.00" fill="#eef6f6" stroke="#475f72" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="85" y="265" width="240" height="57" fill="#d7e3e3" stroke="#475f72" />
+  <polyline points="85.00,265.00 125.00,221.00 365.00,221.00 325.00,265.00 85.00,265.00" fill="#eef6f6" stroke="#475f72" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="45" y="322" width="240" height="57" fill="#d7e3e3" stroke="#475f72" />
+  <polyline points="45.00,322.00 85.00,278.00 325.00,278.00 285.00,322.00 45.00,322.00" fill="#eef6f6" stroke="#475f72" stroke-width="1.5" stroke-linejoin="round" />
+  <line x1="111" y1="244" x2="335.0" y2="244.0" stroke="#bc530f" stroke-width="3" />
+  <polyline points="332.14,249.11 343.00,244.00 332.14,238.89" fill="#bc530f" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="113" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="136" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="159" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="182" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="205" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="228" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="251" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="274" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="297" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="320" cy="244" r="4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <text x="456" y="152" font-size="19" text-anchor="start" fill="#152f43" font-weight="bold">Depth (mm)</text>
+  <text x="444" y="218" font-size="16" text-anchor="end" fill="#152f43">0</text>
+  <line x1="458.0" y1="212" x2="750.0" y2="212" stroke="#475f72" stroke-width="1.3" />
+  <text x="444" y="268" font-size="16" text-anchor="end" fill="#152f43">5</text>
+  <line x1="458.0" y1="262" x2="750.0" y2="262" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="444" y="318" font-size="16" text-anchor="end" fill="#152f43">10</text>
+  <line x1="458.0" y1="312" x2="750.0" y2="312" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="444" y="368" font-size="16" text-anchor="end" fill="#152f43">15</text>
+  <line x1="458.0" y1="362" x2="750.0" y2="362" stroke="#d8e3e8" stroke-width="1.3" />
+  <polyline points="458.00,212.00 472.60,222.00 487.20,232.00 501.80,262.00 516.40,272.00 531.00,302.00 545.60,352.00 560.20,342.00 574.80,322.00 589.40,272.00 604.00,252.00 618.60,262.00 633.20,292.00 647.80,312.00 662.40,332.00 677.00,302.00 691.60,272.00 706.20,242.00 720.80,222.00 735.40,222.00 750.00,212.00" fill="#ffebce" stroke="#bc530f" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="458.0" cy="212" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="472.6" cy="222" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="487.2" cy="232" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="501.8" cy="262" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="516.4" cy="272" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="531.0" cy="302" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="545.6" cy="352" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="560.2" cy="342" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="574.8" cy="322" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="589.4" cy="272" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="604.0" cy="252" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="618.6" cy="262" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="633.2" cy="292" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="647.8" cy="312" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="662.4" cy="332" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="677.0" cy="302" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="691.6" cy="272" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="706.2" cy="242" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="720.8" cy="222" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="735.4" cy="222" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="750.0" cy="212" r="4.2" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <text x="458.0" y="397" font-size="16" text-anchor="middle" fill="#152f43">0</text>
+  <text x="531.0" y="397" font-size="16" text-anchor="middle" fill="#152f43">25</text>
+  <text x="604.0" y="397" font-size="16" text-anchor="middle" fill="#152f43">50</text>
+  <text x="677.0" y="397" font-size="16" text-anchor="middle" fill="#152f43">75</text>
+  <text x="750.0" y="397" font-size="16" text-anchor="middle" fill="#152f43">100</text>
+  <text x="600" y="436" font-size="18" text-anchor="middle" fill="#152f43">Position across tread (cm)</text>
+</svg>

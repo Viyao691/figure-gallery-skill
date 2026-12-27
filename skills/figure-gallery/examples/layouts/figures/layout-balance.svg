@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Daily water balance</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Daily water balance</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">All flows refer to the same reservoir and one day</text>
+  <polyline points="190.00,271.00 254.00,393.00 551.00,393.00 618.00,271.00" fill="#c3e1ee" stroke="#866046" stroke-width="6" stroke-linejoin="round" />
+  <line x1="195" y1="271" x2="612" y2="271" stroke="#235899" stroke-width="3" />
+  <text x="401" y="316" font-size="20" text-anchor="middle" fill="#152f43" font-weight="bold">Storage change</text>
+  <text x="401" y="356" font-size="24" text-anchor="middle" fill="#235899" font-weight="bold">+8 ML / day</text>
+  <line x1="62" y1="251" x2="211.0" y2="251.0" stroke="#235899" stroke-width="4" />
+  <polyline points="208.14,256.11 219.00,251.00 208.14,245.89" fill="#235899" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="128" y="192" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">Inflow</text>
+  <text x="128" y="218" font-size="17" text-anchor="middle" fill="#152f43">18 ML / day</text>
+  <line x1="293" y1="177" x2="293.0" y2="248.0" stroke="#235899" stroke-width="4" />
+  <polyline points="287.89,245.14 293.00,256.00 298.11,245.14" fill="#235899" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="293" y="124" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">Rain</text>
+  <text x="293" y="150" font-size="17" text-anchor="middle" fill="#152f43">7 ML / day</text>
+  <line x1="558" y1="336" x2="744.0" y2="336.0" stroke="#bc530f" stroke-width="4" />
+  <polyline points="741.14,341.11 752.00,336.00 741.14,330.89" fill="#bc530f" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="672" y="378" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">Release</text>
+  <text x="672" y="404" font-size="17" text-anchor="middle" fill="#152f43">13 ML / day</text>
+  <line x1="503" y1="254" x2="503.0" y2="185.0" stroke="#bc530f" stroke-width="4" />
+  <polyline points="508.11,187.86 503.00,177.00 497.89,187.86" fill="#bc530f" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="503" y="124" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">Evaporation</text>
+  <text x="503" y="150" font-size="17" text-anchor="middle" fill="#152f43">4 ML / day</text>
+</svg>

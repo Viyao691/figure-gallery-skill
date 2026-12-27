@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Reporting and collaboration</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Reporting and collaboration</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The same project runs a field programme and an analysis programme.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Solid arrows show reporting structure. The dashed bridge marks peer collaboration.</text>
+<path d="M400.00,157.00L400.00,188.00L221.00,188.00L221.00,219.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M225.80,209.00L221.00,219.00L216.20,209.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M400.00,157.00L400.00,188.00L579.00,188.00L579.00,219.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M583.80,209.00L579.00,219.00L574.20,209.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M221.00,265.00L221.00,296.00L121.00,296.00L121.00,349.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M125.80,339.00L121.00,349.00L116.20,339.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M221.00,265.00L221.00,296.00L300.00,296.00L300.00,349.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M304.80,339.00L300.00,349.00L295.20,339.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M579.00,265.00L579.00,296.00L500.00,296.00L500.00,349.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M504.80,339.00L500.00,349.00L495.20,339.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M579.00,265.00L579.00,296.00L679.00,296.00L679.00,349.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M683.80,339.00L679.00,349.00L674.20,339.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M300,394V427H500V394" stroke="#bd512d" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="325.00" y="112.00" width="150.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="400.00" y="139.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Office</text>
+<rect x="146.00" y="220.00" width="150.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="221.00" y="247.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Field team</text>
+<rect x="504.00" y="220.00" width="150.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="579.00" y="247.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Analysis</text>
+<rect x="46.00" y="350.00" width="150.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="121.00" y="377.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Monitoring</text>
+<rect x="225.00" y="350.00" width="150.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="300.00" y="377.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Sampling</text>
+<rect x="425.00" y="350.00" width="150.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="500.00" y="377.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Quality</text>
+<rect x="604.00" y="350.00" width="150.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="679.00" y="377.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Forecasting</text>
+</svg>

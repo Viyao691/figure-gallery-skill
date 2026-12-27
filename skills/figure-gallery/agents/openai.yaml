@@ -1,0 +1,4 @@
+interface:
+  display_name: "绘图例馆 · Figure Gallery"
+  short_description: "按研究问题选图，比较画法，交接可编辑的绘图源码、示例数据和偏好"
+  default_prompt: "用 $figure-gallery 根据我的研究问题和数据找三种合适的画法，给我看参考图，再用选定的方案绘制。"

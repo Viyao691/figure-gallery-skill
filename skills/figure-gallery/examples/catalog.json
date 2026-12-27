@@ -1,0 +1,162 @@
+[
+  {
+    "id": "forecast",
+    "title": "观测序列与双层预测区间",
+    "kind": "折线图",
+    "tags": [
+      "时间序列",
+      "趋势预测",
+      "不确定性",
+      "置信带",
+      "电力需求",
+      "forecast",
+      "prediction interval",
+      "time series"
+    ],
+    "description": "分界线左侧是实际观测，右侧是预测中位数与两层预测区间。替换数据后核对预报起点、时间单位和区间嵌套关系。",
+    "image": "figures/forecast.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "forecast"
+  },
+  {
+    "id": "intervals",
+    "title": "分组差值与置信区间",
+    "kind": "区间点图",
+    "tags": [
+      "森林图",
+      "方案比较",
+      "误差棒",
+      "不确定性",
+      "零线",
+      "组间差异",
+      "forest plot",
+      "confidence interval",
+      "difference"
+    ],
+    "description": "横向展示各组相对基线的变化及其 95% 置信区间。先明确相减方向，再查看哪些组的区间跨零。",
+    "image": "figures/intervals.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "intervals"
+  },
+  {
+    "id": "sensitivity",
+    "title": "投入变化对成本的影响",
+    "kind": "龙卷风图",
+    "tags": [
+      "敏感性分析",
+      "参数扰动",
+      "影响程度",
+      "决策",
+      "tornado",
+      "sensitivity analysis"
+    ],
+    "description": "逐个参数上下浮动 10%，按两种结果的差距排序。图中颜色跟随输入的扰动方向，同侧变化应改用并列条。",
+    "image": "figures/sensitivity.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "sensitivity"
+  },
+  {
+    "id": "residuals",
+    "title": "逐日预测残差与零线",
+    "kind": "残差图",
+    "tags": [
+      "预测误差",
+      "拟合",
+      "诊断",
+      "模型验证",
+      "残差分析",
+      "residuals",
+      "validation"
+    ],
+    "description": "按原始日期顺序保留正负残差，核查连续高估、低估和异常日。残差定义为观测值减去预测值。",
+    "image": "figures/residuals.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "residuals"
+  },
+  {
+    "id": "heatmap",
+    "title": "每周分时占用率矩阵",
+    "kind": "热图",
+    "tags": [
+      "热力图",
+      "时段",
+      "矩阵",
+      "占用率",
+      "heatmap",
+      "matrix",
+      "occupancy"
+    ],
+    "description": "用相同的百分比色阶比较各时段与星期，格内数字便于核对。替换数据时核实分母，把缺测值与零值分开。",
+    "image": "figures/heatmap.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "heatmap"
+  },
+  {
+    "id": "workflow",
+    "title": "滚动验证与独立留出流程",
+    "kind": "流程图",
+    "tags": [
+      "研究流程",
+      "模型验证",
+      "时间切分",
+      "训练集",
+      "测试集",
+      "交叉验证",
+      "workflow",
+      "rolling origin",
+      "holdout"
+    ],
+    "description": "用时间轴对齐每折的训练窗和验证窗，最后单列冻结方案后的留出检验。换数据时确保每次拟合仅使用过去的观测。",
+    "image": "figures/workflow.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "workflow"
+  },
+  {
+    "id": "scatter",
+    "title": "工作日与周末分组回归",
+    "kind": "散点图",
+    "tags": [
+      "相关分析",
+      "关联",
+      "比较",
+      "回归",
+      "用电量",
+      "温度",
+      "scatter",
+      "regression",
+      "correlation"
+    ],
+    "description": "用点形、线型和颜色区分两组观测及其线性拟合。趋势线限于各组横轴实际观测范围，相关关系不能直接解释为因果。",
+    "image": "figures/scatter.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "scatter"
+  },
+  {
+    "id": "distribution",
+    "title": "三种方案的等待时间分布",
+    "kind": "箱线图",
+    "tags": [
+      "分布比较",
+      "离散",
+      "四分位数",
+      "方案比较",
+      "样本量",
+      "收益差异",
+      "boxplot",
+      "distribution",
+      "raw observations"
+    ],
+    "description": "箱体是含端点法计算的四分位距，须线连到最小值、最大值，下方展示所有样本。适合比较中位数相近但尾部不同的方案。",
+    "image": "figures/distribution.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "distribution"
+  }
+]

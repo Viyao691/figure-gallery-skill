@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Risk of a repeat visit</title>
+  <desc>Intervals show 95% confidence limits. A risk ratio of 1 indicates equal risk. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Risk of a repeat visit</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Intervals show 95% confidence limits. A risk ratio of 1 indicates equal risk.</text>
+  <line x1="172" y1="133" x2="172" y2="418" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="172" y="439" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.25</text>
+  <line x1="300" y1="133" x2="300" y2="418" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="300" y="439" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.5</text>
+  <line x1="428" y1="133" x2="428" y2="418" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="428" y="439" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <line x1="556" y1="133" x2="556" y2="418" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="556" y="439" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">2</text>
+  <line x1="172" y1="418" x2="556" y2="418" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="364" y="465" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Risk ratio (log scale)</text>
+  <text x="52" y="111" text-anchor="start" fill="#163149" font-size="16" font-weight="600" font-family="Arial, Helvetica, sans-serif">Region</text>
+  <text x="673" y="111" text-anchor="middle" fill="#163149" font-size="16" font-weight="600" font-family="Arial, Helvetica, sans-serif">Estimate [95% CI]</text>
+  <line x1="428" y1="133" x2="428" y2="418" stroke="#486075" stroke-width="2" stroke-dasharray="5 4" />
+  <text x="52" y="162" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Coastal</text>
+  <text x="673" y="162" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.68 [0.49, 0.88]</text>
+  <line x1="296.269" y1="157" x2="404.394" y2="157" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="296.269" y1="152" x2="296.269" y2="162" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="404.394" y1="152" x2="404.394" y2="162" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <rect x="350.782" y="151" width="12" height="12" fill="#365cac" />
+  <text x="52" y="219" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Inland</text>
+  <text x="673" y="219" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.92 [0.78, 1.09]</text>
+  <line x1="382.118" y1="214" x2="443.914" y2="214" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="382.118" y1="209" x2="382.118" y2="219" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="443.914" y1="209" x2="443.914" y2="219" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <rect x="406.602" y="208" width="12" height="12" fill="#365cac" />
+  <text x="52" y="276" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Northern</text>
+  <text x="673" y="276" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">1.24 [0.86, 1.67]</text>
+  <line x1="400.148" y1="271" x2="522.701" y2="271" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="400.148" y1="266" x2="400.148" y2="276" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="522.701" y1="266" x2="522.701" y2="276" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <rect x="461.724" y="265" width="12" height="12" fill="#365cac" />
+  <text x="52" y="333" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Southern</text>
+  <text x="673" y="333" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.51 [0.36, 0.81]</text>
+  <line x1="239.337" y1="328" x2="389.087" y2="328" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="239.337" y1="323" x2="239.337" y2="333" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <line x1="389.087" y1="323" x2="389.087" y2="333" stroke="#365cac" stroke-width="2.2" stroke-dasharray="none" />
+  <rect x="297.657" y="322" width="12" height="12" fill="#365cac" />
+  <text x="52" y="390" text-anchor="start" fill="#163149" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif">Combined</text>
+  <text x="673" y="390" text-anchor="middle" fill="#163149" font-size="15" font-weight="700" font-family="Arial, Helvetica, sans-serif">0.84 [0.75, 0.97]</text>
+  <line x1="48" y1="357" x2="752" y2="357" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <polygon points="374.875,385 395.803,375 422.375,385 395.803,395" stroke="#00766e" stroke-width="1" stroke-linejoin="round" fill="#00766e" fill-opacity="1" />
+</svg>

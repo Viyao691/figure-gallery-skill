@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Losing a connector</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Losing a connector</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The second panel removes a single node and every link incident to it.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Colours identify connected components after each operation. The cross marks the lost node.</text>
+<text x="207.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Before    1 component</text>
+<path d="M75.00,238.00L156.00,189.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M156.00,189.00L130.00,338.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M130.00,338.00L75.00,238.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M156.00,189.00L219.00,265.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M130.00,338.00L219.00,265.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M219.00,265.00L299.00,201.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M219.00,265.00L274.00,367.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M299.00,201.00L348.00,297.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M348.00,297.00L274.00,367.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M299.00,201.00L274.00,367.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="75.00" cy="238.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="75.00" y="243.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="156.00" cy="189.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="156.00" y="194.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="130.00" cy="338.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="130.00" y="343.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="219.00" cy="265.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="219.00" y="270.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="299.00" cy="201.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="299.00" y="206.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<circle cx="348.00" cy="297.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="348.00" y="302.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">F</text>
+<circle cx="274.00" cy="367.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="274.00" y="372.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">G</text>
+<text x="584.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">After    2 components</text>
+<path d="M452.00,238.00L533.00,189.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M533.00,189.00L507.00,338.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M507.00,338.00L452.00,238.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M676.00,201.00L725.00,297.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M725.00,297.00L651.00,367.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M676.00,201.00L651.00,367.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="452.00" cy="238.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="452.00" y="243.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="533.00" cy="189.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="533.00" y="194.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="507.00" cy="338.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="507.00" y="343.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="596.00" cy="265.00" r="20" fill="#ffffff" stroke="#cfdee5" stroke-width="2"/>
+<text x="596.00" y="271.00" text-anchor="middle" fill="#bd512d" font-size="21" font-weight="400">×</text>
+<circle cx="676.00" cy="201.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="676.00" y="206.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<circle cx="725.00" cy="297.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="725.00" y="302.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">F</text>
+<circle cx="651.00" cy="367.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="651.00" y="372.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">G</text>
+</svg>

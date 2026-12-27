@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Morris screening of uncertain inputs</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Morris screening of uncertain inputs</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each point summarizes signed elementary effects across six trajectories.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Teal marks inputs above the chosen μ* threshold. Large σ signals variable effects.</text>
+<text x="91.00" y="129.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Standard deviation of elementary effects (σ)</text>
+<text x="91.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="228.50" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">2</text>
+<text x="366.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">4</text>
+<text x="503.50" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">6</text>
+<text x="641.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">8</text>
+<path d="M91.00,383.00L641.00,383.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="79.00" y="388.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">0</text>
+<path d="M91.00,325.75L641.00,325.75" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="79.00" y="330.75" text-anchor="end" fill="#496375" font-size="14" font-weight="400">2</text>
+<path d="M91.00,268.50L641.00,268.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="79.00" y="273.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">4</text>
+<path d="M91.00,211.25L641.00,211.25" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="79.00" y="216.25" text-anchor="end" fill="#496375" font-size="14" font-weight="400">6</text>
+<path d="M91.00,154.00L641.00,154.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="79.00" y="159.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">8</text>
+<path d="M91.00,154.00L91.00,383.00L641.00,383.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="366.00" y="436.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Mean absolute elementary effect (μ*)</text>
+<circle cx="583.71" cy="340.87" r="7" fill="#087b74" stroke="#ffffff" stroke-width="1"/>
+<text x="595.71" y="345.87" text-anchor="start" fill="#087b74" font-size="15" font-weight="700">Demand</text>
+<circle cx="526.42" cy="183.03" r="7" fill="#087b74" stroke="#ffffff" stroke-width="1"/>
+<text x="538.42" y="188.03" text-anchor="start" fill="#087b74" font-size="15" font-weight="700">Price</text>
+<circle cx="354.54" cy="260.99" r="7" fill="#087b74" stroke="#ffffff" stroke-width="1"/>
+<text x="366.54" y="265.99" text-anchor="start" fill="#087b74" font-size="15" font-weight="700">Delay</text>
+<circle cx="400.38" cy="359.05" r="7" fill="#087b74" stroke="#ffffff" stroke-width="1"/>
+<text x="412.38" y="364.05" text-anchor="start" fill="#087b74" font-size="15" font-weight="700">Yield</text>
+<circle cx="125.38" cy="361.45" r="7" fill="#496375" stroke="#ffffff" stroke-width="1"/>
+<text x="137.38" y="366.45" text-anchor="start" fill="#496375" font-size="15" font-weight="700">Setup</text>
+<circle cx="239.96" cy="316.69" r="7" fill="#496375" stroke="#ffffff" stroke-width="1"/>
+<text x="251.96" y="321.69" text-anchor="start" fill="#496375" font-size="15" font-weight="700">Supply</text>
+<circle cx="194.12" cy="367.32" r="7" fill="#496375" stroke="#ffffff" stroke-width="1"/>
+<text x="206.12" y="372.32" text-anchor="start" fill="#496375" font-size="15" font-weight="700">Capacity</text>
+<path d="M331.62,154.00L331.62,383.00" stroke="#bd512d" stroke-width="1.60" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="341.62" y="177.00" text-anchor="start" fill="#bd512d" font-size="15" font-weight="400">Screen</text>
+</svg>

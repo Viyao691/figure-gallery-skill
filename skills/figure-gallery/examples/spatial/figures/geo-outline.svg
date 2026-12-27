@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Shoreline movement</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Shoreline movement</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Two lake boundaries surveyed at the same water level</text>
+  <polyline points="75.80,385.85 151.85,428.10 185.65,343.60 58.90,326.70 75.80,385.85" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="151.85,428.10 278.60,411.20 312.40,318.25 185.65,343.60 151.85,428.10" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="278.60,411.20 422.25,436.55 413.80,343.60 312.40,318.25 278.60,411.20" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="422.25,436.55 498.30,402.75 523.65,309.80 413.80,343.60 422.25,436.55" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="58.90,326.70 185.65,343.60 168.75,225.30 84.25,199.95 58.90,326.70" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="185.65,343.60 312.40,318.25 270.15,199.95 168.75,225.30 185.65,343.60" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="312.40,318.25 413.80,343.60 396.90,250.65 270.15,199.95 312.40,318.25" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="413.80,343.60 523.65,309.80 540.55,216.85 396.90,250.65 413.80,343.60" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="84.25,199.95 168.75,225.30 194.10,123.90 126.50,140.80 84.25,199.95" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="168.75,225.30 270.15,199.95 303.95,149.25 194.10,123.90 168.75,225.30" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="270.15,199.95 396.90,250.65 396.90,115.45 303.95,149.25 270.15,199.95" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="396.90,250.65 540.55,216.85 498.30,157.70 396.90,115.45 396.90,250.65" fill="#edf3f4" stroke="#a5b9c2" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="75.80,284.45 118.05,250.65 134.95,199.95 185.65,183.05 227.90,199.95 287.05,157.70 363.10,174.60 380.00,208.40 439.15,199.95 498.30,267.55 456.05,301.35 464.50,360.50 388.45,368.95 363.10,411.20 295.50,402.75 270.15,360.50 194.10,326.70 160.30,335.15 126.50,309.80 75.80,284.45" fill="#f9e4c4" stroke="#bc530f" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5" />
+  <polyline points="109.60,276.00 143.40,259.10 168.75,216.85 185.65,208.40 219.45,233.75 261.70,208.40 303.95,199.95 396.90,259.10 430.70,250.65 456.05,267.55 430.70,301.35 422.25,326.70 363.10,343.60 329.30,385.85 303.95,377.40 287.05,335.15 219.45,292.90 177.20,301.35 134.95,284.45 109.60,276.00" fill="#b5d9ec" stroke="#235899" stroke-width="3" stroke-linejoin="round" />
+  <line x1="587" y1="205" x2="648" y2="205" stroke="#bc530f" stroke-width="3" stroke-dasharray="9 5" />
+  <text x="664" y="211" font-size="18" text-anchor="start" fill="#152f43">2000</text>
+  <line x1="587" y1="248" x2="648" y2="248" stroke="#235899" stroke-width="3" />
+  <text x="664" y="254" font-size="18" text-anchor="start" fill="#152f43">2020</text>
+  <line x1="60" y1="466" x2="144.5" y2="466" stroke="#152f43" stroke-width="3" />
+  <line x1="60" y1="460" x2="60" y2="469" stroke="#152f43" stroke-width="2" />
+  <line x1="144.5" y1="460" x2="144.5" y2="469" stroke="#152f43" stroke-width="2" />
+  <text x="158" y="472" font-size="17" text-anchor="start" fill="#152f43">10 km</text>
+  <text x="545" y="126" font-size="17" text-anchor="middle" fill="#152f43" font-weight="bold">N</text>
+  <polyline points="537.00,152.00 545.00,134.00 553.00,152.00 545.00,146.00 537.00,152.00" fill="#152f43" stroke="#152f43" stroke-width="1" stroke-linejoin="round" />
+</svg>

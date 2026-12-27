@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Which input shifts operating cost?</title>
+  <desc>Change one input at a time and keep all other inputs at their baseline values. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Which input shifts operating cost?</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Change one input at a time and keep all other inputs at their baseline values.</text>
+  <circle cx="322" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="335" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Demand</text>
+  <circle cx="467" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="480" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Supply</text>
+  <circle cx="612" cy="99" r="6" fill="#be530f" fill-opacity="1" />
+  <text x="625" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Distance</text>
+  <line x1="82" y1="425" x2="747" y2="425" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="430" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">100</text>
+  <line x1="82" y1="353.25" x2="747" y2="353.25" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="358.25" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">120</text>
+  <line x1="82" y1="281.5" x2="747" y2="281.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="286.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">140</text>
+  <line x1="82" y1="209.75" x2="747" y2="209.75" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="214.75" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">160</text>
+  <line x1="82" y1="138" x2="747" y2="138" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="143" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">180</text>
+  <text x="82" y="123" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Cost ($k)</text>
+  <text x="82" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">-20</text>
+  <text x="248.25" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">-10</text>
+  <text x="331.375" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">-5</text>
+  <text x="414.5" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <text x="497.625" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">5</text>
+  <text x="580.75" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">10</text>
+  <text x="747" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">20</text>
+  <line x1="82" y1="425" x2="747" y2="425" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="414.5" y="472" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Input change (%)</text>
+  <line x1="414.5" y1="425" x2="414.5" y2="138" stroke="#486075" stroke-width="1.4" stroke-dasharray="5 5" />
+  <polyline points="82,378.363 248.25,360.425 331.375,335.312 414.5,317.375 497.625,285.087 580.75,238.45 747,145.175" stroke="#00766e" stroke-width="2.5" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <circle cx="82" cy="378.363" r="5" fill="#00766e" fill-opacity="1" />
+  <circle cx="248.25" cy="360.425" r="5" fill="#00766e" fill-opacity="1" />
+  <circle cx="331.375" cy="335.312" r="5" fill="#00766e" fill-opacity="1" />
+  <circle cx="414.5" cy="317.375" r="5" fill="#00766e" fill-opacity="1" />
+  <circle cx="497.625" cy="285.087" r="5" fill="#00766e" fill-opacity="1" />
+  <circle cx="580.75" cy="238.45" r="5" fill="#00766e" fill-opacity="1" />
+  <circle cx="747" cy="145.175" r="5" fill="#00766e" fill-opacity="1" />
+  <polyline points="82,227.688 248.25,263.562 331.375,288.675 414.5,317.375 497.625,338.9 580.75,349.663 747,356.837" stroke="#365cac" stroke-width="2.5" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <circle cx="82" cy="227.688" r="5" fill="#365cac" fill-opacity="1" />
+  <circle cx="248.25" cy="263.562" r="5" fill="#365cac" fill-opacity="1" />
+  <circle cx="331.375" cy="288.675" r="5" fill="#365cac" fill-opacity="1" />
+  <circle cx="414.5" cy="317.375" r="5" fill="#365cac" fill-opacity="1" />
+  <circle cx="497.625" cy="338.9" r="5" fill="#365cac" fill-opacity="1" />
+  <circle cx="580.75" cy="349.663" r="5" fill="#365cac" fill-opacity="1" />
+  <circle cx="747" cy="356.837" r="5" fill="#365cac" fill-opacity="1" />
+  <polyline points="82,335.312 248.25,328.137 331.375,324.55 414.5,317.375 497.625,310.2 580.75,303.025 747,288.675" stroke="#be530f" stroke-width="2.5" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <circle cx="82" cy="335.312" r="5" fill="#be530f" fill-opacity="1" />
+  <circle cx="248.25" cy="328.137" r="5" fill="#be530f" fill-opacity="1" />
+  <circle cx="331.375" cy="324.55" r="5" fill="#be530f" fill-opacity="1" />
+  <circle cx="414.5" cy="317.375" r="5" fill="#be530f" fill-opacity="1" />
+  <circle cx="497.625" cy="310.2" r="5" fill="#be530f" fill-opacity="1" />
+  <circle cx="580.75" cy="303.025" r="5" fill="#be530f" fill-opacity="1" />
+  <circle cx="747" cy="288.675" r="5" fill="#be530f" fill-opacity="1" />
+</svg>

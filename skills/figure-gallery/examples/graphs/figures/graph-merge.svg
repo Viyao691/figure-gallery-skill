@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>From six parts to one assembly</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">From six parts to one assembly</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each stage combines two existing components into a new labelled unit.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Horizontal spacing encodes the order of operations, not elapsed time.</text>
+<circle cx="102.00" cy="145.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="102.00" y="150.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="102.00" cy="197.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="102.00" y="202.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="102.00" cy="249.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="102.00" y="254.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="102.00" cy="301.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="102.00" y="306.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="102.00" cy="353.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="102.00" y="358.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<circle cx="102.00" cy="405.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="102.00" y="410.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">F</text>
+<text x="231.00" y="114.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Step 1</text>
+<path d="M120.00,145.00L231.00,145.00L231.00,153.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M235.80,143.00L231.00,153.00L226.20,143.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M120.00,197.00L231.00,197.00L231.00,189.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M226.20,199.00L231.00,189.00L235.80,199.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="231.00" cy="171.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="231.00" y="176.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">G</text>
+<text x="350.00" y="114.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Step 2</text>
+<path d="M120.00,249.00L350.00,249.00L350.00,257.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M354.80,247.00L350.00,257.00L345.20,247.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M120.00,301.00L350.00,301.00L350.00,293.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M345.20,303.00L350.00,293.00L354.80,303.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="350.00" cy="275.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="350.00" y="280.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">H</text>
+<text x="469.00" y="114.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Step 3</text>
+<path d="M120.00,353.00L469.00,353.00L469.00,361.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M473.80,351.00L469.00,361.00L464.20,351.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M120.00,405.00L469.00,405.00L469.00,397.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M464.20,407.00L469.00,397.00L473.80,407.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="469.00" cy="379.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="469.00" y="384.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">J</text>
+<text x="588.00" y="114.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Step 4</text>
+<path d="M249.00,171.00L588.00,171.00L588.00,205.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M592.80,195.00L588.00,205.00L583.20,195.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M368.00,275.00L588.00,275.00L588.00,241.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M583.20,251.00L588.00,241.00L592.80,251.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="588.00" cy="223.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="588.00" y="228.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">K</text>
+<text x="707.00" y="114.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Step 5</text>
+<path d="M606.00,223.00L707.00,223.00L707.00,283.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M711.80,273.00L707.00,283.00L702.20,273.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M487.00,379.00L707.00,379.00L707.00,319.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M702.20,329.00L707.00,319.00L711.80,329.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="707.00" cy="301.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="707.00" y="306.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">L</text>
+</svg>

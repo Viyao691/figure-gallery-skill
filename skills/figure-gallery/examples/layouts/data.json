@@ -1,0 +1,180 @@
+{
+  "_note": "Illustrative data only. All numbers, labels and diagrams are synthetic.",
+  "layout-calendar": {
+    "year": 2025,
+    "month": 4,
+    "rain_mm": [0, 2, 5, 0, 8, 13, 0, 0, 0, 9, 24, 14, 4, 3, 0, 1, 0, 0, 0, 2, 7, 22, 26, 11, 0, 2, 6, 7, 12, 3]
+  },
+  "layout-retention": {
+    "hourly_inflow": [2, 5, 11, 24, 35, 42, 36, 25, 19, 13, 8, 5, 3, 2, 2, 2, 2, 2, 2],
+    "plan_a": [2, 3, 6, 12, 19, 25, 30, 29, 26, 22, 17, 13, 11, 8, 6, 4, 3, 2, 2],
+    "plan_b": [2, 2, 4, 8, 13, 17, 20, 22, 24, 24, 23, 21, 17, 14, 10, 8, 5, 4, 2]
+  },
+  "layout-outflow": {
+    "hourly_inflow": [2, 5, 11, 24, 35, 42, 36, 25, 19, 13, 8, 5, 3, 2, 2, 2, 2, 2, 2],
+    "plan_a": [2, 3, 6, 12, 19, 25, 30, 29, 26, 22, 17, 13, 11, 8, 6, 4, 3, 2, 2],
+    "plan_b": [2, 2, 4, 8, 13, 17, 20, 22, 24, 24, 23, 21, 17, 14, 10, 8, 5, 4, 2]
+  },
+  "layout-wear": {
+    "tread_cm": 100,
+    "depth_mm": [0, 1, 2, 5, 6, 9, 14, 13, 11, 6, 4, 5, 8, 10, 12, 9, 6, 3, 1, 1, 0]
+  },
+  "layout-schedule": {
+    "tasks": ["Survey", "Signals", "Costs", "Review"],
+    "sequential": [[0, 2], [2, 6], [6, 9], [9, 11]],
+    "parallel": [[0, 2], [2, 6], [2, 5], [6, 8]]
+  },
+  "layout-farm": {
+    "nodes": ["Crops", "Herbivores", "Predators", "Soil nutrients", "Decomposers"],
+    "links": ["Leaf tissue", "Prey", "Litter", "Minerals", "Uptake"]
+  },
+  "layout-pipeline": {
+    "steps": ["Daily records", "Baseline", "Candidate", "Compare", "Held-out test"],
+    "detail": ["Align units", "Weekly mean", "Linear trend", "Validation MAE", "Final MAE"]
+  },
+  "layout-questions": {
+    "root": "Fleet plan",
+    "branches": [
+      ["How many trips?", "Daily demand", "trips / day"],
+      ["Which routes?", "Travel time", "minutes / trip"],
+      ["What reserve?", "Spare capacity", "vehicles"]
+    ]
+  },
+  "layout-balance": {
+    "inflow": 18,
+    "rain": 7,
+    "release": 13,
+    "evaporation": 4,
+    "unit": "ML / day"
+  },
+  "layout-shade": {
+    "depth_m": 1.2,
+    "angle_deg": 40
+  },
+  "layout-flippers": {
+    "sample_a": [169, 174, 176, 178, 181, 181, 182, 183, 184, 185, 185, 187, 188, 189, 191, 193, 195, 199, 201, 209],
+    "sample_b": [178, 182, 185, 188, 192, 192, 193, 194, 195, 196, 196, 197, 198, 199, 200, 201, 202, 204, 207, 212]
+  },
+  "layout-outcomes": {
+    "labels": ["Completed", "Incomplete", "Lost contact"],
+    "counts": [73, 19, 8]
+  },
+  "layout-swimlane": {
+    "roles": ["Analysis", "Modeling", "Review"],
+    "events": [[0, "Intake"], [1, "Model"], [2, "Check"], [1, "Revise"], [2, "Approve"]]
+  },
+  "layout-layer-before": {
+    "levels": [["A", "B", "C", "D"], ["G", "H", "F", "E"], ["L", "J", "I", "K"]],
+    "edges": ["AE", "BE", "BF", "CG", "DH", "EI", "FJ", "GJ", "GK", "HL"]
+  },
+  "layout-layer-after": {
+    "levels": [["A", "B", "C", "D"], ["G", "H", "F", "E"], ["L", "J", "I", "K"]],
+    "edges": ["AE", "BE", "BF", "CG", "DH", "EI", "FJ", "GJ", "GK", "HL"]
+  },
+  "layout-cluster-before": {
+    "groups": ["ABCDE", "FGHIJ"],
+    "edges": ["AB", "BC", "CD", "DE", "EA", "BD", "FG", "GH", "HI", "IJ", "JF", "FH", "CF", "AJ"]
+  },
+  "layout-cluster-after": {
+    "groups": ["ABCDE", "FGHIJ"],
+    "edges": ["AB", "BC", "CD", "DE", "EA", "BD", "FG", "GH", "HI", "IJ", "JF", "FH", "CF", "AJ"]
+  },
+  "layout-paired": {
+    "fields": ["group", "change_pct_points", "lower_95", "upper_95"],
+    "rows": [
+      ["Line A", 4.2, 1.8, 6.6],
+      ["Line B", 2.9, 1.1, 4.7],
+      ["Line C", 1.7, -1.2, 4.6],
+      ["Line D", -0.8, -2.5, 0.9],
+      ["Line E", -3.7, -5.5, -1.9]
+    ]
+  },
+  "layout-boundary": {
+    "first_year": 2016,
+    "observations": [29, 38, 32, 41, 48, 43, 50, 55, 54, 61, 66],
+    "paths": {
+      "Expansion": [72, 80, 86, 96, 103, 112],
+      "Steady": [68, 70, 73, 74, 75, 76],
+      "Retirement": [60, 53, 50, 42, 38, 26]
+    }
+  },
+  "layout-holdout": {
+    "training": 480,
+    "validation": 120,
+    "test": 150
+  },
+  "layout-layer-order": {
+    "levels": [["A", "B", "C", "D"], ["G", "H", "F", "E"]],
+    "edges": ["AE", "BE", "BF", "CG", "DH"]
+  },
+  "layout-word-difficulty": {
+    "dates": [
+      "2025-04-01",
+      "2025-04-02",
+      "2025-04-03",
+      "2025-04-04",
+      "2025-04-05",
+      "2025-04-06",
+      "2025-04-07",
+      "2025-04-08",
+      "2025-04-09",
+      "2025-04-10",
+      "2025-04-11",
+      "2025-04-12",
+      "2025-04-13",
+      "2025-04-14",
+      "2025-04-15",
+      "2025-04-16",
+      "2025-04-17",
+      "2025-04-18",
+      "2025-04-19",
+      "2025-04-20"
+    ],
+    "rarity": [
+      0.25,
+      0.73,
+      0.46,
+      0.31,
+      0.82,
+      0.65,
+      0.52,
+      0.13,
+      0.44,
+      0.76,
+      0.27,
+      0.61,
+      0.87,
+      0.23,
+      0.78,
+      0.48,
+      0.31,
+      0.54,
+      0.75,
+      0.22
+    ],
+    "attempts": [
+      3.14,
+      4.29,
+      3.67,
+      3.46,
+      4.42,
+      4.08,
+      3.83,
+      3.13,
+      3.54,
+      4.22,
+      3.29,
+      4.24,
+      4.56,
+      3.46,
+      4.18,
+      3.62,
+      3.55,
+      3.8,
+      4.32,
+      3.11
+    ],
+    "validation_start": "2025-04-13",
+    "test_start": "2025-04-17"
+  }
+}

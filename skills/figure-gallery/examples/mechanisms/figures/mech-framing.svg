@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>An enlarged view of a particle cluster</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">An enlarged view of a particle cluster</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The outline selects the same particles in both panels.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The two scale bars represent the same physical length at different magnifications.</text>
+<text x="237.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">A    Full field</text>
+<text x="616.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">B    Detail    ×3</text>
+<rect x="49.00" y="157.00" width="369.00" height="236.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<circle cx="83.00" cy="200.00" r="16" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="86.20" cy="197.60" r="6.4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="142.00" cy="232.00" r="23" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="146.60" cy="228.55" r="9.200000000000001" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="225.00" cy="221.00" r="11" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="227.20" cy="219.35" r="4.4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="257.00" cy="224.00" r="8" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="258.60" cy="222.80" r="3.2" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="247.00" cy="248.00" r="10" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="249.00" cy="246.50" r="4.0" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="218.00" cy="246.00" r="7" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="219.40" cy="244.95" r="2.8000000000000003" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="337.00" cy="240.00" r="12" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="339.40" cy="238.20" r="4.800000000000001" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="366.00" cy="279.00" r="16" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="369.20" cy="276.60" r="6.4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="94.00" cy="292.00" r="9" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="95.80" cy="290.65" r="3.6" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="175.00" cy="310.00" r="19" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="178.80" cy="307.15" r="7.6000000000000005" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="228.00" cy="345.00" r="17" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="231.40" cy="342.45" r="6.800000000000001" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="290.00" cy="326.00" r="8" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="291.60" cy="324.80" r="3.2" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="318.00" cy="357.00" r="14" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="320.80" cy="354.90" r="5.6000000000000005" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="155.00" cy="201.00" r="6" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="156.20" cy="200.10" r="2.4000000000000004" fill="#087b74" stroke="none" stroke-width="1"/>
+<rect x="496.00" y="160.00" width="240.00" height="240.00" rx="0" fill="#f0f5f7" stroke="#bd512d"/>
+<circle cx="577.00" cy="223.00" r="33" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="583.60" cy="218.05" r="13.200000000000001" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="673.00" cy="232.00" r="24" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="677.80" cy="228.40" r="9.600000000000001" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="643.00" cy="304.00" r="30" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="649.00" cy="299.50" r="12.0" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="556.00" cy="298.00" r="21" fill="#d9efea" stroke="#087b74" stroke-width="1.5"/>
+<circle cx="560.20" cy="294.85" r="8.4" fill="#087b74" stroke="none" stroke-width="1"/>
+<rect x="198.00" y="200.00" width="80.00" height="80.00" rx="0" fill="none" stroke="#bd512d"/>
+<path d="M278.00,200.00L496.00,160.00" stroke="#bd512d" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M278.00,280.00L496.00,400.00" stroke="#bd512d" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M75.00,370.00L105.00,370.00" stroke="#173247" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="114.00" y="375.00" text-anchor="start" fill="#173247" font-size="15" font-weight="400">30 μm</text>
+<path d="M516.00,378.00L606.00,378.00" stroke="#173247" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="615.00" y="383.00" text-anchor="start" fill="#173247" font-size="15" font-weight="400">30 μm</text>
+</svg>

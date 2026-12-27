@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Trips between districts</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Trips between districts</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each ribbon starts in its district colour and tapers at the destination.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The matrix reports trip counts. Sector lengths include both incoming and outgoing trips.</text>
+<path d="M117.78,179.78A129,129 0 0 1 297.58,177.22" stroke="#087b74" stroke-width="14.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="206.75" y="118.02" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">A</text>
+<path d="M303.04,182.70A129,129 0 0 1 313.16,347.10" stroke="#345d99" stroke-width="14.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="366.70" y="266.29" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">B</text>
+<path d="M308.41,353.21A129,129 0 0 1 132.90,375.16" stroke="#bd512d" stroke-width="14.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="228.61" y="432.78" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">C</text>
+<path d="M126.79,370.41A129,129 0 0 1 112.48,185.42" stroke="#b48022" stroke-width="14.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="51.47" y="288.19" text-anchor="middle" fill="#b48022" font-size="16" font-weight="700">D</text>
+<path d="M124.85,186.85A119,119 0 0 1 183.16,154.84Q209.00,271.00 295.75,189.54L321.30,213.86L325.92,248.83Q209.00,271.00 124.85,186.85Z" stroke="#ffffff" stroke-width="1.00" fill="#087b74" opacity="0.600" stroke-linejoin="round"/>
+<path d="M183.16,154.84A119,119 0 0 1 227.82,153.50Q209.00,271.00 300.70,346.84L289.30,368.10L266.27,375.31Q209.00,271.00 183.16,154.84Z" stroke="#ffffff" stroke-width="1.00" fill="#087b74" opacity="0.600" stroke-linejoin="round"/>
+<path d="M325.92,248.83A119,119 0 0 1 327.75,278.66Q209.00,271.00 266.27,375.31L255.29,388.19L238.48,386.29Q209.00,271.00 325.92,248.83Z" stroke="#ffffff" stroke-width="1.00" fill="#345d99" opacity="0.600" stroke-linejoin="round"/>
+<path d="M238.48,386.29A119,119 0 0 1 212.57,389.95Q209.00,271.00 227.82,153.50L242.49,149.53L253.05,160.45Q209.00,271.00 238.48,386.29Z" stroke="#ffffff" stroke-width="1.00" fill="#bd512d" opacity="0.600" stroke-linejoin="round"/>
+<path d="M212.57,389.95A119,119 0 0 1 138.80,367.09Q209.00,271.00 133.16,362.70L101.54,336.79L92.84,296.84Q209.00,271.00 212.57,389.95Z" stroke="#ffffff" stroke-width="1.00" fill="#bd512d" opacity="0.600" stroke-linejoin="round"/>
+<path d="M92.84,296.84A119,119 0 0 1 91.50,252.18Q209.00,271.00 253.05,160.45L276.78,164.79L290.71,184.49Q209.00,271.00 92.84,296.84Z" stroke="#ffffff" stroke-width="1.00" fill="#b48022" opacity="0.600" stroke-linejoin="round"/>
+<path d="M91.50,252.18A119,119 0 0 1 103.10,216.73Q209.00,271.00 327.75,278.66L331.91,298.72L319.55,315.05Q209.00,271.00 91.50,252.18Z" stroke="#ffffff" stroke-width="1.00" fill="#b48022" opacity="0.600" stroke-linejoin="round"/>
+<path d="M319.55,315.05A119,119 0 0 1 305.09,341.20Q209.00,271.00 103.10,216.73L104.97,199.91L119.96,192.05Q209.00,271.00 319.55,315.05Z" stroke="#ffffff" stroke-width="1.00" fill="#345d99" opacity="0.600" stroke-linejoin="round"/>
+<text x="518.50" y="163.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">A</text>
+<text x="577.50" y="163.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">B</text>
+<text x="636.50" y="163.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">C</text>
+<text x="695.50" y="163.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">D</text>
+<text x="477.00" y="211.50" text-anchor="end" fill="#496375" font-size="15" font-weight="700">A</text>
+<rect x="490.00" y="177.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="518.50" y="211.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<rect x="549.00" y="177.00" width="57.00" height="57.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="577.50" y="211.50" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">18</text>
+<rect x="608.00" y="177.00" width="57.00" height="57.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="636.50" y="211.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">12</text>
+<rect x="667.00" y="177.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="695.50" y="211.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<text x="477.00" y="270.50" text-anchor="end" fill="#496375" font-size="15" font-weight="700">B</text>
+<rect x="490.00" y="236.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="518.50" y="270.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<rect x="549.00" y="236.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="577.50" y="270.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<rect x="608.00" y="236.00" width="57.00" height="57.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="636.50" y="270.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">8</text>
+<rect x="667.00" y="236.00" width="57.00" height="57.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="695.50" y="270.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">8</text>
+<text x="477.00" y="329.50" text-anchor="end" fill="#496375" font-size="15" font-weight="700">C</text>
+<rect x="490.00" y="295.00" width="57.00" height="57.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="518.50" y="329.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">7</text>
+<rect x="549.00" y="295.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="577.50" y="329.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<rect x="608.00" y="295.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="636.50" y="329.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<rect x="667.00" y="295.00" width="57.00" height="57.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="695.50" y="329.50" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">21</text>
+<text x="477.00" y="388.50" text-anchor="end" fill="#496375" font-size="15" font-weight="700">D</text>
+<rect x="490.00" y="354.00" width="57.00" height="57.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="518.50" y="388.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">12</text>
+<rect x="549.00" y="354.00" width="57.00" height="57.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="577.50" y="388.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">10</text>
+<rect x="608.00" y="354.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="636.50" y="388.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<rect x="667.00" y="354.00" width="57.00" height="57.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="695.50" y="388.50" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">0</text>
+<text x="607.00" y="129.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">From row to column</text>
+</svg>

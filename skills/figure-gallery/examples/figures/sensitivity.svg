@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Operating cost sensitivity</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Operating cost sensitivity</text>
+  <rect x="431" y="64" width="31" height="17" fill="#235899" />
+  <text x="473" y="79" font-size="18" text-anchor="start" fill="#152f43">−10% input</text>
+  <rect x="601" y="64" width="31" height="17" fill="#bc530f" />
+  <text x="643" y="79" font-size="18" text-anchor="start" fill="#152f43">+10% input</text>
+  <line x1="188.0" y1="105" x2="188.0" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="188.0" y1="414" x2="188.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="188.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">-10</text>
+  <line x1="244.7" y1="105" x2="244.7" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="244.7" y1="414" x2="244.7" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="244.7" y="445" font-size="18" text-anchor="middle" fill="#475f72">-8</text>
+  <line x1="301.4" y1="105" x2="301.4" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="301.4" y1="414" x2="301.4" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="301.4" y="445" font-size="18" text-anchor="middle" fill="#475f72">-6</text>
+  <line x1="358.1" y1="105" x2="358.1" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="358.1" y1="414" x2="358.1" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="358.1" y="445" font-size="18" text-anchor="middle" fill="#475f72">-4</text>
+  <line x1="414.8" y1="105" x2="414.8" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="414.8" y1="414" x2="414.8" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="414.8" y="445" font-size="18" text-anchor="middle" fill="#475f72">-2</text>
+  <line x1="471.5" y1="105" x2="471.5" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="471.5" y1="414" x2="471.5" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="471.5" y="445" font-size="18" text-anchor="middle" fill="#475f72">0</text>
+  <line x1="528.2" y1="105" x2="528.2" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="528.2" y1="414" x2="528.2" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="528.2" y="445" font-size="18" text-anchor="middle" fill="#475f72">2</text>
+  <line x1="584.9" y1="105" x2="584.9" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="584.9" y1="414" x2="584.9" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="584.9" y="445" font-size="18" text-anchor="middle" fill="#475f72">4</text>
+  <line x1="641.6" y1="105" x2="641.6" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="641.6" y1="414" x2="641.6" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="641.6" y="445" font-size="18" text-anchor="middle" fill="#475f72">6</text>
+  <line x1="698.3" y1="105" x2="698.3" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="698.3" y1="414" x2="698.3" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="698.3" y="445" font-size="18" text-anchor="middle" fill="#475f72">8</text>
+  <line x1="755.0" y1="105" x2="755.0" y2="414" stroke="#d8e3e8" stroke-width="1.3" />
+  <line x1="755.0" y1="414" x2="755.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="755.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">10</text>
+  <line x1="188" y1="414" x2="755" y2="414" stroke="#475f72" stroke-width="1.3" />
+  <text x="471.5" y="480" font-size="20" text-anchor="middle" fill="#152f43">Change from baseline (%)</text>
+  <text x="165" y="140" font-size="20" text-anchor="end" fill="#152f43">Fuel price</text>
+  <rect x="278.72" y="119" width="192.78" height="28" fill="#235899" />
+  <text x="270.72" y="139" font-size="18" text-anchor="end" fill="#152f43">-6.8</text>
+  <rect x="471.5" y="119" width="206.96" height="28" fill="#bc530f" />
+  <text x="686.46" y="139" font-size="18" text-anchor="start" fill="#152f43">+7.3</text>
+  <text x="165" y="190" font-size="20" text-anchor="end" fill="#152f43">Lifetime</text>
+  <rect x="471.5" y="169" width="153.09" height="28" fill="#235899" />
+  <text x="632.59" y="189" font-size="18" text-anchor="start" fill="#152f43">+5.4</text>
+  <rect x="335.42" y="169" width="136.08" height="28" fill="#bc530f" />
+  <text x="327.42" y="189" font-size="18" text-anchor="end" fill="#152f43">-4.8</text>
+  <text x="165" y="240" font-size="20" text-anchor="end" fill="#152f43">Repair cost</text>
+  <rect x="366.61" y="219" width="104.89" height="28" fill="#235899" />
+  <text x="358.61" y="239" font-size="18" text-anchor="end" fill="#152f43">-3.7</text>
+  <rect x="471.5" y="219" width="119.07" height="28" fill="#bc530f" />
+  <text x="598.57" y="239" font-size="18" text-anchor="start" fill="#152f43">+4.2</text>
+  <text x="165" y="290" font-size="20" text-anchor="end" fill="#152f43">Efficiency</text>
+  <rect x="471.5" y="269" width="87.88" height="28" fill="#235899" />
+  <text x="567.38" y="289" font-size="18" text-anchor="start" fill="#152f43">+3.1</text>
+  <rect x="397.79" y="269" width="73.71" height="28" fill="#bc530f" />
+  <text x="389.79" y="289" font-size="18" text-anchor="end" fill="#152f43">-2.6</text>
+  <text x="165" y="340" font-size="20" text-anchor="end" fill="#152f43">Discount rate</text>
+  <rect x="409.13" y="319" width="62.37" height="28" fill="#235899" />
+  <text x="401.13" y="339" font-size="18" text-anchor="end" fill="#152f43">-2.2</text>
+  <rect x="471.5" y="319" width="42.52" height="28" fill="#bc530f" />
+  <text x="522.02" y="339" font-size="18" text-anchor="start" fill="#152f43">+1.5</text>
+  <text x="165" y="390" font-size="20" text-anchor="end" fill="#152f43">Labor cost</text>
+  <rect x="445.99" y="369" width="25.51" height="28" fill="#235899" />
+  <text x="437.99" y="389" font-size="18" text-anchor="end" fill="#152f43">-0.9</text>
+  <rect x="471.5" y="369" width="25.51" height="28" fill="#bc530f" />
+  <text x="505.01" y="389" font-size="18" text-anchor="start" fill="#152f43">+0.9</text>
+  <line x1="471.5" y1="105" x2="471.5" y2="414" stroke="#152f43" stroke-width="1.6" />
+</svg>

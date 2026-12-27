@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Capacity scenarios</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Capacity scenarios</text>
+  <line x1="96.0" y1="414" x2="96.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="96.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">2016</text>
+  <line x1="178.38" y1="414" x2="178.38" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="178.38" y="445" font-size="18" text-anchor="middle" fill="#475f72">2018</text>
+  <line x1="260.75" y1="414" x2="260.75" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="260.75" y="445" font-size="18" text-anchor="middle" fill="#475f72">2020</text>
+  <line x1="343.12" y1="414" x2="343.12" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="343.12" y="445" font-size="18" text-anchor="middle" fill="#475f72">2022</text>
+  <line x1="425.5" y1="414" x2="425.5" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="425.5" y="445" font-size="18" text-anchor="middle" fill="#475f72">2024</text>
+  <line x1="507.88" y1="414" x2="507.88" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="507.88" y="445" font-size="18" text-anchor="middle" fill="#475f72">2026</text>
+  <line x1="590.25" y1="414" x2="590.25" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="590.25" y="445" font-size="18" text-anchor="middle" fill="#475f72">2028</text>
+  <line x1="672.62" y1="414" x2="672.62" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="672.62" y="445" font-size="18" text-anchor="middle" fill="#475f72">2030</text>
+  <line x1="755.0" y1="414" x2="755.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="755.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">2032</text>
+  <line x1="96" y1="414" x2="755" y2="414" stroke="#475f72" stroke-width="1.3" />
+  <text x="425.5" y="480" font-size="20" text-anchor="middle" fill="#152f43">Year</text>
+  <text x="80" y="420.0" font-size="18" text-anchor="end" fill="#475f72">0</text>
+  <line x1="96" y1="363.17" x2="755" y2="363.17" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="369.17" font-size="18" text-anchor="end" fill="#475f72">20</text>
+  <line x1="96" y1="312.33" x2="755" y2="312.33" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="318.33" font-size="18" text-anchor="end" fill="#475f72">40</text>
+  <line x1="96" y1="261.5" x2="755" y2="261.5" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="267.5" font-size="18" text-anchor="end" fill="#475f72">60</text>
+  <line x1="96" y1="210.67" x2="755" y2="210.67" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="216.67" font-size="18" text-anchor="end" fill="#475f72">80</text>
+  <line x1="96" y1="159.83" x2="755" y2="159.83" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="165.83" font-size="18" text-anchor="end" fill="#475f72">100</text>
+  <line x1="96" y1="109.0" x2="755" y2="109.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="115.0" font-size="18" text-anchor="end" fill="#475f72">120</text>
+  <text x="34" y="261" font-size="20" text-anchor="middle" fill="#152f43" transform="rotate(-90 34 261)">Installed capacity (MW)</text>
+  <line x1="507.88" y1="109" x2="507.88" y2="414" stroke="#475f72" stroke-width="1.7" stroke-dasharray="4 4" />
+  <line x1="93" y1="76" x2="123" y2="76" stroke="#152f43" stroke-width="3.5" />
+  <text x="132" y="82" font-size="17" text-anchor="start" fill="#152f43">Observed</text>
+  <line x1="263" y1="76" x2="293" y2="76" stroke="#007675" stroke-width="3.5" />
+  <text x="302" y="82" font-size="17" text-anchor="start" fill="#152f43">Expansion</text>
+  <polyline points="507.88,246.25 549.06,231.00 590.25,210.67 631.44,195.42 672.62,170.00 713.81,152.21 755.00,129.33" fill="none" stroke="#007675" stroke-width="3.5" stroke-linejoin="round" />
+  <line x1="433" y1="76" x2="463" y2="76" stroke="#235899" stroke-width="3.5" stroke-dasharray="9 5" />
+  <text x="472" y="82" font-size="17" text-anchor="start" fill="#152f43">Steady</text>
+  <polyline points="507.88,246.25 549.06,241.17 590.25,236.08 631.44,228.46 672.62,225.92 713.81,223.38 755.00,220.83" fill="none" stroke="#235899" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="9 5" />
+  <line x1="603" y1="76" x2="633" y2="76" stroke="#bc530f" stroke-width="3.5" stroke-dasharray="3 4" />
+  <text x="642" y="82" font-size="17" text-anchor="start" fill="#152f43">Retirement</text>
+  <polyline points="507.88,246.25 549.06,261.50 590.25,279.29 631.44,286.92 672.62,307.25 713.81,317.42 755.00,347.92" fill="none" stroke="#bc530f" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="3 4" />
+  <polyline points="96.00,340.29 137.19,317.42 178.38,332.67 219.56,309.79 260.75,292.00 301.94,304.71 343.12,286.92 384.31,274.21 425.50,276.75 466.69,258.96 507.88,246.25" fill="none" stroke="#152f43" stroke-width="3.5" stroke-linejoin="round" />
+  <circle cx="96.0" cy="340.29" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="137.19" cy="317.42" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="178.38" cy="332.67" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="219.56" cy="309.79" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="260.75" cy="292.0" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="301.94" cy="304.71" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="343.12" cy="286.92" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="384.31" cy="274.21" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="425.5" cy="276.75" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="466.69" cy="258.96" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <circle cx="507.88" cy="246.25" r="5" fill="#152f43" stroke="white" stroke-width="1.6" />
+</svg>

@@ -1,0 +1,1550 @@
+{
+  "graph-matching": {
+    "title": "Field crews and service sites",
+    "subtitle": "Each crew visits one site. The shaded cells are the selected assignments.",
+    "note": "The minimum is calculated over every one-to-one assignment.",
+    "crews": [
+      "Team A",
+      "Team B",
+      "Team C",
+      "Team D"
+    ],
+    "jobs": [
+      "Bay",
+      "Park",
+      "Hill",
+      "Mill"
+    ],
+    "cost": [
+      [
+        22,
+        12,
+        19,
+        26
+      ],
+      [
+        18,
+        21,
+        29,
+        9
+      ],
+      [
+        8,
+        18,
+        23,
+        17
+      ],
+      [
+        29,
+        24,
+        16,
+        21
+      ]
+    ]
+  },
+  "graph-correlation": {
+    "title": "A signed association network",
+    "subtitle": "Edges show selected correlations. The matrix retains every coefficient.",
+    "note": "Teal links are positive. Dashed orange links are negative. Thickness encodes absolute r.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "cutoff": 0.4,
+    "r": [
+      [
+        1,
+        0.74,
+        0.52,
+        -0.25,
+        -0.48
+      ],
+      [
+        0.74,
+        1,
+        0.46,
+        -0.47,
+        -0.52
+      ],
+      [
+        0.52,
+        0.46,
+        1,
+        -0.13,
+        -0.41
+      ],
+      [
+        -0.25,
+        -0.47,
+        -0.13,
+        1,
+        0.55
+      ],
+      [
+        -0.48,
+        -0.52,
+        -0.41,
+        0.55,
+        1
+      ]
+    ]
+  },
+  "graph-budget": {
+    "title": "Allocating a research budget",
+    "subtitle": "Annual funding by source and programme, in thousands of dollars.",
+    "note": "Bands inherit the source colour. The total on each side is the same.",
+    "sources": [
+      "Public",
+      "Industry",
+      "Foundation"
+    ],
+    "targets": [
+      "Fieldwork",
+      "Analysis",
+      "Equipment",
+      "Training"
+    ],
+    "flows": [
+      [
+        33,
+        8,
+        5,
+        3
+      ],
+      [
+        7,
+        13,
+        15,
+        2
+      ],
+      [
+        2,
+        5,
+        4,
+        9
+      ]
+    ]
+  },
+  "graph-itinerary": {
+    "title": "A return trip across four stops",
+    "subtitle": "Horizontal teal segments are dwell times. Blue segments connect consecutive stops.",
+    "note": "Time of day is on the horizontal axis. Vertical spacing represents stop order only.",
+    "stops": [
+      "Depot",
+      "Dock",
+      "Garden",
+      "Summit"
+    ],
+    "visits": [
+      [
+        480,
+        494,
+        0
+      ],
+      [
+        510,
+        524,
+        1
+      ],
+      [
+        541,
+        553,
+        2
+      ],
+      [
+        572,
+        611,
+        3
+      ],
+      [
+        630,
+        645,
+        2
+      ],
+      [
+        658,
+        678,
+        1
+      ],
+      [
+        701,
+        720,
+        0
+      ]
+    ]
+  },
+  "graph-communities": {
+    "title": "Comparing two partitions",
+    "subtitle": "The graph and node positions are fixed. Only group membership changes.",
+    "note": "Dashed links cross a group boundary. Solid links stay inside one group.",
+    "stages": [
+      "A    Two groups",
+      "B    Three groups"
+    ],
+    "clusters": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1
+      ]
+    ],
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        0,
+        7
+      ]
+    ]
+  },
+  "graph-crossflow": {
+    "title": "Support requests by channel",
+    "subtitle": "The same cases are shown as flows and as source-by-outcome counts.",
+    "note": "Each row is an entry channel. Each column is a final outcome.",
+    "sources": [
+      "Desk",
+      "Web",
+      "Call"
+    ],
+    "targets": [
+      "Fixed",
+      "Sent",
+      "Open"
+    ],
+    "flows": [
+      [
+        23,
+        7,
+        3
+      ],
+      [
+        11,
+        18,
+        5
+      ],
+      [
+        6,
+        9,
+        8
+      ]
+    ]
+  },
+  "graph-dendrogram": {
+    "title": "Grouping sensors by response time",
+    "subtitle": "Complete linkage on one measurement. The axis shows merge distance in seconds.",
+    "note": "Leaf labels include the observed times. Teal branches merge below the cut.",
+    "labels": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "values": [
+      12,
+      19,
+      30,
+      11,
+      27,
+      31,
+      17
+    ],
+    "cut": 6
+  },
+  "graph-directed": {
+    "title": "Trips between districts",
+    "subtitle": "Each ribbon starts in its district colour and tapers at the destination.",
+    "note": "The matrix reports trip counts. Sector lengths include both incoming and outgoing trips.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        18
+      ],
+      [
+        0,
+        2,
+        12
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        2,
+        0,
+        7
+      ],
+      [
+        2,
+        3,
+        21
+      ],
+      [
+        3,
+        0,
+        12
+      ],
+      [
+        3,
+        1,
+        10
+      ],
+      [
+        1,
+        3,
+        8
+      ]
+    ]
+  },
+  "graph-energy": {
+    "title": "Where the input energy goes",
+    "subtitle": "Energy entering a conversion unit and its three output streams, in MWh.",
+    "note": "The thickness of each branch is proportional to its energy content.",
+    "input": "Grid input",
+    "process": "Converter",
+    "uses": [
+      "Useful work",
+      "Heat",
+      "Other loss"
+    ],
+    "amounts": [
+      64,
+      24,
+      12
+    ]
+  },
+  "graph-chord": {
+    "title": "Bilateral exchanges",
+    "subtitle": "The ring groups transfers by partner. Ribbon width represents combined volume.",
+    "note": "Each pair appears once. The bars show the five largest volumes, in tonnes.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        31
+      ],
+      [
+        0,
+        2,
+        18
+      ],
+      [
+        1,
+        3,
+        12
+      ],
+      [
+        2,
+        4,
+        21
+      ],
+      [
+        3,
+        4,
+        15
+      ],
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ]
+  },
+  "graph-causal": {
+    "title": "Inventory and replenishment",
+    "subtitle": "Each sign describes the effect of an increase in the upstream variable.",
+    "note": "An odd number of negative links produces a balancing loop.",
+    "names": [
+      "Inventory",
+      "Supply gap",
+      "Orders",
+      "Deliveries"
+    ],
+    "signs": [
+      "−",
+      "+",
+      "+",
+      "+"
+    ]
+  },
+  "graph-food": {
+    "title": "Feeding links in a wetland",
+    "subtitle": "Arrows run from resource to consumer. Line width scales with the square root of flux.",
+    "note": "Fluxes are synthetic feeding rates in grams per day. Only selected links are shown.",
+    "labels": [
+      "Producers",
+      "Grazers",
+      "Predators"
+    ],
+    "levels": [
+      [
+        "Algae",
+        "Reeds",
+        "Duckweed"
+      ],
+      [
+        "Snails",
+        "Insects",
+        "Tadpoles"
+      ],
+      [
+        "Fish",
+        "Herons"
+      ]
+    ],
+    "flows": [
+      [
+        0,
+        3,
+        10
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        2,
+        5,
+        9
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        3,
+        6,
+        4
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        7,
+        3
+      ],
+      [
+        5,
+        7,
+        5
+      ]
+    ]
+  },
+  "graph-temporal": {
+    "title": "Changing collaboration ties",
+    "subtitle": "The same five groups are tracked over three survey periods.",
+    "note": "Orange links are new since the previous period. Missing links are omitted.",
+    "periods": [
+      "Period 1",
+      "Period 2",
+      "Period 3"
+    ],
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "edges": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    ]
+  },
+  "graph-organization": {
+    "title": "Reporting and collaboration",
+    "subtitle": "The same project runs a field programme and an analysis programme.",
+    "note": "Solid arrows show reporting structure. The dashed bridge marks peer collaboration.",
+    "labels": [
+      "Office",
+      "Field team",
+      "Analysis",
+      "Monitoring",
+      "Sampling",
+      "Quality",
+      "Forecasting"
+    ],
+    "partners": [
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "graph-multilayer": {
+    "title": "Communications and transport",
+    "subtitle": "The same four hubs form two networks with different connections.",
+    "note": "Dashed arrows mark transport hubs that rely on a communications link.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "layers": [
+      "Radio",
+      "Roads"
+    ],
+    "edges": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    "couplings": [
+      0,
+      2,
+      3
+    ]
+  },
+  "graph-ego": {
+    "title": "Two steps from a focal node",
+    "subtitle": "Rings encode the shortest number of links from the focal node.",
+    "note": "A two-hop contact can be reached through more than one direct contact.",
+    "ego": "F",
+    "first": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "second": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "parents": [
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  },
+  "graph-stages": {
+    "title": "Applications through a review process",
+    "subtitle": "Each stage shows the number of applications remaining in three subject areas.",
+    "note": "Stage totals share a common count scale. The dashed line tracks the total.",
+    "types": [
+      "Health",
+      "Materials",
+      "Water"
+    ],
+    "stages": [
+      "Received",
+      "Eligible",
+      "Shortlisted"
+    ],
+    "flows": [
+      [
+        78,
+        57,
+        45
+      ],
+      [
+        57,
+        44,
+        31
+      ],
+      [
+        22,
+        13,
+        10
+      ]
+    ]
+  },
+  "graph-petri": {
+    "title": "Synchronizing two resources",
+    "subtitle": "A transition consumes one job and one permit to create one active task.",
+    "note": "Circles are places, dots are tokens, and the blue bar is the transition.",
+    "labels": [
+      "Jobs",
+      "Permits",
+      "Active"
+    ],
+    "transition": "Start",
+    "tokens": [
+      3,
+      2,
+      1
+    ],
+    "change": [
+      -1,
+      -1,
+      1
+    ]
+  },
+  "graph-decisions": {
+    "title": "Capacity choices under uncertain demand",
+    "subtitle": "The two choices face the same demand probabilities. Payoffs are in thousands of dollars.",
+    "note": "Teal marks the action with the largest expected payoff.",
+    "options": [
+      "Rent",
+      "Purchase"
+    ],
+    "events": [
+      "High",
+      "Low"
+    ],
+    "p": [
+      0.6,
+      0.4
+    ],
+    "outcomes": [
+      [
+        52,
+        18
+      ],
+      [
+        88,
+        -26
+      ]
+    ]
+  },
+  "graph-queues": {
+    "title": "Demand across parallel service channels",
+    "subtitle": "Each channel receives a fixed share of arrivals. Load equals arrival rate divided by capacity.",
+    "note": "Orange flags utilization of at least 80 percent. The chart does not estimate waiting time.",
+    "rate": 90,
+    "channels": [
+      "Returns",
+      "Pickup",
+      "Repairs"
+    ],
+    "split": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "capacity": [
+      50,
+      40,
+      30
+    ]
+  },
+  "graph-removal": {
+    "title": "Losing a connector",
+    "subtitle": "The second panel removes a single node and every link incident to it.",
+    "note": "Colours identify connected components after each operation. The cross marks the lost node.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "remove": 3
+  },
+  "graph-citations": {
+    "title": "References over time",
+    "subtitle": "Each arrow runs from a later paper to an earlier paper that it cites.",
+    "note": "Teal arrows show direct references made by the highlighted paper. IDs are fictional.",
+    "papers": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+    ],
+    "years": [
+      2018,
+      2018,
+      2019,
+      2020,
+      2020,
+      2021,
+      2022,
+      2022
+    ],
+    "lanes": [
+      194,
+      356,
+      282,
+      209,
+      386,
+      301,
+      189,
+      366
+    ],
+    "cites": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "focus": 6
+  },
+  "graph-shortest": {
+    "title": "Rerouting after a closure",
+    "subtitle": "Travel from A to F. Each link label gives the journey time in minutes.",
+    "note": "The highlighted route minimizes total time. The dashed link is closed in the second panel.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        3
+      ],
+      [
+        4,
+        5,
+        2
+      ]
+    ],
+    "block": 3
+  },
+  "graph-spanning": {
+    "title": "Connecting six sites with minimum pipe length",
+    "subtitle": "Distances are in kilometres. A minimum spanning tree reaches every site without cycles.",
+    "note": "The right panel keeps alternative links visible in grey for comparison.",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        9
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        2
+      ],
+      [
+        4,
+        5,
+        7
+      ]
+    ]
+  },
+  "graph-stock": {
+    "title": "A week of stock movements",
+    "subtitle": "Top totals cover the full week. The line tracks inventory at the end of each day.",
+    "note": "Stocks and flows are in units. Each day begins with the previous closing balance.",
+    "start": 46,
+    "in": [
+      12,
+      17,
+      9,
+      5,
+      12,
+      14,
+      24
+    ],
+    "out": [
+      6,
+      9,
+      23,
+      19,
+      10,
+      12,
+      8
+    ]
+  },
+  "graph-transition": {
+    "title": "A one-step transition model",
+    "subtitle": "Curved arrows show moves between states. Line width increases with probability.",
+    "note": "Rows are current states and columns are next states. Diagonal entries represent persistence.",
+    "labels": [
+      "A",
+      "B",
+      "C"
+    ],
+    "p": [
+      [
+        0.64,
+        0.21,
+        0.15
+      ],
+      [
+        0.08,
+        0.72,
+        0.2
+      ],
+      [
+        0.31,
+        0.27,
+        0.42
+      ]
+    ]
+  },
+  "graph-algorithm": {
+    "title": "An iterative search",
+    "subtitle": "Evaluate the current candidate, test the stopping rule and update when needed.",
+    "note": "The threshold applies to the absolute change in the objective between iterations.",
+    "input": "Initialize",
+    "step": "Evaluate",
+    "test": "Stop?",
+    "output": "Return",
+    "update": "Update step",
+    "rule": "Stop at |Δf| < 0.001"
+  },
+  "graph-calibration": {
+    "title": "Calibrating a response model",
+    "subtitle": "The loop updates one parameter set per round. Error is measured in milliseconds.",
+    "note": "The dashed line marks a fixed target. Validation cases are held out during fitting.",
+    "steps": [
+      "Choose parameters",
+      "Fit to training set",
+      "Validate"
+    ],
+    "error": [
+      18,
+      12,
+      9,
+      10,
+      6,
+      4
+    ],
+    "target": 7
+  },
+  "graph-feedback": {
+    "title": "Two ways a system responds",
+    "subtitle": "A positive link preserves the direction of change. A negative link reverses it.",
+    "note": "Loop polarity describes local feedback, not a forecast of the full trajectory.",
+    "modes": [
+      {
+        "name": "A    Reinforcing",
+        "state": "Active members",
+        "action": "New referrals",
+        "effect": "Amplification"
+      },
+      {
+        "name": "B    Balancing",
+        "state": "Delay",
+        "action": "Extra staff",
+        "effect": "Correction"
+      }
+    ]
+  },
+  "graph-branch": {
+    "title": "Sorting batches by inspection result",
+    "subtitle": "Apply the first rule before checking the second. Every batch has one terminal action.",
+    "note": "The thresholds refer to measured defect rates in a synthetic inspection sample.",
+    "tests": [
+      "Defects > 8%?",
+      "Above 2%?"
+    ],
+    "actions": [
+      "Reject",
+      "Inspect again",
+      "Release"
+    ]
+  },
+  "graph-merge": {
+    "title": "From six parts to one assembly",
+    "subtitle": "Each stage combines two existing components into a new labelled unit.",
+    "note": "Horizontal spacing encodes the order of operations, not elapsed time.",
+    "leaves": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "joins": [
+      [
+        "A",
+        "B",
+        "G"
+      ],
+      [
+        "C",
+        "D",
+        "H"
+      ],
+      [
+        "E",
+        "F",
+        "J"
+      ],
+      [
+        "G",
+        "H",
+        "K"
+      ],
+      [
+        "K",
+        "J",
+        "L"
+      ]
+    ]
+  },
+  "graph-layers": {
+    "title": "A three-layer planning system",
+    "subtitle": "Independent inputs feed a modelling layer that supports a common decision.",
+    "note": "Boxes in one row are parallel components. Arrows represent transfers between layers.",
+    "layers": [
+      "Evidence",
+      "Models",
+      "Decisions"
+    ],
+    "items": [
+      [
+        "Sensors",
+        "Surveys",
+        "Logs"
+      ],
+      [
+        "Demand forecast",
+        "Risk model"
+      ],
+      [
+        "Allocate resources"
+      ]
+    ]
+  },
+  "graph-questions": {
+    "title": "Which models support each question?",
+    "subtitle": "Columns represent research questions. Bar length counts questions using the model.",
+    "note": "Filled circles indicate a primary model. Open circles indicate a supporting role.",
+    "questions": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "models": [
+      "Demand regression",
+      "Route optimization",
+      "Stress tests",
+      "Cost analysis"
+    ],
+    "roles": [
+      [
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "graph-neighbors": {
+    "title": "Local neighbourhoods on a square lattice",
+    "subtitle": "The dark square is the focal cell. Teal cells take part in the local update.",
+    "note": "All three views use a five-by-five window and share the same orientation.",
+    "size": 2,
+    "cases": [
+      "Four-way",
+      "Eight-way",
+      "Two-step radius"
+    ],
+    "offsets": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ]
+  },
+  "graph-parallel": {
+    "title": "Sequential and parallel schedules",
+    "subtitle": "Task durations are fixed. The second schedule allows inspection to overlap with testing.",
+    "note": "Numbers inside bars are durations in minutes. The vertical mark is the completion time.",
+    "plans": [
+      "A    Sequential",
+      "B    Parallel"
+    ],
+    "jobs": [
+      "Setup",
+      "Testing",
+      "Inspection"
+    ],
+    "durations": [
+      14,
+      25,
+      17
+    ],
+    "starts": [
+      [
+        0,
+        14,
+        39
+      ],
+      [
+        0,
+        14,
+        14
+      ]
+    ]
+  },
+  "graph-objectives": {
+    "title": "From a service problem to an action plan",
+    "subtitle": "Read causes down the left side and work backwards from the target on the right.",
+    "note": "Horizontal arrows pair a diagnosed issue with a possible intervention.",
+    "causes": [
+      "Incomplete records",
+      "Repeated checks",
+      "Longer queues"
+    ],
+    "actions": [
+      "Validate at entry",
+      "Reuse prior checks",
+      "Separate fast lane"
+    ],
+    "issue": "Slow service",
+    "objective": "Reduce delays"
+  },
+  "graph-machine": {
+    "title": "A controller with three states",
+    "subtitle": "Every transition has a named event. A filled dot marks entry into the initial state.",
+    "note": "Blue boxes are states. The dashed self-loop keeps the current state.",
+    "states": [
+      "Idle",
+      "Ready",
+      "Running"
+    ],
+    "triggers": [
+      "Load",
+      "Start"
+    ],
+    "cancel": "Cancel",
+    "reset": "Finish",
+    "repeat": "Tick"
+  },
+  "graph-records": {
+    "title": "From observations to a weighted network",
+    "subtitle": "Each row records a pair observed together. Reversing the order keeps the same pair.",
+    "note": "Edge labels count events. Line width increases in direct proportion to the count.",
+    "sites": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "events": [
+      [
+        "08:20",
+        "A",
+        "B"
+      ],
+      [
+        "09:10",
+        "B",
+        "C"
+      ],
+      [
+        "09:35",
+        "B",
+        "A"
+      ],
+      [
+        "10:05",
+        "C",
+        "D"
+      ],
+      [
+        "10:45",
+        "A",
+        "B"
+      ],
+      [
+        "11:15",
+        "D",
+        "A"
+      ],
+      [
+        "11:30",
+        "C",
+        "A"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "figure-gallery",
+  "version": "1.0.0",
+  "description": "Browse, compare and redraw scientific figures locally. Includes runnable Python examples, synthetic data and a project figure library."
+}

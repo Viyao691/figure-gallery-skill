@@ -1,0 +1,476 @@
+[
+  {
+    "id": "stat-compare",
+    "title": "条形图与区间点图",
+    "kind": "区间点图",
+    "tags": [
+      "横向条形图",
+      "均值",
+      "置信区间",
+      "站点",
+      "interval plot",
+      "bar chart"
+    ],
+    "description": "同一排的左右两图分别回答使用量多大和平均耗时多久。两个量的单位不同，替换数据时保留各自的横轴及区间上下限。",
+    "image": "figures/stat-compare.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "compare"
+  },
+  {
+    "id": "stat-composition",
+    "title": "构成比例图",
+    "kind": "百分比堆叠条形图",
+    "tags": [
+      "占比",
+      "出行方式",
+      "堆叠条形图",
+      "composition",
+      "100% stacked bar"
+    ],
+    "description": "将每个月的出行次数换算成行内百分比，比较各方式的份额。分母应覆盖该月的所有出行。",
+    "image": "figures/stat-composition.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "composition"
+  },
+  {
+    "id": "stat-conditional",
+    "title": "条件单位图",
+    "kind": "单位图",
+    "tags": [
+      "条件分布",
+      "点阵",
+      "占比",
+      "unit chart",
+      "waffle"
+    ],
+    "description": "在每个服务等级内单独统计交付结果。每组恰好有一百笔订单，每个圆点代表一笔。",
+    "image": "figures/stat-conditional.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "conditional"
+  },
+  {
+    "id": "stat-confusion",
+    "title": "混淆矩阵",
+    "kind": "混淆矩阵",
+    "tags": [
+      "分类",
+      "准确率",
+      "召回率",
+      "confusion matrix",
+      "recall"
+    ],
+    "description": "按行读真实类别，按列读预测类别。对角线计数除以本行总数得到该类召回率，对角线总计除以全体样本数得到准确率。",
+    "image": "figures/stat-confusion.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "confusion"
+  },
+  {
+    "id": "stat-correlation",
+    "title": "相关热图",
+    "kind": "相关热图",
+    "tags": [
+      "相关系数",
+      "皮尔逊",
+      "相关矩阵",
+      "Pearson",
+      "correlation heatmap"
+    ],
+    "description": "输入表每行代表同一块试验田，每列代表一个变量。蓝色和橙色区分相关方向，单元格数字保留相关系数的符号。",
+    "image": "figures/stat-correlation.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "correlation"
+  },
+  {
+    "id": "stat-diagnostics",
+    "title": "回归残差诊断图",
+    "kind": "残差图",
+    "tags": [
+      "线性回归",
+      "拟合值",
+      "正态分位数",
+      "residuals",
+      "Q-Q plot"
+    ],
+    "description": "拟合直线后先查看残差随拟合值的变化，再比较标准化残差与正态分位数。弯曲或扇形结构值得进一步检查。",
+    "image": "figures/stat-diagnostics.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "diagnostics"
+  },
+  {
+    "id": "stat-diverging",
+    "title": "发散堆叠条形图",
+    "kind": "发散条形图",
+    "tags": [
+      "满意度",
+      "问卷",
+      "李克特量表",
+      "Likert",
+      "diverging stacked bar"
+    ],
+    "description": "从强烈反对到强烈赞成依次输入五档占比。中立选项跨过零线，比较两侧横向长度可看出意见倾向。",
+    "image": "figures/stat-diverging.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "diverging"
+  },
+  {
+    "id": "stat-longtail",
+    "title": "箱线图与分布长尾",
+    "kind": "箱线图",
+    "tags": [
+      "原始散点",
+      "离群值",
+      "右偏",
+      "boxplot",
+      "long tail"
+    ],
+    "description": "在箱线图下保留每次传输的耗时，用橙色指出须线以外的观测。分位数按含端点的方法计算。",
+    "image": "figures/stat-longtail.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "longtail"
+  },
+  {
+    "id": "stat-frequency",
+    "title": "离散频次柱形图",
+    "kind": "柱状图",
+    "tags": [
+      "次数",
+      "离散分布",
+      "计数",
+      "frequency",
+      "discrete bar chart"
+    ],
+    "description": "数组位置从零开始对应换乘次数，柱高为该次数的出行记录数。中间没有观测的类别仍应填零。",
+    "image": "figures/stat-frequency.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "frequency"
+  },
+  {
+    "id": "stat-factorial",
+    "title": "双因素热图",
+    "kind": "热图",
+    "tags": [
+      "双因素试验",
+      "处理组合",
+      "温度",
+      "交互作用",
+      "factorial heatmap"
+    ],
+    "description": "每行对应一种供水量，每列对应一种温度。比较相邻行列的产量变化，可以观察两项因素的共同影响。",
+    "image": "figures/stat-factorial.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "factorial"
+  },
+  {
+    "id": "stat-paired",
+    "title": "分组柱与配对点图",
+    "kind": "分组柱状图",
+    "tags": [
+      "配对比较",
+      "前后变化",
+      "斜率图",
+      "paired dots",
+      "grouped bars"
+    ],
+    "description": "分组柱保留站点之间的绝对差异，配对点的连线标出同一站点前后变化的方向。末列显示后值减前值。",
+    "image": "figures/stat-paired.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "paired"
+  },
+  {
+    "id": "stat-forest",
+    "title": "风险比森林图",
+    "kind": "森林图",
+    "tags": [
+      "风险比",
+      "置信区间",
+      "对数轴",
+      "forest plot",
+      "risk ratio"
+    ],
+    "description": "在对数轴上绘制风险比和置信区间，参照线为一。最后一行需要提供已计算的汇总估计与区间。",
+    "image": "figures/stat-forest.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "forest"
+  },
+  {
+    "id": "stat-histogram",
+    "title": "分组直方图",
+    "kind": "直方图",
+    "tags": [
+      "分组分布",
+      "频数",
+      "同宽分箱",
+      "histogram",
+      "facets"
+    ],
+    "description": "两个区域使用相同的分箱边界与纵轴。数据以分钟计，示例范围从零到八十分钟，末箱包含右端点。",
+    "image": "figures/stat-histogram.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "histogram"
+  },
+  {
+    "id": "stat-waterfall",
+    "title": "瀑布图",
+    "kind": "瀑布图",
+    "tags": [
+      "现金流",
+      "累积变化",
+      "增减分解",
+      "waterfall chart"
+    ],
+    "description": "从期初余额依次累加带符号的现金流，虚线连接相邻步骤。末列由前面各项自动合计。",
+    "image": "figures/stat-waterfall.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "waterfall"
+  },
+  {
+    "id": "stat-joint",
+    "title": "联合密度与回归图",
+    "kind": "联合密度图",
+    "tags": [
+      "二维核密度",
+      "散点",
+      "最小二乘",
+      "Gaussian kernel",
+      "joint density"
+    ],
+    "description": "用二维高斯核估计观测集中的位置，叠加散点和最小二乘回归线。修改量纲后同步调整两个方向上的核带宽。",
+    "image": "figures/stat-joint.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "joint"
+  },
+  {
+    "id": "stat-squares",
+    "title": "等面积方块图",
+    "kind": "方块图",
+    "tags": [
+      "面积编码",
+      "单位方格",
+      "房间数",
+      "unit squares",
+      "proportional area"
+    ],
+    "description": "每个小方块对应一间房，按功能区组成不同大小的方阵。输入值须为非负整数。",
+    "image": "figures/stat-squares.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "squares"
+  },
+  {
+    "id": "stat-nested",
+    "title": "嵌套环图与马赛克图",
+    "kind": "马赛克图",
+    "tags": [
+      "双层环图",
+      "嵌套分类",
+      "联合构成",
+      "mosaic plot",
+      "nested donut"
+    ],
+    "description": "环图展示路线和票种的层级关系。右图按路线总量确定列宽，再按各自票种比例切分列高。",
+    "image": "figures/stat-nested.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "nested"
+  },
+  {
+    "id": "stat-matrix",
+    "title": "散点矩阵",
+    "kind": "散点矩阵",
+    "tags": [
+      "两两关系",
+      "边际分布",
+      "相关系数",
+      "scatterplot matrix",
+      "pairs plot"
+    ],
+    "description": "对角线给出单个变量的直方图，下三角展示两两散点，上三角给出对应的皮尔逊相关系数。",
+    "image": "figures/stat-matrix.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "matrix"
+  },
+  {
+    "id": "stat-pca",
+    "title": "主成分投影图",
+    "kind": "主成分分析",
+    "tags": [
+      "降维",
+      "协方差",
+      "方差解释率",
+      "PCA",
+      "principal components"
+    ],
+    "description": "将两个同量纲的传感器读数居中，再沿协方差矩阵的两个主轴投影。坐标标题列出各轴的方差解释率。",
+    "image": "figures/stat-pca.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "pca"
+  },
+  {
+    "id": "stat-calibration",
+    "title": "概率校准曲线",
+    "kind": "校准曲线",
+    "tags": [
+      "概率预测",
+      "可靠性图",
+      "威尔逊区间",
+      "calibration",
+      "reliability diagram"
+    ],
+    "description": "每行输入平均预测概率、总次数和事件次数。对角线表示完全校准，竖线表示观测比例的威尔逊区间。",
+    "image": "figures/stat-calibration.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "calibration"
+  },
+  {
+    "id": "stat-bubbles",
+    "title": "气泡图与指标对照",
+    "kind": "气泡图",
+    "tags": [
+      "多指标",
+      "面积编码",
+      "数据表",
+      "bubble chart"
+    ],
+    "description": "横纵坐标表示门店面积和触达率，气泡面积表示销售额。右侧按相同编号列出各项数值。",
+    "image": "figures/stat-bubbles.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "bubbles"
+  },
+  {
+    "id": "stat-hexbin",
+    "title": "分组回归与六边形密度图",
+    "kind": "六边形分箱图",
+    "tags": [
+      "分组散点",
+      "线性回归",
+      "六边形分箱",
+      "hexbin",
+      "grouped regression"
+    ],
+    "description": "左图在两组观测中分别拟合直线，右图将全部观测分配给最近的六边形中心。颜色深度对应单元格内的观测数。",
+    "image": "figures/stat-hexbin.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "hexbin"
+  },
+  {
+    "id": "stat-ridges",
+    "title": "山脊图",
+    "kind": "山脊图",
+    "tags": [
+      "核密度",
+      "分时分布",
+      "多峰",
+      "ridgeline",
+      "KDE"
+    ],
+    "description": "在相同时间轴上展示各时段的行程耗时密度。各组使用同一核带宽，峰高反映分布的集中程度。",
+    "image": "figures/stat-ridges.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "ridges"
+  },
+  {
+    "id": "stat-sensitivity",
+    "title": "单因素敏感性图",
+    "kind": "敏感性分析",
+    "tags": [
+      "扰动分析",
+      "成本",
+      "参数变化",
+      "one-at-a-time",
+      "sensitivity"
+    ],
+    "description": "每次只改变一个输入，比较总成本相对基准的变化。各曲线在零扰动时应回到同一基准值。",
+    "image": "figures/stat-sensitivity.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "sensitivity"
+  },
+  {
+    "id": "stat-pie",
+    "title": "饼图与双向对比图",
+    "kind": "双向条形图",
+    "tags": [
+      "构成",
+      "镜像条形图",
+      "早晚高峰",
+      "pie chart",
+      "butterfly chart"
+    ],
+    "description": "饼图合并早晚高峰的出行量计算占比，双向条形图保留两个时段的原始次数。左右两侧使用相同的长度标尺。",
+    "image": "figures/stat-pie.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "pie"
+  },
+  {
+    "id": "stat-costs",
+    "title": "成本堆叠面积图",
+    "kind": "堆叠面积图",
+    "tags": [
+      "成本结构",
+      "月度趋势",
+      "分项",
+      "stacked area chart"
+    ],
+    "description": "按月叠加人工、材料和能源三项成本。上边界是当月总成本，读取单项成本需看对应色带的厚度。",
+    "image": "figures/stat-costs.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "costs"
+  },
+  {
+    "id": "stat-roc",
+    "title": "ROC曲线",
+    "kind": "ROC曲线",
+    "tags": [
+      "二分类",
+      "受试者工作特征曲线",
+      "真假阳性率",
+      "AUC",
+      "ROC"
+    ],
+    "description": "从高到低移动判定阈值，同分样本一起计入。曲线下面积按梯形法求得，橙点标出阈值为零点五时的结果。",
+    "image": "figures/stat-roc.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "roc"
+  },
+  {
+    "id": "stat-lorenz",
+    "title": "洛伦兹曲线",
+    "kind": "洛伦兹曲线",
+    "tags": [
+      "不均等",
+      "集中度",
+      "基尼系数",
+      "Lorenz curve",
+      "Gini"
+    ],
+    "description": "将各门店订单量从少到多排序，比较门店累计占比和订单累计占比。由折线下的面积计算基尼系数。",
+    "image": "figures/stat-lorenz.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "lorenz"
+  }
+]

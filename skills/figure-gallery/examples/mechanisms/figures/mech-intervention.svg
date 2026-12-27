@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A stand before and after thinning</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A stand before and after thinning</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Tree positions are aligned across treatment stages.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Stumps mark removed stems. Small green crowns represent subsequent recruitment.</text>
+<text x="154.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">A    Baseline</text>
+<rect x="50.00" y="156.00" width="212.00" height="184.00" rx="0" fill="#e3ecfb" stroke="none"/>
+<rect x="50.00" y="340.00" width="212.00" height="24.00" rx="0" fill="#e1c799" stroke="none"/>
+<path d="M80.00,341.00L80.00,257.70" stroke="#496375" stroke-width="7.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M57.39,267.22L80.00,222.00L102.61,267.22Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M54.36,287.45L80.00,242.23L105.64,287.45Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M51.32,307.68L80.00,262.46L108.68,307.68Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M118.00,341.00L118.00,236.00" stroke="#496375" stroke-width="8.82" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M89.50,248.00L118.00,191.00L146.50,248.00Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M85.67,273.50L118.00,216.50L150.32,273.50Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M81.85,299.00L118.00,242.00L154.15,299.00Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M156.00,341.00L156.00,273.10" stroke="#496375" stroke-width="5.71" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M137.57,280.86L156.00,244.00L174.43,280.86Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M135.10,297.35L156.00,260.49L176.90,297.35Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M132.62,313.84L156.00,276.98L179.38,313.84Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M194.00,341.00L194.00,246.50" stroke="#496375" stroke-width="7.94" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M168.35,257.30L194.00,206.00L219.65,257.30Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M164.91,280.25L194.00,228.95L223.09,280.25Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M161.47,303.20L194.00,251.90L226.53,303.20Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M232.00,341.00L232.00,233.20" stroke="#496375" stroke-width="9.06" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M202.74,245.52L232.00,187.00L261.26,245.52Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M198.81,271.70L232.00,213.18L265.19,271.70Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M194.89,297.88L232.00,239.36L269.11,297.88Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="155.00" y="396.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">5 live stems</text>
+<text x="155.00" y="426.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Year 0</text>
+<text x="394.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">B    Thinning</text>
+<rect x="290.00" y="156.00" width="212.00" height="184.00" rx="0" fill="#e3ecfb" stroke="none"/>
+<rect x="290.00" y="340.00" width="212.00" height="24.00" rx="0" fill="#e1c799" stroke="none"/>
+<path d="M320.00,341.00L320.00,257.70" stroke="#496375" stroke-width="7.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M297.39,267.22L320.00,222.00L342.61,267.22Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M294.36,287.45L320.00,242.23L345.64,287.45Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M291.32,307.68L320.00,262.46L348.68,307.68Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<rect x="352.00" y="330.00" width="12.00" height="11.00" rx="0" fill="#ab7b44" stroke="none"/>
+<path d="M396.00,341.00L396.00,273.10" stroke="#496375" stroke-width="5.71" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M377.57,280.86L396.00,244.00L414.43,280.86Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M375.10,297.35L396.00,260.49L416.90,297.35Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M372.62,313.84L396.00,276.98L419.38,313.84Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<rect x="428.00" y="330.00" width="12.00" height="11.00" rx="0" fill="#ab7b44" stroke="none"/>
+<path d="M472.00,341.00L472.00,233.20" stroke="#496375" stroke-width="9.06" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M442.74,245.52L472.00,187.00L501.26,245.52Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M438.81,271.70L472.00,213.18L505.19,271.70Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M434.89,297.88L472.00,239.36L509.11,297.88Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="395.00" y="396.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">3 live stems</text>
+<text x="395.00" y="426.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Year 1</text>
+<text x="634.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">C    Regrowth</text>
+<rect x="530.00" y="156.00" width="212.00" height="184.00" rx="0" fill="#e3ecfb" stroke="none"/>
+<rect x="530.00" y="340.00" width="212.00" height="24.00" rx="0" fill="#e1c799" stroke="none"/>
+<path d="M560.00,341.00L560.00,240.20" stroke="#496375" stroke-width="8.47" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M532.64,251.72L560.00,197.00L587.36,251.72Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M528.97,276.20L560.00,221.48L591.03,276.20Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M525.30,300.68L560.00,245.96L594.70,300.68Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M598.00,341.00L598.00,289.90" stroke="#496375" stroke-width="4.29" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M584.13,295.74L598.00,268.00L611.87,295.74Z" stroke="none" stroke-width="1.00" fill="#689453" opacity="1.000" stroke-linejoin="round"/>
+<path d="M582.27,308.15L598.00,280.41L613.73,308.15Z" stroke="none" stroke-width="1.00" fill="#689453" opacity="1.000" stroke-linejoin="round"/>
+<path d="M580.41,320.56L598.00,292.82L615.59,320.56Z" stroke="none" stroke-width="1.00" fill="#689453" opacity="1.000" stroke-linejoin="round"/>
+<path d="M636.00,341.00L636.00,257.70" stroke="#496375" stroke-width="7.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M613.39,267.22L636.00,222.00L658.61,267.22Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M610.36,287.45L636.00,242.23L661.64,287.45Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M607.32,307.68L636.00,262.46L664.68,307.68Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<rect x="668.00" y="330.00" width="12.00" height="11.00" rx="0" fill="#ab7b44" stroke="none"/>
+<path d="M712.00,341.00L712.00,221.30" stroke="#496375" stroke-width="10.06" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M679.51,234.98L712.00,170.00L744.49,234.98Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M675.15,264.05L712.00,199.07L748.85,264.05Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M670.79,293.12L712.00,228.14L753.21,293.12Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="635.00" y="396.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">4 live stems</text>
+<text x="635.00" y="426.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Year 5</text>
+</svg>

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "decision-costs",
+    "title": "固定合同与按需择优的成本差",
+    "kind": "固定与重优化成本曲线",
+    "tags": [
+      "cost",
+      "reoptimization",
+      "成本",
+      "优化",
+      "合同",
+      "节省",
+      "包络"
+    ],
+    "description": "适合比较事前锁定与按情景重新选择的成本。每份报价由固定费和单位费构成，交点纳入计算以保留包络折角。",
+    "image": "figures/decision-costs.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "costs"
+  },
+  {
+    "id": "decision-sensitivity",
+    "title": "单参数敏感度与联合响应",
+    "kind": "龙卷风图与热图切片",
+    "tags": [
+      "tornado",
+      "heatmap",
+      "敏感度",
+      "灵敏度",
+      "交互作用",
+      "切片"
+    ],
+    "description": "适合同时展示一次只动一个因素的影响和双因素联动。热图读取前两项，其他因素固定于基准，正负一表示标准化扰动端点。",
+    "image": "figures/decision-sensitivity.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "sensitivity"
+  },
+  {
+    "id": "decision-boundary",
+    "title": "覆盖阈值与预算上限",
+    "kind": "决策边界与预算权衡图",
+    "tags": [
+      "boundary",
+      "budget",
+      "风险",
+      "预算",
+      "成本效益",
+      "策略",
+      "约束"
+    ],
+    "description": "适合把单点盈亏阈值与总体预算联系起来。风险中性下仅将预期损失高于全额保障价格的站点计入候选集。",
+    "image": "figures/decision-boundary.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "boundary"
+  },
+  {
+    "id": "decision-morris",
+    "title": "基本效应的强度与离散度",
+    "kind": "Morris 参数筛选散点图",
+    "tags": [
+      "Morris",
+      "sensitivity",
+      "基本效应",
+      "筛选",
+      "不确定性",
+      "敏感性"
+    ],
+    "description": "适合初筛参数。每行输入多条轨迹的有符号基本效应，横轴取绝对值均值，纵轴用原始值计算样本标准差。",
+    "image": "figures/decision-morris.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "morris"
+  },
+  {
+    "id": "decision-reversal",
+    "title": "速度权重引发方案偏好翻转",
+    "kind": "权重交点与偏好翻转图",
+    "tags": [
+      "weighted",
+      "preference",
+      "reversal",
+      "权重",
+      "翻转",
+      "决策",
+      "交点"
+    ],
+    "description": "适合解释双指标加权时的临界偏好。输入同向同量纲的质量、速度分数，并确保两个方案分别在一项指标上领先。",
+    "image": "figures/decision-reversal.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "reversal"
+  },
+  {
+    "id": "decision-ranks",
+    "title": "跨情景的方案排序变化",
+    "kind": "名次变化图",
+    "tags": [
+      "rank",
+      "bump",
+      "排名",
+      "位次",
+      "方案",
+      "情景",
+      "排序"
+    ],
+    "description": "适合跟踪多个候选在不同情景的相对位置。输入分值后逐列降序排名，示例要求各列没有并列分。",
+    "image": "figures/decision-ranks.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "ranks"
+  },
+  {
+    "id": "decision-bifurcation",
+    "title": "参数分岔与状态演化方向",
+    "kind": "分岔图与相轨迹",
+    "tags": [
+      "bifurcation",
+      "phase",
+      "portrait",
+      "动力学",
+      "叉形分岔",
+      "稳定性",
+      "相图"
+    ],
+    "description": "适合对照平衡分支与给定参数的相轨迹。示例使用超临界叉形分岔，正参数切片同时标注三个平衡点。",
+    "image": "figures/decision-bifurcation.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "bifurcation"
+  },
+  {
+    "id": "decision-paired",
+    "title": "逐对分差与胜率门槛",
+    "kind": "配对差值与胜率阶梯图",
+    "tags": [
+      "paired",
+      "difference",
+      "win",
+      "rate",
+      "配对",
+      "分差",
+      "胜率",
+      "阶梯"
+    ],
+    "description": "适合对比同一批样本的两个方法。每行给出样本编号和两次评分，以全体配对为分母计算严格超过门槛的比例。",
+    "image": "figures/decision-paired.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "paired"
+  },
+  {
+    "id": "decision-variance",
+    "title": "预测期与各项方差贡献",
+    "kind": "方差贡献曲线",
+    "tags": [
+      "variance",
+      "decomposition",
+      "uncertainty",
+      "贡献率",
+      "方差分解",
+      "不确定性",
+      "预测期"
+    ],
+    "description": "用于比较不同预测期内各来源的贡献比例。输入可加的非负方差分量，逐期归一化，需确保各期总和为正。",
+    "image": "figures/decision-variance.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "variance"
+  }
+]

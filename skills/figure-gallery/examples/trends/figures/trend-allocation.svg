@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Cumulative delivery by batch</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Cumulative delivery by batch</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Each jump marks a delivery. Both schedules share one quota.</text>
+  <text x="77.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="210.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">3</text>
+  <text x="343.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">6</text>
+  <text x="476.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">9</text>
+  <text x="609.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">12</text>
+  <text x="742.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">15</text>
+  <line x1="77" y1="405.0" x2="742" y2="405.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="67" y="411.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="77" y1="355.6" x2="742" y2="355.6" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="361.6" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="77" y1="306.2" x2="742" y2="306.2" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="312.2" font-size="16" text-anchor="end" fill="#475f72">40</text>
+  <line x1="77" y1="256.8" x2="742" y2="256.8" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="262.8" font-size="16" text-anchor="end" fill="#475f72">60</text>
+  <line x1="77" y1="207.4" x2="742" y2="207.4" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="213.4" font-size="16" text-anchor="end" fill="#475f72">80</text>
+  <line x1="77" y1="158.0" x2="742" y2="158.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="164.0" font-size="16" text-anchor="end" fill="#475f72">100</text>
+  <text x="409.5" y="461" font-size="18" text-anchor="middle" fill="#152f43">Days from order</text>
+  <text x="77" y="134" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Quota delivered (%)</text>
+  <line x1="440" y1="127" x2="470" y2="127" stroke="#235899" stroke-width="3.5" />
+  <text x="479" y="133" font-size="17" text-anchor="start" fill="#152f43">Original</text>
+  <polyline points="77.00,405.00 121.33,405.00 121.33,392.65 165.67,392.65 165.67,374.12 298.67,374.12 298.67,324.73 343.00,324.73 343.00,280.26 476.00,280.26 476.00,255.56 609.00,255.56 609.00,196.28 697.67,196.28 697.67,176.53 742.00,176.53 742.00,158.00 742.00,158.00" fill="none" stroke="#235899" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="121.33" cy="392.65" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="165.67" cy="374.12" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="298.67" cy="324.73" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="343.0" cy="280.26" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="476.0" cy="255.56" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="609.0" cy="196.28" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="697.67" cy="176.53" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <circle cx="742.0" cy="158.0" r="4.5" fill="#235899" stroke="white" stroke-width="1.6" />
+  <line x1="592" y1="127" x2="622" y2="127" stroke="#bc530f" stroke-width="3.5" />
+  <text x="631" y="133" font-size="17" text-anchor="start" fill="#152f43">Revised</text>
+  <polyline points="77.00,405.00 121.33,405.00 121.33,367.95 165.67,367.95 165.67,355.60 254.33,355.60 254.33,330.90 298.67,330.90 298.67,286.44 387.33,286.44 387.33,241.98 431.67,241.98 431.67,227.16 520.33,227.16 520.33,187.64 609.00,187.64 609.00,158.00 742.00,158.00" fill="none" stroke="#bc530f" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="121.33" cy="367.95" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="165.67" cy="355.6" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="254.33" cy="330.9" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="298.67" cy="286.44" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="387.33" cy="241.98" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="431.67" cy="227.16" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="520.33" cy="187.64" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="609.0" cy="158.0" r="4.5" fill="#bc530f" stroke="white" stroke-width="1.6" />
+</svg>

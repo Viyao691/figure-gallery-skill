@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A week of stock movements</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A week of stock movements</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Top totals cover the full week. The line tracks inventory at the end of each day.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Stocks and flows are in units. Each day begins with the previous closing balance.</text>
+<rect x="35.50" y="137.00" width="159.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="115.00" y="164.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">+93 received</text>
+<rect x="311.50" y="132.00" width="177.00" height="54.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="400.00" y="164.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">46 → 52 stored</text>
+<rect x="605.50" y="137.00" width="159.00" height="44.00" rx="5" fill="#fae7db" stroke="#bd512d"/>
+<text x="685.00" y="164.44" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">87 shipped</text>
+<path d="M195.00,159.00L308.00,159.00" stroke="#087b74" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M299.00,153.24L311.00,159.00L299.00,164.76Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M489.00,159.00L602.00,159.00" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M593.00,153.24L605.00,159.00L593.00,164.76Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<path d="M102.00,397.00L734.00,397.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="90.00" y="402.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">0</text>
+<path d="M102.00,315.50L734.00,315.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="90.00" y="320.50" text-anchor="end" fill="#496375" font-size="15" font-weight="400">30</text>
+<path d="M102.00,234.00L734.00,234.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="90.00" y="239.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">60</text>
+<circle cx="108.00" cy="272.03" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="108.00" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Start</text>
+<path d="M108.00,272.03L195.71,255.73" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="195.71" cy="255.73" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="195.71" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D1</text>
+<path d="M195.71,255.73L283.43,234.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="283.43" cy="234.00" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="283.43" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D2</text>
+<path d="M283.43,234.00L371.14,272.03" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="371.14" cy="272.03" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="371.14" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D3</text>
+<path d="M371.14,272.03L458.86,310.07" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="458.86" cy="310.07" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="458.86" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D4</text>
+<path d="M458.86,310.07L546.57,304.63" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="546.57" cy="304.63" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="546.57" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D5</text>
+<path d="M546.57,304.63L634.29,299.20" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="634.29" cy="299.20" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="634.29" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D6</text>
+<path d="M634.29,299.20L722.00,255.73" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="722.00" cy="255.73" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="722.00" y="424.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">D7</text>
+</svg>

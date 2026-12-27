@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Peak load and temperature</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Peak load and temperature</text>
+  <line x1="96.0" y1="414" x2="96.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="96.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">5</text>
+  <line x1="205.83" y1="414" x2="205.83" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="205.83" y="445" font-size="18" text-anchor="middle" fill="#475f72">10</text>
+  <line x1="315.67" y1="414" x2="315.67" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="315.67" y="445" font-size="18" text-anchor="middle" fill="#475f72">15</text>
+  <line x1="425.5" y1="414" x2="425.5" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="425.5" y="445" font-size="18" text-anchor="middle" fill="#475f72">20</text>
+  <line x1="535.33" y1="414" x2="535.33" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="535.33" y="445" font-size="18" text-anchor="middle" fill="#475f72">25</text>
+  <line x1="645.17" y1="414" x2="645.17" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="645.17" y="445" font-size="18" text-anchor="middle" fill="#475f72">30</text>
+  <line x1="755.0" y1="414" x2="755.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="755.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">35</text>
+  <line x1="96" y1="414" x2="755" y2="414" stroke="#475f72" stroke-width="1.3" />
+  <text x="425.5" y="480" font-size="20" text-anchor="middle" fill="#152f43">Air temperature (°C)</text>
+  <text x="80" y="420.0" font-size="18" text-anchor="end" fill="#475f72">20</text>
+  <line x1="96" y1="363.17" x2="755" y2="363.17" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="369.17" font-size="18" text-anchor="end" fill="#475f72">30</text>
+  <line x1="96" y1="312.33" x2="755" y2="312.33" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="318.33" font-size="18" text-anchor="end" fill="#475f72">40</text>
+  <line x1="96" y1="261.5" x2="755" y2="261.5" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="267.5" font-size="18" text-anchor="end" fill="#475f72">50</text>
+  <line x1="96" y1="210.67" x2="755" y2="210.67" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="216.67" font-size="18" text-anchor="end" fill="#475f72">60</text>
+  <line x1="96" y1="159.83" x2="755" y2="159.83" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="165.83" font-size="18" text-anchor="end" fill="#475f72">70</text>
+  <line x1="96" y1="109.0" x2="755" y2="109.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="115.0" font-size="18" text-anchor="end" fill="#475f72">80</text>
+  <text x="34" y="261" font-size="20" text-anchor="middle" fill="#152f43" transform="rotate(-90 34 261)">Peak demand (MW)</text>
+  <polyline points="161.90,311.82 733.03,129.46" fill="none" stroke="#007675" stroke-width="3" stroke-linejoin="round" />
+  <line x1="49" y1="75" x2="91" y2="75" stroke="#007675" stroke-width="3" />
+  <text x="104" y="81" font-size="19" text-anchor="start" fill="#152f43">Weekdays</text>
+  <circle cx="70" cy="75" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="161.9" cy="317.42" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="183.87" cy="281.83" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="227.8" cy="302.17" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="271.73" cy="261.5" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="271.73" cy="292.0" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="315.67" cy="271.67" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="359.6" cy="231.0" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="381.57" cy="266.58" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="403.53" cy="241.17" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="425.5" cy="231.0" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="469.43" cy="185.25" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="513.37" cy="190.33" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="535.33" cy="215.75" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="535.33" cy="180.17" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="557.3" cy="195.42" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="579.27" cy="164.92" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="623.2" cy="180.17" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="667.13" cy="170.0" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="689.1" cy="129.33" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="733.03" cy="119.17" r="6.5" fill="#007675" stroke="white" stroke-width="1.6" />
+  <polyline points="139.93,351.44 733.03,208.18" fill="none" stroke="#bc530f" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 6" />
+  <line x1="254" y1="75" x2="296" y2="75" stroke="#bc530f" stroke-width="3" stroke-dasharray="9 6" />
+  <text x="309" y="81" font-size="19" text-anchor="start" fill="#152f43">Weekends</text>
+  <rect x="270" y="70" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="134.93" y="332.75" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="178.87" y="348.0" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="200.83" y="317.5" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="244.77" y="327.67" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="310.67" y="297.17" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="354.6" y="312.42" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="376.57" y="292.08" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="420.5" y="261.58" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="464.43" y="276.83" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="486.4" y="261.58" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="508.37" y="246.33" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="552.3" y="271.75" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="596.23" y="231.08" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="618.2" y="210.75" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="640.17" y="236.17" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="662.13" y="220.92" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="706.07" y="215.83" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <rect x="728.03" y="185.33" width="10" height="10" fill="#bc530f" stroke="white" stroke-width="1.3" />
+  <text x="749" y="81" font-size="17" text-anchor="end" fill="#475f72">Lines show least-squares fits</text>
+</svg>

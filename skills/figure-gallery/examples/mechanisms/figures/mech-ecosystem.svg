@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Water pathways across a wetland</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Water pathways across a wetland</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">A landscape section connects forested uplands, a channel and a marsh.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Solid and dashed arrows distinguish surface runoff from subsurface flow.</text>
+<rect x="40.00" y="138.00" width="720.00" height="284.00" rx="0" fill="#e3ecfb" stroke="none"/>
+<circle cx="684.00" cy="192.00" r="25" fill="#e9b55b" stroke="none" stroke-width="1"/>
+<path d="M40 227Q87 147 181 205T343 222Q490 197 619 262L760 251V422H40Z" stroke="none" stroke-width="0.00" fill="#afc9c4" opacity="1.000" stroke-linejoin="round"/>
+<path d="M40 278Q180 203 376 301T760 281V422H40Z" stroke="none" stroke-width="0.00" fill="#709f85" opacity="1.000" stroke-linejoin="round"/>
+<path d="M40 294Q195 246 303 351T760 308V422H40Z" stroke="none" stroke-width="0.00" fill="#efd5aa" opacity="1.000" stroke-linejoin="round"/>
+<path d="M40 336Q174 312 258 375T572 391L760 339V422H40Z" stroke="none" stroke-width="0.00" fill="#c39868" opacity="1.000" stroke-linejoin="round"/>
+<path d="M229 266Q315 251 310 302T495 334Q646 285 760 329V422H393Q266 410 358 369T288 303Q264 268 229 266Z" stroke="none" stroke-width="0.00" fill="#75b8d7" opacity="1.000" stroke-linejoin="round"/>
+<path d="M72.00,277.00L72.00,229.40" stroke="#496375" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M59.08,234.84L72.00,209.00L84.92,234.84Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M57.35,246.40L72.00,220.56L86.65,246.40Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M55.61,257.96L72.00,232.12L88.39,257.96Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M109.00,266.00L109.00,202.30" stroke="#496375" stroke-width="5.35" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M91.71,209.58L109.00,175.00L126.29,209.58Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M89.39,225.05L109.00,190.47L128.61,225.05Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M87.07,240.52L109.00,205.94L130.93,240.52Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M154.00,261.00L154.00,207.80" stroke="#496375" stroke-width="4.47" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M139.56,213.88L154.00,185.00L168.44,213.88Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M137.62,226.80L154.00,197.92L170.38,226.80Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M135.68,239.72L154.00,210.84L172.32,239.72Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M201.00,270.00L201.00,225.20" stroke="#496375" stroke-width="3.76" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M188.84,230.32L201.00,206.00L213.16,230.32Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M187.21,241.20L201.00,216.88L214.79,241.20Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M185.58,252.08L201.00,227.76L216.42,252.08Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M451,340q-5,-21.75 -9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M451,340q0,-21.75 0.0,-29.0" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M451,340q5,-21.75 9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M513,328q-5,-21.75 -9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M513,328q0,-21.75 0.0,-29.0" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M513,328q5,-21.75 9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M570,321q-5,-21.75 -9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M570,321q0,-21.75 0.0,-29.0" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M570,321q5,-21.75 9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M706,328q-5,-21.75 -9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M706,328q0,-21.75 0.0,-29.0" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M706,328q5,-21.75 9.860000000000001,-20.299999999999997" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M168.00,322.00L223.00,338.00L324.00,387.00" stroke="#173247" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M317.10,378.32L324.00,387.00L312.91,386.95Z" stroke="none" stroke-width="0.00" fill="#173247" opacity="1.000" stroke-linejoin="round"/>
+<text x="77.00" y="367.00" text-anchor="start" fill="#173247" font-size="15" font-weight="700">Seepage</text>
+<path d="M421.00,375.00L509.00,370.00L595.00,361.00" stroke="#345d99" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M584.55,357.27L595.00,361.00L585.55,366.81Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<text x="609.00" y="366.00" text-anchor="start" fill="#173247" font-size="15" font-weight="700">Runoff</text>
+<text x="150.00" y="121.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">Upland</text>
+<text x="400.00" y="121.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">Channel</text>
+<text x="646.00" y="121.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">Marsh</text>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Overhang geometry</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Overhang geometry</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Direct sunlight normal to the facade with a 1.2 m overhang</text>
+  <rect x="60" y="165" width="23" height="270" fill="#93a6ad" />
+  <rect x="60" y="151" width="197.0" height="14" fill="#475f72" />
+  <polyline points="83.00,165.00 257.00,165.00 83.00,311.00" fill="#c6e1ec" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="318.0" y1="113.81" x2="89.13" y2="305.86" stroke="#bc530f" stroke-width="3" />
+  <polyline points="88.03,300.11 83.00,311.00 94.60,307.94" fill="#bc530f" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="160" y="134" font-size="18" text-anchor="middle" fill="#152f43">1.2 m</text>
+  <text x="143" y="200" font-size="18" text-anchor="middle" fill="#152f43">40°</text>
+  <line x1="99" y1="311.0" x2="156" y2="311.0" stroke="#475f72" stroke-width="1.6" />
+  <text x="167" y="318.0" font-size="17" text-anchor="start" fill="#152f43">1.01 m shade</text>
+  <text x="88" y="465" font-size="18" text-anchor="middle" fill="#152f43">Wall</text>
+  <text x="407.0" y="423" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="492.75" y="423" font-size="16" text-anchor="middle" fill="#475f72">15</text>
+  <text x="578.5" y="423" font-size="16" text-anchor="middle" fill="#475f72">30</text>
+  <text x="664.25" y="423" font-size="16" text-anchor="middle" fill="#475f72">45</text>
+  <text x="750.0" y="423" font-size="16" text-anchor="middle" fill="#475f72">60</text>
+  <line x1="407" y1="398.0" x2="750" y2="398.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="397" y="404.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="407" y1="321.0" x2="750" y2="321.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="397" y="327.0" font-size="16" text-anchor="end" fill="#475f72">1</text>
+  <line x1="407" y1="244.0" x2="750" y2="244.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="397" y="250.0" font-size="16" text-anchor="end" fill="#475f72">2</text>
+  <line x1="407" y1="167.0" x2="750" y2="167.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="397" y="173.0" font-size="16" text-anchor="end" fill="#475f72">3</text>
+  <text x="578.5" y="454" font-size="18" text-anchor="middle" fill="#152f43">Sun altitude (°)</text>
+  <text x="407" y="143" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Shadow length (m)</text>
+  <polyline points="407.00,398.00 412.72,396.39 418.43,394.77 424.15,393.16 429.87,391.54 435.58,389.92 441.30,388.29 447.02,386.65 452.73,385.01 458.45,383.37 464.17,381.71 469.88,380.04 475.60,378.36 481.32,376.67 487.03,374.96 492.75,373.24 498.47,371.50 504.18,369.75 509.90,367.98 515.62,366.18 521.33,364.37 527.05,362.53 532.77,360.67 538.48,358.78 544.20,356.86 549.92,354.91 555.63,352.93 561.35,350.92 567.07,348.87 572.78,346.78 578.50,344.65 584.22,342.48 589.93,340.26 595.65,337.99 601.37,335.68 607.08,333.30 612.80,330.87 618.52,328.37 624.23,325.81 629.95,323.18 635.67,320.47 641.38,317.68 647.10,314.80 652.82,311.84 658.53,308.77 664.25,305.60 669.97,302.32 675.68,298.91 681.40,295.38 687.12,291.71 692.83,287.88 698.55,283.90 704.27,279.73 709.98,275.38 715.70,270.82 721.42,266.04 727.13,261.01 732.85,255.72 738.57,250.13 744.28,244.22 750.00,237.96" fill="none" stroke="#235899" stroke-width="3" stroke-linejoin="round" />
+  <line x1="635.67" y1="398.0" x2="635.67" y2="320.47" stroke="#475f72" stroke-width="1.5" stroke-dasharray="5 4" />
+  <circle cx="635.67" cy="320.47" r="7" fill="#bc530f" stroke="white" stroke-width="1.6" />
+</svg>

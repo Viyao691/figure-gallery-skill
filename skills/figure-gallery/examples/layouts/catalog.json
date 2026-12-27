@@ -1,0 +1,384 @@
+[
+  {
+    "id": "layout-calendar",
+    "title": "月度日历热图",
+    "kind": "日历热图",
+    "tags": [
+      "日历",
+      "时间序列",
+      "月度",
+      "calendar",
+      "heatmap"
+    ],
+    "description": "按真实星期排列，比较月内各日数值。非当月格子留白，缺测和零降水分开处理。",
+    "image": "figures/layout-calendar.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_calendar"
+  },
+  {
+    "id": "layout-retention",
+    "title": "出流机制与削峰率",
+    "kind": "原理与科学插画",
+    "tags": [
+      "水文",
+      "调蓄",
+      "削峰率",
+      "reservoir",
+      "peak attenuation"
+    ],
+    "description": "左侧用蓄水池说明来水与出流，右侧按相同基准比较流量峰值及其相对降幅。",
+    "image": "figures/layout-retention.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_retention"
+  },
+  {
+    "id": "layout-outflow",
+    "title": "出流曲线与方案对比",
+    "kind": "折线图",
+    "tags": [
+      "情景",
+      "出流",
+      "洪峰",
+      "水文",
+      "outflow",
+      "hydrograph"
+    ],
+    "description": "按相同时刻和流量轴对齐来水与两种出流，标出峰值位置。过程线下面积还需结合时段解释。",
+    "image": "figures/layout-outflow.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_outflow"
+  },
+  {
+    "id": "layout-wear",
+    "title": "台阶磨损测量流程",
+    "kind": "测量示意图",
+    "tags": [
+      "磨损",
+      "剖面",
+      "台阶",
+      "measurement",
+      "wear"
+    ],
+    "description": "在踏面固定剖线，以未磨损处为参照测深，沿同一方向绘制横剖面。磨损深度采用向下为正。",
+    "image": "figures/layout-wear.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_wear"
+  },
+  {
+    "id": "layout-schedule",
+    "title": "同轴排程对照",
+    "kind": "甘特图",
+    "tags": [
+      "工期",
+      "资源",
+      "排程",
+      "Gantt",
+      "schedule"
+    ],
+    "description": "复用任务顺序和时间刻度，比较串行排程与可并行任务的完工时间。确认共享资源和依赖允许重叠。",
+    "image": "figures/layout-schedule.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_schedule"
+  },
+  {
+    "id": "layout-farm",
+    "title": "农田生态系统关系图",
+    "kind": "科学插画",
+    "tags": [
+      "农田",
+      "生态",
+      "物质流",
+      "ecosystem",
+      "food web"
+    ],
+    "description": "区分取食关系和养分循环，用箭头注明物质移动方向。连线用于表达关系，不编码通量。",
+    "image": "figures/layout-farm.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_farm"
+  },
+  {
+    "id": "layout-pipeline",
+    "title": "建模流程",
+    "kind": "流程图",
+    "tags": [
+      "建模",
+      "基线",
+      "比较",
+      "模型验证",
+      "pipeline",
+      "modeling"
+    ],
+    "description": "统一输入进入两条建模支路，在同一验证集上比较后用独立数据检验。",
+    "image": "figures/layout-pipeline.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_pipeline"
+  },
+  {
+    "id": "layout-questions",
+    "title": "拆题导图",
+    "kind": "思维导图",
+    "tags": [
+      "拆题",
+      "层级",
+      "问题分解",
+      "mind map",
+      "questions"
+    ],
+    "description": "从总目标展开各项子问题，右侧明确每项可交付的量。树枝只说明归属关系。",
+    "image": "figures/layout-questions.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_questions"
+  },
+  {
+    "id": "layout-balance",
+    "title": "水量平衡原理",
+    "kind": "机理图",
+    "tags": [
+      "水文",
+      "守恒",
+      "入流",
+      "水量平衡",
+      "water balance"
+    ],
+    "description": "给定统一的水量和时间单位，按流入减流出核算存量变化。符号与箭头应互相对应。",
+    "image": "figures/layout-balance.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_balance"
+  },
+  {
+    "id": "layout-shade",
+    "title": "遮阳剖面与参数曲线",
+    "kind": "原理图",
+    "tags": [
+      "遮阳",
+      "角度",
+      "剖面",
+      "参数",
+      "shadow",
+      "geometry"
+    ],
+    "description": "用同一挑檐深度和太阳高度角计算墙面阴影长度。假设日光垂直立面入射，未考虑斜向日照。",
+    "image": "figures/layout-shade.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_shade"
+  },
+  {
+    "id": "layout-flippers",
+    "title": "鳍肢长度分布",
+    "kind": "分布图",
+    "tags": [
+      "直方图",
+      "长度",
+      "分布比较",
+      "flipper",
+      "histogram"
+    ],
+    "description": "按相同分箱并排计数，显示每组样本量。合成数据只用于示意组间分布差异。",
+    "image": "figures/layout-flippers.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_flippers"
+  },
+  {
+    "id": "layout-outcomes",
+    "title": "结局流向图",
+    "kind": "流向图",
+    "tags": [
+      "结局",
+      "桑基图",
+      "队列",
+      "outcome",
+      "sankey"
+    ],
+    "description": "带宽按个数守恒，分别保留完成、未完成和失访，防止失访者被算作失败。",
+    "image": "figures/layout-outcomes.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_outcomes"
+  },
+  {
+    "id": "layout-swimlane",
+    "title": "泳道流程版式",
+    "kind": "泳道图",
+    "tags": [
+      "团队",
+      "职责",
+      "时间",
+      "协作",
+      "swimlane"
+    ],
+    "description": "横向表示阶段顺序，纵向表示负责人。跨泳道箭头明确交接对象。",
+    "image": "figures/layout-swimlane.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_swimlane"
+  },
+  {
+    "id": "layout-layer-before",
+    "title": "有向网络优化前 · 原始节点顺序",
+    "kind": "有向网络图",
+    "tags": [
+      "网络",
+      "布局前后",
+      "分层",
+      "directed network",
+      "before"
+    ],
+    "description": "保留导入时的层内顺序，作为连线交叉的对照。节点与分层优化图完全对应。",
+    "image": "figures/layout-layer-before.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_layer_before"
+  },
+  {
+    "id": "layout-layer-after",
+    "title": "有向网络优化后 · 分层重排",
+    "kind": "有向网络图",
+    "tags": [
+      "网络",
+      "布局前后",
+      "分层",
+      "directed network",
+      "after"
+    ],
+    "description": "固定层次并按前驱节点的平均位置重排，减少交叉。边集与原始顺序图一致。",
+    "image": "figures/layout-layer-after.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_layer_after"
+  },
+  {
+    "id": "layout-cluster-before",
+    "title": "有向网络优化前 · 环形穿插",
+    "kind": "有向网络图",
+    "tags": [
+      "网络",
+      "布局前后",
+      "环形",
+      "directed network",
+      "circular"
+    ],
+    "description": "按两个社群交错的顺序环形布局，用作布局对照。箭头只说明有向联系。",
+    "image": "figures/layout-cluster-before.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_cluster_before"
+  },
+  {
+    "id": "layout-cluster-after",
+    "title": "有向网络优化后 · 社群分离",
+    "kind": "有向网络图",
+    "tags": [
+      "网络",
+      "布局前后",
+      "社群",
+      "directed network",
+      "cluster"
+    ],
+    "description": "将同一社群放在相邻位置，保留跨群联系，边集与环形穿插图一致。",
+    "image": "figures/layout-cluster-after.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_cluster_after"
+  },
+  {
+    "id": "layout-paired",
+    "title": "配对区间与数值列",
+    "kind": "森林图",
+    "tags": [
+      "置信区间",
+      "配对",
+      "误差棒",
+      "forest plot",
+      "paired interval"
+    ],
+    "description": "按行显示配对差值及其区间，右侧数值列与图形对齐。先核实差值方向和配对口径。",
+    "image": "figures/layout-paired.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_paired"
+  },
+  {
+    "id": "layout-boundary",
+    "title": "观测与情景分界",
+    "kind": "情景折线图",
+    "tags": [
+      "时间序列",
+      "预测",
+      "情景",
+      "观测",
+      "forecast",
+      "scenario"
+    ],
+    "description": "情景分支与最后实测点相连，并以竖线说明假设开始时刻。不同假设不代表概率范围。",
+    "image": "figures/layout-boundary.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_boundary"
+  },
+  {
+    "id": "layout-holdout",
+    "title": "独立留出与验证支路",
+    "kind": "流程图",
+    "tags": [
+      "训练",
+      "留出",
+      "验证",
+      "支路",
+      "holdout",
+      "validation"
+    ],
+    "description": "数据先分支，选择与调参只用开发样本。独立留出支路在方案冻结后才参与最终评分。",
+    "image": "figures/layout-holdout.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_holdout"
+  },
+  {
+    "id": "layout-layer-order",
+    "title": "有向网络层内排序对照",
+    "kind": "有向网络图",
+    "tags": [
+      "调整顺序",
+      "层内排序",
+      "前驱重心",
+      "交叉计数",
+      "layer ordering",
+      "crossing count"
+    ],
+    "description": "比较原始顺序和按前驱平均名次排序后的相邻两层。固定源层、边集和间距，用端点顺序反转的边对统计交叉次数。",
+    "image": "figures/layout-layer-order.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_layer_order"
+  },
+  {
+    "id": "layout-word-difficulty",
+    "title": "每日单词难度预测与验证流程",
+    "kind": "流程图",
+    "tags": [
+      "单词难度",
+      "时序留出",
+      "验证反馈",
+      "训练验证测试",
+      "word difficulty",
+      "temporal split",
+      "model selection"
+    ],
+    "description": "以合成词汇稀有度预测每日平均尝试次数。按日期切分，比较回归和基线的验证误差，冻结胜出方案后只在留出期评分一次。",
+    "image": "figures/layout-word-difficulty.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layout_word_difficulty"
+  }
+]

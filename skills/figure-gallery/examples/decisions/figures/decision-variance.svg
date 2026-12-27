@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Sources of forecast uncertainty</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Sources of forecast uncertainty</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Relative contributions change with the forecast horizon.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The three additive variance components are normalized separately at each horizon.</text>
+<text x="96.00" y="129.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Share of total variance (%)</text>
+<text x="96.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">1</text>
+<text x="166.86" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">2</text>
+<text x="237.71" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">3</text>
+<text x="308.57" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">4</text>
+<text x="379.43" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">5</text>
+<text x="450.29" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">6</text>
+<text x="521.14" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">7</text>
+<text x="592.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">8</text>
+<path d="M96.00,383.00L592.00,383.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="84.00" y="388.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">0</text>
+<path d="M96.00,325.75L592.00,325.75" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="84.00" y="330.75" text-anchor="end" fill="#496375" font-size="14" font-weight="400">25</text>
+<path d="M96.00,268.50L592.00,268.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="84.00" y="273.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">50</text>
+<path d="M96.00,211.25L592.00,211.25" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="84.00" y="216.25" text-anchor="end" fill="#496375" font-size="14" font-weight="400">75</text>
+<path d="M96.00,154.00L592.00,154.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="84.00" y="159.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">100</text>
+<path d="M96.00,154.00L96.00,383.00L592.00,383.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="344.00" y="436.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Forecast horizon (months)</text>
+<path d="M96.00,216.45L166.86,239.88L237.71,268.50L308.57,284.86L379.43,302.54L450.29,318.28L521.14,325.75L592.00,332.91" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="96.00" cy="216.45" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="166.86" cy="239.88" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="237.71" cy="268.50" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="308.57" cy="284.86" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="379.43" cy="302.54" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="450.29" cy="318.28" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="521.14" cy="325.75" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="592.00" cy="332.91" r="4.7" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<text x="608.00" y="338.91" text-anchor="start" fill="#087b74" font-size="16" font-weight="700">Demand</text>
+<path d="M96.00,341.36L166.86,325.75L237.71,299.73L308.57,284.86L379.43,271.59L450.29,258.54L521.14,243.96L592.00,229.14" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="96.00" cy="341.36" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="166.86" cy="325.75" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="237.71" cy="299.73" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="308.57" cy="284.86" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="379.43" cy="271.59" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="450.29" cy="258.54" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="521.14" cy="243.96" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<circle cx="592.00" cy="229.14" r="4.7" fill="#ffffff" stroke="#345d99" stroke-width="2"/>
+<text x="608.00" y="235.14" text-anchor="start" fill="#345d99" font-size="16" font-weight="700">Price</text>
+<path d="M96.00,362.18L166.86,354.38L237.71,351.77L308.57,350.29L379.43,345.86L450.29,343.17L521.14,350.29L592.00,357.95" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="96.00" cy="362.18" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="166.86" cy="354.38" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="237.71" cy="351.77" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="308.57" cy="350.29" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="379.43" cy="345.86" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="450.29" cy="343.17" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="521.14" cy="350.29" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<circle cx="592.00" cy="357.95" r="4.7" fill="#ffffff" stroke="#bd512d" stroke-width="2"/>
+<text x="608.00" y="363.95" text-anchor="start" fill="#bd512d" font-size="16" font-weight="700">Interaction</text>
+</svg>

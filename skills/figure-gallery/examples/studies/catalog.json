@@ -1,0 +1,7408 @@
+[
+  {
+    "id": "N01",
+    "title": "中心机制与四类应用",
+    "kind": "科学插画",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N01",
+      "科学插画",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41378-025-00993-5/figures/1",
+    "image": "figures/N01.png",
+    "source": "N01.py",
+    "function": "render"
+  },
+  {
+    "id": "N02",
+    "title": "反应循环与候选构型",
+    "kind": "科学插画",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N02",
+      "科学插画",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-66495-0/figures/1",
+    "image": "figures/N02.png",
+    "source": "N02.py",
+    "function": "render"
+  },
+  {
+    "id": "N03",
+    "title": "局部放大与双支路汇合",
+    "kind": "科学插画",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N03",
+      "科学插画",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-60570-2/figures/1",
+    "image": "figures/N03.png",
+    "source": "N03.py",
+    "function": "render"
+  },
+  {
+    "id": "N04",
+    "title": "制备到细胞内部的跨尺度剖面",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N04",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-68636-5/figures/1",
+    "image": "figures/N04.png",
+    "source": "N04.py",
+    "function": "render"
+  },
+  {
+    "id": "N05",
+    "title": "连续组织界面与干预结果",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N05",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-69382-4/figures/1",
+    "image": "figures/N05.png",
+    "source": "N05.py",
+    "function": "render"
+  },
+  {
+    "id": "N06",
+    "title": "样本变换与编码解码架构",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N06",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-40219-8/figures/1",
+    "image": "figures/N06.png",
+    "source": "N06.py",
+    "function": "render"
+  },
+  {
+    "id": "N07",
+    "title": "生命周期与减排情景",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N07",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-69893-0/figures/1",
+    "image": "figures/N07.png",
+    "source": "N07.py",
+    "function": "render"
+  },
+  {
+    "id": "N08",
+    "title": "系统边界与情景矩阵",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N08",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-024-01743-7/figures/1",
+    "image": "figures/N08.png",
+    "source": "N08.py",
+    "function": "render"
+  },
+  {
+    "id": "N09",
+    "title": "筛选流程与排名证据",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N09",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41587-024-02143-0/figures/1",
+    "image": "figures/N09.png",
+    "source": "N09.py",
+    "function": "render"
+  },
+  {
+    "id": "N10",
+    "title": "应用场景与双管线对照",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N10",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-68659-y/figures/1",
+    "image": "figures/N10.png",
+    "source": "N10.py",
+    "function": "render"
+  },
+  {
+    "id": "N11",
+    "title": "热图与气泡矩阵分层",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N11",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09539-1/figures/1",
+    "image": "figures/N11.png",
+    "source": "N11.py",
+    "function": "render"
+  },
+  {
+    "id": "N12",
+    "title": "原始影像到构成分解",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N12",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09539-1/figures/2",
+    "image": "figures/N12.png",
+    "source": "N12.py",
+    "function": "render"
+  },
+  {
+    "id": "N13",
+    "title": "双条件原始观测与散点汇总",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N13",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09539-1/figures/3",
+    "image": "figures/N13.png",
+    "source": "N13.py",
+    "function": "render"
+  },
+  {
+    "id": "N14",
+    "title": "两套对照下的分布与统计",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N14",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09539-1/figures/4",
+    "image": "figures/N14.png",
+    "source": "N14.py",
+    "function": "render"
+  },
+  {
+    "id": "N15",
+    "title": "共享嵌入坐标的特征小图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N15",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09539-1/figures/5",
+    "image": "figures/N15.png",
+    "source": "N15.py",
+    "function": "render"
+  },
+  {
+    "id": "N16",
+    "title": "阈值筛选与动态响应",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N16",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10432-8/figures/4",
+    "image": "figures/N16.png",
+    "source": "N16.py",
+    "function": "render"
+  },
+  {
+    "id": "N17",
+    "title": "重复干预的时间轨迹与终点",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N17",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10432-8/figures/10",
+    "image": "figures/N17.png",
+    "source": "N17.py",
+    "function": "render"
+  },
+  {
+    "id": "N18",
+    "title": "配对变化与双时间线",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N18",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10432-8/figures/6",
+    "image": "figures/N18.png",
+    "source": "N18.py",
+    "function": "render"
+  },
+  {
+    "id": "N19",
+    "title": "全球定位与区域微图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N19",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-021-03436-z/figures/1",
+    "image": "figures/N19.png",
+    "source": "N19.py",
+    "function": "render",
+    "upstream": "https://github.com/rhugonnet/ww_tvol_study/blob/dbd4d059c4bc53d4ddb225d852eec7be4865f913/figures/fig_1_world_tdh.py",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N20",
+    "title": "多源数据管线与独立验证",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N20",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-021-03436-z/figures/5",
+    "image": "figures/N20.png",
+    "source": "N20.py",
+    "function": "render"
+  },
+  {
+    "id": "N21",
+    "title": "同一投影下的多变量差值",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N21",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-021-03436-z/figures/4",
+    "image": "figures/N21.png",
+    "source": "N21.py",
+    "function": "render"
+  },
+  {
+    "id": "N22",
+    "title": "误差模型与逐步过滤",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N22",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-021-03436-z/figures/7",
+    "image": "figures/N22.png",
+    "source": "N22.py",
+    "function": "render"
+  },
+  {
+    "id": "N23",
+    "title": "卷对卷工艺与显微证据",
+    "kind": "材料与工艺",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N23",
+      "材料与工艺",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adfm.202308039",
+    "image": "figures/N23.png",
+    "source": "N23.py",
+    "function": "render"
+  },
+  {
+    "id": "N24",
+    "title": "同构骨架与表面变化",
+    "kind": "材料与工艺",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N24",
+      "材料与工艺",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.202303974#page=3",
+    "image": "figures/N24.png",
+    "source": "N24.py",
+    "function": "render"
+  },
+  {
+    "id": "N25",
+    "title": "分段峰值扫描与相关矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N25",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10992-9/figures/1",
+    "image": "figures/N25.png",
+    "source": "N25.py",
+    "function": "render"
+  },
+  {
+    "id": "N26",
+    "title": "网络总览与四列路径分解",
+    "kind": "网络与流向",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N26",
+      "网络与流向",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.sciencedirect.com/science/article/pii/S1934590926002729",
+    "image": "figures/N26.png",
+    "source": "N26.py",
+    "function": "render"
+  },
+  {
+    "id": "N27",
+    "title": "二维响应表与三维交互曲面",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N27",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-65441-4/figures/2",
+    "image": "figures/N27.png",
+    "source": "N27.py",
+    "function": "render"
+  },
+  {
+    "id": "N28",
+    "title": "分组柱上的原始点与误差",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N28",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-025-65441-4/figures/3",
+    "image": "figures/N28.png",
+    "source": "N28.py",
+    "function": "render"
+  },
+  {
+    "id": "N29",
+    "title": "单一路径族的四轴带图",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N29",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.sciencedirect.com/science/article/pii/S1934590926002729",
+    "image": "figures/N29.png",
+    "source": "N29.py",
+    "function": "render"
+  },
+  {
+    "id": "N30",
+    "title": "全球站点预测差值地图",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N30",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-024-07145-1/figures/1",
+    "image": "figures/N30.png",
+    "source": "N30.py",
+    "function": "render",
+    "upstream": "https://github.com/google-research-datasets/global_streamflow_model_paper/blob/1e88caf06120fc16a8ed61da310d32dfdfe87a13/notebooks/figure_1_global_f1_scores_map.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N31",
+    "title": "精确率与召回率的双层箱线图",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N31",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-024-07145-1/figures/2",
+    "image": "figures/N31.png",
+    "source": "N31.py",
+    "function": "render",
+    "upstream": "https://github.com/google-research-datasets/global_streamflow_model_paper/blob/1e88caf06120fc16a8ed61da310d32dfdfe87a13/notebooks/figure_2_return_period_reliability_distributions.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N32",
+    "title": "预报提前量与重现期的箱线矩阵",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N32",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-024-07145-1/figures/3",
+    "image": "figures/N32.png",
+    "source": "N32.py",
+    "function": "render",
+    "upstream": "https://github.com/google-research-datasets/global_streamflow_model_paper/blob/1e88caf06120fc16a8ed61da310d32dfdfe87a13/notebooks/figure_3_lead_time_reliability_distributions.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N33",
+    "title": "经济损失总量与空间分布联排",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N33",
+      "矩阵与多面板",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-024-07147-z/figures/1",
+    "image": "figures/N33.png",
+    "source": "N33.py",
+    "function": "render"
+  },
+  {
+    "id": "N34",
+    "title": "两种情景下的区域损失排行",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N34",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-024-07147-z/figures/2",
+    "image": "figures/N34.png",
+    "source": "N34.py",
+    "function": "render"
+  },
+  {
+    "id": "N35",
+    "title": "供应链损失的双向条形剖面",
+    "kind": "网络与流向",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N35",
+      "网络与流向",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-024-07147-z/figures/4",
+    "image": "figures/N35.png",
+    "source": "N35.py",
+    "function": "render"
+  },
+  {
+    "id": "N36",
+    "title": "累计暴露曲线与阈值分布",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N36",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08907-1/figures/1",
+    "image": "figures/N36.png",
+    "source": "N36.py",
+    "function": "render",
+    "upstream": "https://github.com/VUB-HYDR/2025_Grant_etal_Nature/blob/0d35df5bfb4a25bc863ea86c98d3c8adae8a0232/plot_ms.py#L49",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N37",
+    "title": "世代风险与升温情景的联动地图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N37",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08907-1/figures/2",
+    "image": "figures/N37.png",
+    "source": "N37.py",
+    "function": "render",
+    "upstream": "https://github.com/VUB-HYDR/2025_Grant_etal_Nature/blob/0d35df5bfb4a25bc863ea86c98d3c8adae8a0232/plot_ms.py#L2370",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N38",
+    "title": "六类极端事件的世代风险热图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N38",
+      "矩阵与多面板",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-025-08907-1/figures/3",
+    "image": "figures/N38.png",
+    "source": "N38.py",
+    "function": "render",
+    "upstream": "https://github.com/VUB-HYDR/2025_Grant_etal_Nature/blob/0d35df5bfb4a25bc863ea86c98d3c8adae8a0232/plot_ms.py",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N39",
+    "title": "脆弱人群地图与对称人口条形图",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N39",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08907-1/figures/4",
+    "image": "figures/N39.png",
+    "source": "N39.py",
+    "function": "render",
+    "upstream": "https://github.com/VUB-HYDR/2025_Grant_etal_Nature/blob/0d35df5bfb4a25bc863ea86c98d3c8adae8a0232/plot_ms.py#L6793",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N40",
+    "title": "概率天气预报的逐步生成示意",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N40",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-08252-9/figures/1",
+    "image": "figures/N40.png",
+    "source": "N40.py",
+    "function": "render"
+  },
+  {
+    "id": "N41",
+    "title": "集合预报场与气旋路径对比",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N41",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-08252-9/figures/2",
+    "image": "figures/N41.png",
+    "source": "N41.py",
+    "function": "render"
+  },
+  {
+    "id": "N42",
+    "title": "分层预报评分与校准诊断",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N42",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-08252-9/figures/3",
+    "image": "figures/N42.png",
+    "source": "N42.py",
+    "function": "render"
+  },
+  {
+    "id": "N43",
+    "title": "风电与气旋的并列预测检验",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N43",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-08252-9/figures/4",
+    "image": "figures/N43.png",
+    "source": "N43.py",
+    "function": "render"
+  },
+  {
+    "id": "N44",
+    "title": "材料发现的闭环算法与证据组图",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N44",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06735-9/figures/1",
+    "image": "figures/N44.png",
+    "source": "N44.py",
+    "function": "render"
+  },
+  {
+    "id": "N45",
+    "title": "候选规模与物性一致性四联图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N45",
+      "矩阵与多面板",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-023-06735-9/figures/2",
+    "image": "figures/N45.png",
+    "source": "N45.py",
+    "function": "render"
+  },
+  {
+    "id": "N46",
+    "title": "四城绿地与降温效应地图矩阵",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N46",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-51355-0/figures/1",
+    "image": "figures/N46.png",
+    "source": "N46.py",
+    "function": "render"
+  },
+  {
+    "id": "N47",
+    "title": "全球城市点图与纬度剖面及雨云图",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N47",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-024-51355-0/figures/2",
+    "image": "figures/N47.png",
+    "source": "N47.py",
+    "function": "render"
+  },
+  {
+    "id": "N48",
+    "title": "双回归散点与路径系数组图",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N48",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-51355-0/figures/4",
+    "image": "figures/N48.png",
+    "source": "N48.py",
+    "function": "render"
+  },
+  {
+    "id": "N49",
+    "title": "逐小时电力调度的多情景堆叠图",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N49",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-020-16184-x/figures/3",
+    "image": "figures/N49.png",
+    "source": "N49.py",
+    "function": "render"
+  },
+  {
+    "id": "N50",
+    "title": "区域供需堆叠柱和输电流向地图",
+    "kind": "网络与流向",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N50",
+      "网络与流向",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-020-16184-x/figures/7",
+    "image": "figures/N50.png",
+    "source": "N50.py",
+    "function": "render"
+  },
+  {
+    "id": "N51",
+    "title": "扰动场景下的容量与发电构成",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N51",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-020-16184-x/figures/8",
+    "image": "figures/N51.png",
+    "source": "N51.py",
+    "function": "render"
+  },
+  {
+    "id": "N52",
+    "title": "电池寿命预测的四段模型流程",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N52",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-66819-0/figures/1",
+    "image": "figures/N52.png",
+    "source": "N52.py",
+    "function": "render"
+  },
+  {
+    "id": "N53",
+    "title": "退化轨迹与预测一致性矩阵",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N53",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-66819-0/figures/3",
+    "image": "figures/N53.png",
+    "source": "N53.py",
+    "function": "render"
+  },
+  {
+    "id": "N54",
+    "title": "不同阶段的分裂小提琴误差矩阵",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N54",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-66819-0/figures/5",
+    "image": "figures/N54.png",
+    "source": "N54.py",
+    "function": "render"
+  },
+  {
+    "id": "N55",
+    "title": "从卫星影像到城市流量的预测架构",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N55",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-65373-z/figures/1",
+    "image": "figures/N55.png",
+    "source": "N55.py",
+    "function": "render"
+  },
+  {
+    "id": "N56",
+    "title": "流量实测与预测地图及分层误差",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N56",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-65373-z/figures/2",
+    "image": "figures/N56.png",
+    "source": "N56.py",
+    "function": "render",
+    "upstream": "https://github.com/GeoDS/Imagery2Flow/blob/1b9322739864134f94b07e9897c525c814502566/code/figs.ipynb",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N57",
+    "title": "城市间迁移性能的四联热图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N57",
+      "矩阵与多面板",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-025-65373-z/figures/5",
+    "image": "figures/N57.png",
+    "source": "N57.py",
+    "function": "render"
+  },
+  {
+    "id": "N58",
+    "title": "足球传球网络与邻接矩阵对读",
+    "kind": "网络与流向",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N58",
+      "网络与流向",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41598-020-76835-3/figures/1",
+    "image": "figures/N58.png",
+    "source": "N58.py",
+    "function": "render"
+  },
+  {
+    "id": "N59",
+    "title": "多场比赛的网络比较流程",
+    "kind": "算法与流程",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N59",
+      "算法与流程",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41598-020-76835-3/figures/2",
+    "image": "figures/N59.png",
+    "source": "N59.py",
+    "function": "render"
+  },
+  {
+    "id": "N60",
+    "title": "网格粒度检验与主客场一致性",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N60",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41598-020-76835-3/figures/3",
+    "image": "figures/N60.png",
+    "source": "N60.py",
+    "function": "render"
+  },
+  {
+    "id": "N61",
+    "title": "带边际箱线图的分组散点",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N61",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-018-07992-3/figures/1",
+    "image": "figures/N61.png",
+    "source": "N61.py",
+    "function": "render",
+    "upstream": "https://github.com/karkman/crassphage_project/blob/19a5536d96ff021b191b7aa1ac9e8f28745ea6d6/README.Rmd#L108",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N62",
+    "title": "分组拟合线与点形双编码",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N62",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-018-07992-3/figures/2",
+    "image": "figures/N62.png",
+    "source": "N62.py",
+    "function": "render",
+    "upstream": "https://github.com/karkman/crassphage_project/blob/19a5536d96ff021b191b7aa1ac9e8f28745ea6d6/README.Rmd#L150",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N63",
+    "title": "五场比赛与三类机会的球场热图",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N63",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41598-021-89184-6/figures/2",
+    "image": "figures/N63.png",
+    "source": "N63.py",
+    "function": "render",
+    "upstream": "https://github.com/luisjordana/landscape-passing-opportunities/blob/a5680cc7735cbe5f4b49794fdb04f3688e5efd04/heatmap_creation.m",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N64",
+    "title": "排放与电价的多年度策略散点",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N64",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-40337-3/figures/2",
+    "image": "figures/N64.png",
+    "source": "N64.py",
+    "function": "render",
+    "upstream": "https://github.com/switch-model/switch-china-open-model/blob/4265043ab2842a87255c7b3d0fcb7f03e4233f4f/peng_et_al_nc_2023/Fig2_Trade-off%20between%20national%20CO2%20and%20system%20costs.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N65",
+    "title": "供需两类地区的正负能量平衡柱",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N65",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-40337-3/figures/4",
+    "image": "figures/N65.png",
+    "source": "N65.py",
+    "function": "render",
+    "upstream": "https://github.com/switch-model/switch-china-open-model/blob/4265043ab2842a87255c7b3d0fcb7f03e4233f4f/peng_et_al_nc_2023/Fig4_Energy%20balance%20of%20two%20provinces.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N66",
+    "title": "威胁类型与物种保护缺口九宫格",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N66",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-07498-7/figures/2",
+    "image": "figures/N66.png",
+    "source": "N66.py",
+    "function": "render",
+    "upstream": "https://github.com/rasenior/ConservationActions/blob/1da79f6bbec1fa70fdadf537a3ce8f652019ec59/code/7.figures_ctry_maps.Rmd",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N67",
+    "title": "动物剪影中的类别占比矩阵",
+    "kind": "科学插画",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N67",
+      "科学插画",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-07498-7/figures/4",
+    "image": "figures/N67.png",
+    "source": "N67.py",
+    "function": "render",
+    "upstream": "https://github.com/rasenior/ConservationActions/blob/1da79f6bbec1fa70fdadf537a3ce8f652019ec59/code/7.figures.Rmd",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N68",
+    "title": "从物种出现矩阵到多样性指标",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N68",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08814-5/figures/1",
+    "image": "figures/N68.png",
+    "source": "N68.py",
+    "function": "render"
+  },
+  {
+    "id": "N69",
+    "title": "生态响应与样地分布的上下联图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N69",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08814-5/figures/2",
+    "image": "figures/N69.png",
+    "source": "N69.py",
+    "function": "render"
+  },
+  {
+    "id": "N70",
+    "title": "食物网选取策略与可行域",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N70",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-64179-3/figures/1",
+    "image": "figures/N70.png",
+    "source": "N70.py",
+    "function": "render"
+  },
+  {
+    "id": "N71",
+    "title": "多策略的生态与经济双目标对照",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N71",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-64179-3/figures/2",
+    "image": "figures/N71.png",
+    "source": "N71.py",
+    "function": "render",
+    "upstream": "https://github.com/AWernerCode/Multi_fishery/blob/6442e476c2068734fea75b1912df77bdd4ca3b28/Werner_et_al_2025/Code/dataset_and_images/Figures_for_paper.R#L10",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N72",
+    "title": "不同营养级的生物量变化箱线图",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N72",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-64179-3/figures/3",
+    "image": "figures/N72.png",
+    "source": "N72.py",
+    "function": "render",
+    "upstream": "https://github.com/AWernerCode/Multi_fishery/blob/6442e476c2068734fea75b1912df77bdd4ca3b28/Werner_et_al_2025/Code/dataset_and_images/Figures_for_paper.R#L185",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N73",
+    "title": "多情景散点与合并样本的主次布局",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N73",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-64179-3/figures/4",
+    "image": "figures/N73.png",
+    "source": "N73.py",
+    "function": "render",
+    "upstream": "https://github.com/AWernerCode/Multi_fishery/blob/6442e476c2068734fea75b1912df77bdd4ca3b28/Werner_et_al_2025/Code/dataset_and_images/Figures_for_paper.R#L217",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N74",
+    "title": "固定坐标的多指标响应散点组图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N74",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-64179-3/figures/5",
+    "image": "figures/N74.png",
+    "source": "N74.py",
+    "function": "render",
+    "upstream": "https://github.com/AWernerCode/Multi_fishery/blob/6442e476c2068734fea75b1912df77bdd4ca3b28/Werner_et_al_2025/Code/dataset_and_images/Figures_for_paper.R#L394",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N75",
+    "title": "夏奥会东道主奖牌矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N75",
+      "矩阵与多面板",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41598-022-27259-8/figures/1",
+    "image": "figures/N75.png",
+    "source": "N75.py",
+    "function": "render"
+  },
+  {
+    "id": "N76",
+    "title": "两种零膨胀模型的拟合偏差点图",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N76",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41598-022-27259-8/figures/3",
+    "image": "figures/N76.png",
+    "source": "N76.py",
+    "function": "render"
+  },
+  {
+    "id": "N77",
+    "title": "陆海对照的二维密度与边际分布",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N77",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-53241-1/figures/1",
+    "image": "figures/N77.png",
+    "source": "N77.py",
+    "function": "render",
+    "upstream": "https://github.com/FRBCesab/pelagic/blob/8b16c32b815a77a05e70a338fa7bf02d817b3ff1/analyses/figure_1.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N78",
+    "title": "陆海因素重要性的极坐标条形组图",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N78",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-53241-1/figures/3",
+    "image": "figures/N78.png",
+    "source": "N78.py",
+    "function": "render",
+    "upstream": "https://github.com/FRBCesab/pelagic/blob/8b16c32b815a77a05e70a338fa7bf02d817b3ff1/analyses/fig2.R",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N79",
+    "title": "九项因素的局部响应曲线",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N79",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-024-53241-1/figures/4",
+    "image": "figures/N79.png",
+    "source": "N79.py",
+    "function": "render",
+    "upstream": "https://github.com/FRBCesab/pelagic/blob/8b16c32b815a77a05e70a338fa7bf02d817b3ff1/analyses/Fig3.R",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N80",
+    "title": "保护优先等级和可实施性地图",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N80",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-53241-1/figures/6",
+    "image": "figures/N80.png",
+    "source": "N80.py",
+    "function": "render",
+    "upstream": "https://github.com/FRBCesab/pelagic/tree/8b16c32b815a77a05e70a338fa7bf02d817b3ff1/analyses",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N81",
+    "title": "几何求解中的神经与符号协作",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N81",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-023-06747-5/figures/1",
+    "image": "figures/N81.png",
+    "source": "N81.py",
+    "function": "render"
+  },
+  {
+    "id": "N82",
+    "title": "从几何构造到依赖图再到样本",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N82",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06747-5/figures/3",
+    "image": "figures/N82.png",
+    "source": "N82.py",
+    "function": "render"
+  },
+  {
+    "id": "N83",
+    "title": "证明长度分布与典型几何实例",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N83",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06747-5/figures/4",
+    "image": "figures/N83.png",
+    "source": "N83.py",
+    "function": "render"
+  },
+  {
+    "id": "N84",
+    "title": "推导文本与几何构造逐项对应",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N84",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-023-06747-5/figures/5",
+    "image": "figures/N84.png",
+    "source": "N84.py",
+    "function": "render"
+  },
+  {
+    "id": "N85",
+    "title": "假设生成与数学验证的反馈环",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N85",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-021-04086-x/figures/1",
+    "image": "figures/N85.png",
+    "source": "N85.py",
+    "function": "render"
+  },
+  {
+    "id": "N86",
+    "title": "特征贡献排序与二维密度证据",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N86",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-021-04086-x/figures/3",
+    "image": "figures/N86.png",
+    "source": "N86.py",
+    "function": "render",
+    "upstream": "https://github.com/google-deepmind/mathematics_conjectures/blob/8302f29101019434e5a0a25807a4e42cd9d96414/knot_theory.ipynb",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N87",
+    "title": "三角矩阵与网络子结构验证",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N87",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-021-04086-x/figures/5",
+    "image": "figures/N87.png",
+    "source": "N87.py",
+    "function": "render",
+    "upstream": "https://github.com/google-deepmind/mathematics_conjectures/blob/8302f29101019434e5a0a25807a4e42cd9d96414/representation_theory.ipynb",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N88",
+    "title": "物理方程与神经模块的混合模型",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N88",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-07744-y/figures/1",
+    "image": "figures/N88.png",
+    "source": "N88.py",
+    "function": "render"
+  },
+  {
+    "id": "N89",
+    "title": "随时效变化的误差曲线和全球评分",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N89",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-07744-y/figures/2",
+    "image": "figures/N89.png",
+    "source": "N89.py",
+    "function": "render"
+  },
+  {
+    "id": "N90",
+    "title": "天气场连续快照与局部放大",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N90",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-07744-y/figures/3",
+    "image": "figures/N90.png",
+    "source": "N90.py",
+    "function": "render"
+  },
+  {
+    "id": "N91",
+    "title": "气候模拟的时间趋势与空间偏差",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N91",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-024-07744-y/figures/4",
+    "image": "figures/N91.png",
+    "source": "N91.py",
+    "function": "render"
+  },
+  {
+    "id": "N92",
+    "title": "仿生传感器的部位与信号对应图",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N92",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-48903-z/figures/1",
+    "image": "figures/N92.png",
+    "source": "N92.py",
+    "function": "render"
+  },
+  {
+    "id": "N93",
+    "title": "多材料器件的分层结构与变形证据",
+    "kind": "材料与工艺",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N93",
+      "材料与工艺",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-48903-z/figures/2",
+    "image": "figures/N93.png",
+    "source": "N93.py",
+    "function": "render"
+  },
+  {
+    "id": "N94",
+    "title": "锂矿到电池正极的多阶段桑基图",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N94",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-46418-1/figures/2",
+    "image": "figures/N94.png",
+    "source": "N94.py",
+    "function": "render",
+    "upstream": "https://github.com/acheng98/ev-battery-chemistry-supply-chain-vulnerabilities/blob/6fbf2a5697dbcb027572f294657c029ea176b39f/SankeyData.py",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N95",
+    "title": "供应中断的敏感性场景矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N95",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-46418-1/figures/4",
+    "image": "figures/N95.png",
+    "source": "N95.py",
+    "function": "render"
+  },
+  {
+    "id": "N96",
+    "title": "化石原料和循环替代路径对照",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N96",
+      "系统边界与情景",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41893-022-01054-9/figures/1",
+    "image": "figures/N96.png",
+    "source": "N96.py",
+    "function": "render"
+  },
+  {
+    "id": "N97",
+    "title": "相对环境阈值的极坐标分组柱",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N97",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41893-022-01054-9/figures/2",
+    "image": "figures/N97.png",
+    "source": "N97.py",
+    "function": "render"
+  },
+  {
+    "id": "N98",
+    "title": "环境足迹的正负贡献分解",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N98",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41893-022-01054-9/figures/4",
+    "image": "figures/N98.png",
+    "source": "N98.py",
+    "function": "render"
+  },
+  {
+    "id": "N99",
+    "title": "资源消耗与回收率的可行边界",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N99",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41893-022-01054-9/figures/5",
+    "image": "figures/N99.png",
+    "source": "N99.py",
+    "function": "render"
+  },
+  {
+    "id": "N100",
+    "title": "电池产能结构与增长轨迹",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N100",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-023-01355-z/figures/1",
+    "image": "figures/N100.png",
+    "source": "N100.py",
+    "function": "render"
+  },
+  {
+    "id": "N101",
+    "title": "工序变化与能耗矩阵的连线对照",
+    "kind": "材料与工艺",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N101",
+      "材料与工艺",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-023-01355-z/figures/2",
+    "image": "figures/N101.png",
+    "source": "N101.py",
+    "function": "render"
+  },
+  {
+    "id": "N102",
+    "title": "能耗变化的分段贡献柱",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N102",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-023-01355-z/figures/5",
+    "image": "figures/N102.png",
+    "source": "N102.py",
+    "function": "render"
+  },
+  {
+    "id": "N103",
+    "title": "充电负荷从个体到电网的流程",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N103",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-022-01105-7/figures/1",
+    "image": "figures/N103.png",
+    "source": "N103.py",
+    "function": "render",
+    "upstream": "https://github.com/Stanford-Sustainable-Systems-Lab/speech-grid-impact/blob/002cb137b5bd4e9cc9a8c01613118b18a2a6c20f/EVDemandModel_EVScenarios/Plotting/paperfig1_2a_loadprofiles.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N104",
+    "title": "充电需求日内剖面小多图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N104",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-022-01105-7/figures/2",
+    "image": "figures/N104.png",
+    "source": "N104.py",
+    "function": "render",
+    "upstream": "https://github.com/Stanford-Sustainable-Systems-Lab/speech-grid-impact/blob/002cb137b5bd4e9cc9a8c01613118b18a2a6c20f/EVDemandModel_EVScenarios/Plotting/paperfig1_2a_loadprofiles.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N105",
+    "title": "负荷峰值与时刻的联合诊断",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N105",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-022-01105-7/figures/3",
+    "image": "figures/N105.png",
+    "source": "N105.py",
+    "function": "render",
+    "upstream": "https://github.com/Stanford-Sustainable-Systems-Lab/speech-grid-impact/blob/002cb137b5bd4e9cc9a8c01613118b18a2a6c20f/GridModel_GridImpact/MainPlotting/paperfig3ab_peakdemandincreases.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N106",
+    "title": "充电控制策略的多指标曲线",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N106",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-022-01105-7/figures/6",
+    "image": "figures/N106.png",
+    "source": "N106.py",
+    "function": "render",
+    "upstream": "https://github.com/Stanford-Sustainable-Systems-Lab/speech-grid-impact/blob/002cb137b5bd4e9cc9a8c01613118b18a2a6c20f/GridModel_GridImpact/MainPlotting/paperfig6a_emissions.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N107",
+    "title": "重型车辆电池成本预测与局部放大",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N107",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41560-024-01531-9/figures/1",
+    "image": "figures/N107.png",
+    "source": "N107.py",
+    "function": "render"
+  },
+  {
+    "id": "N108",
+    "title": "全球塑料循环的闭环物质流",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N108",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-025-02169-5/figures/1",
+    "image": "figures/N108.png",
+    "source": "N108.py",
+    "function": "render"
+  },
+  {
+    "id": "N109",
+    "title": "分链贸易流与区域净额联图",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N109",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-025-02169-5/figures/2",
+    "image": "figures/N109.png",
+    "source": "N109.py",
+    "function": "render"
+  },
+  {
+    "id": "N110",
+    "title": "产品存量与废弃物流的分层拆解",
+    "kind": "网络与流向",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N110",
+      "网络与流向",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s43247-025-02169-5/figures/4",
+    "image": "figures/N110.png",
+    "source": "N110.py",
+    "function": "render"
+  },
+  {
+    "id": "N111",
+    "title": "净零能源情景的五步图解",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N111",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-025-01898-3/figures/1",
+    "image": "figures/N111.png",
+    "source": "N111.py",
+    "function": "render"
+  },
+  {
+    "id": "N112",
+    "title": "四类未来情景的分部门雷达图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N112",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-025-01898-3/figures/3",
+    "image": "figures/N112.png",
+    "source": "N112.py",
+    "function": "render"
+  },
+  {
+    "id": "N113",
+    "title": "多情景预测线与外部基准范围",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N113",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-025-01898-3/figures/4",
+    "image": "figures/N113.png",
+    "source": "N113.py",
+    "function": "render"
+  },
+  {
+    "id": "N114",
+    "title": "多源气象观测的编码预测解码流程",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N114",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08897-0/figures/1",
+    "image": "figures/N114.png",
+    "source": "N114.py",
+    "function": "render"
+  },
+  {
+    "id": "N115",
+    "title": "预报场实况场与差值场的三列对照",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N115",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08897-0/figures/3",
+    "image": "figures/N115.png",
+    "source": "N115.py",
+    "function": "render"
+  },
+  {
+    "id": "N116",
+    "title": "消融实验的时间热矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N116",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08897-0/figures/4",
+    "image": "figures/N116.png",
+    "source": "N116.py",
+    "function": "render"
+  },
+  {
+    "id": "N117",
+    "title": "站点预报误差与分区汇总",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N117",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08897-0/figures/5",
+    "image": "figures/N117.png",
+    "source": "N117.py",
+    "function": "render"
+  },
+  {
+    "id": "N118",
+    "title": "博弈网络的状态切换对照",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N118",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://doi.org/10.1371/journal.pcbi.1007557.g001",
+    "image": "figures/N118.png",
+    "source": "N118.py",
+    "function": "render",
+    "upstream": "https://github.com/specialistgeneralist/Collaborating2Cooperate/blob/47fb61fcb579168ccba562a3ebf3da3d7ba4a280/fig_networks.m",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N119",
+    "title": "合作水平的双参数等值面板",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N119",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://doi.org/10.1371/journal.pcbi.1007557.g002",
+    "image": "figures/N119.png",
+    "source": "N119.py",
+    "function": "render",
+    "upstream": "https://github.com/specialistgeneralist/Collaborating2Cooperate/blob/47fb61fcb579168ccba562a3ebf3da3d7ba4a280/fig_contours.m",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N120",
+    "title": "重复模拟轨迹与均值收敛",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N120",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://doi.org/10.1371/journal.pcbi.1007557.g003",
+    "image": "figures/N120.png",
+    "source": "N120.py",
+    "function": "render",
+    "upstream": "https://github.com/specialistgeneralist/Collaborating2Cooperate/blob/47fb61fcb579168ccba562a3ebf3da3d7ba4a280/fig_timeseries.m",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N121",
+    "title": "不同稀疏度下的节点行为",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N121",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://doi.org/10.1371/journal.pcbi.1007557.g004",
+    "image": "figures/N121.png",
+    "source": "N121.py",
+    "function": "render",
+    "upstream": "https://github.com/specialistgeneralist/Collaborating2Cooperate/blob/47fb61fcb579168ccba562a3ebf3da3d7ba4a280/fig_networks.m",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N122",
+    "title": "轨道交通与接驳巴士双层网络",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N122",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://doi.org/10.1371/journal.pone.0277577.g002",
+    "image": "figures/N122.png",
+    "source": "N122.py",
+    "function": "render"
+  },
+  {
+    "id": "N123",
+    "title": "真实地铁线路与抽象子网并排",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N123",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://doi.org/10.1371/journal.pone.0277577.g004",
+    "image": "figures/N123.png",
+    "source": "N123.py",
+    "function": "render"
+  },
+  {
+    "id": "N124",
+    "title": "多条候选接驳线路的弧线图",
+    "kind": "网络与流向",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N124",
+      "网络与流向",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://doi.org/10.1371/journal.pone.0277577.g005",
+    "image": "figures/N124.png",
+    "source": "N124.py",
+    "function": "render"
+  },
+  {
+    "id": "N125",
+    "title": "多国铁路延误的并列网络地图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N125",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://doi.org/10.1371/journal.pone.0246077.g001",
+    "image": "figures/N125.png",
+    "source": "N125.py",
+    "function": "render"
+  },
+  {
+    "id": "N126",
+    "title": "级联延误的空间序列与时间轨迹",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N126",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://doi.org/10.1371/journal.pone.0246077.g002",
+    "image": "figures/N126.png",
+    "source": "N126.py",
+    "function": "render"
+  },
+  {
+    "id": "N127",
+    "title": "观测与仿真的双地图加时间曲线",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N127",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://doi.org/10.1371/journal.pone.0246077.g003",
+    "image": "figures/N127.png",
+    "source": "N127.py",
+    "function": "render"
+  },
+  {
+    "id": "N128",
+    "title": "延误来源的正负分层时间图",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N128",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://doi.org/10.1371/journal.pone.0246077.g004",
+    "image": "figures/N128.png",
+    "source": "N128.py",
+    "function": "render"
+  },
+  {
+    "id": "N129",
+    "title": "干预时机与预测性能的三角矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N129",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://doi.org/10.1371/journal.pone.0246077.g005",
+    "image": "figures/N129.png",
+    "source": "N129.py",
+    "function": "render"
+  },
+  {
+    "id": "N130",
+    "title": "气旋集合预报的轨迹与概率锥",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N130",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10953-2/figures/1",
+    "image": "figures/N130.png",
+    "source": "N130.py",
+    "function": "render"
+  },
+  {
+    "id": "N131",
+    "title": "预报提前量与气旋误差",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N131",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10953-2/figures/2",
+    "image": "figures/N131.png",
+    "source": "N131.py",
+    "function": "render"
+  },
+  {
+    "id": "N132",
+    "title": "集合预报的校准与技巧评分",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N132",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10953-2/figures/3",
+    "image": "figures/N132.png",
+    "source": "N132.py",
+    "function": "render"
+  },
+  {
+    "id": "N133",
+    "title": "预报价值随成本比的变化",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N133",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10953-2/figures/4",
+    "image": "figures/N133.png",
+    "source": "N133.py",
+    "function": "render"
+  },
+  {
+    "id": "N134",
+    "title": "共识预报的改进幅度",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N134",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10953-2/figures/5",
+    "image": "figures/N134.png",
+    "source": "N134.py",
+    "function": "render"
+  },
+  {
+    "id": "N135",
+    "title": "红树林幼苗定植时间窗",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N135",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-11089-z/figures/1",
+    "image": "figures/N135.png",
+    "source": "N135.py",
+    "function": "render"
+  },
+  {
+    "id": "N136",
+    "title": "红树林沿岸样点与全球波况",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N136",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-11089-z/figures/2",
+    "image": "figures/N136.png",
+    "source": "N136.py",
+    "function": "render"
+  },
+  {
+    "id": "N137",
+    "title": "定植波高阈值的站点排序",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N137",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-11089-z/figures/3",
+    "image": "figures/N137.png",
+    "source": "N137.py",
+    "function": "render"
+  },
+  {
+    "id": "N138",
+    "title": "海岸变化的敏感性对照",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N138",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-11089-z/figures/4",
+    "image": "figures/N138.png",
+    "source": "N138.py",
+    "function": "render"
+  },
+  {
+    "id": "N139",
+    "title": "光学计算机的系统与实物",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N139",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09430-z/figures/1",
+    "image": "figures/N139.png",
+    "source": "N139.py",
+    "function": "render"
+  },
+  {
+    "id": "N140",
+    "title": "光学计算的输入与输出",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N140",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09430-z/figures/2",
+    "image": "figures/N140.png",
+    "source": "N140.py",
+    "function": "render"
+  },
+  {
+    "id": "N141",
+    "title": "循环计算单元展开图",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N141",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09430-z/figures/3",
+    "image": "figures/N141.png",
+    "source": "N141.py",
+    "function": "render"
+  },
+  {
+    "id": "N142",
+    "title": "光学计算任务的性能比较",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N142",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09430-z/figures/4",
+    "image": "figures/N142.png",
+    "source": "N142.py",
+    "function": "render"
+  },
+  {
+    "id": "N143",
+    "title": "树种组成与土壤食物网",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N143",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10455-1/figures/2",
+    "image": "figures/N143.png",
+    "source": "N143.py",
+    "function": "render"
+  },
+  {
+    "id": "N144",
+    "title": "土壤食物网效应量的森林图",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N144",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10455-1/figures/3",
+    "image": "figures/N144.png",
+    "source": "N144.py",
+    "function": "render"
+  },
+  {
+    "id": "N145",
+    "title": "树种效应的机制路径与验证",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N145",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10455-1/figures/4",
+    "image": "figures/N145.png",
+    "source": "N145.py",
+    "function": "render"
+  },
+  {
+    "id": "N146",
+    "title": "蜜蜂归巢与机器人导航策略",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N146",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10461-3/figures/1",
+    "image": "figures/N146.png",
+    "source": "N146.py",
+    "function": "render"
+  },
+  {
+    "id": "N147",
+    "title": "归巢仿真的路线与误差",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N147",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10461-3/figures/2",
+    "image": "figures/N147.png",
+    "source": "N147.py",
+    "function": "render"
+  },
+  {
+    "id": "N148",
+    "title": "导航实测的环境与小提琴图",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N148",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10461-3/figures/3",
+    "image": "figures/N148.png",
+    "source": "N148.py",
+    "function": "render"
+  },
+  {
+    "id": "N149",
+    "title": "场地导航路径与成功率",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N149",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10461-3/figures/4",
+    "image": "figures/N149.png",
+    "source": "N149.py",
+    "function": "render"
+  },
+  {
+    "id": "N150",
+    "title": "光伏退役规模与地区构成",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N150",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10905-w/figures/1",
+    "image": "figures/N150.png",
+    "source": "N150.py",
+    "function": "render"
+  },
+  {
+    "id": "N151",
+    "title": "光伏回收收益的分面排名",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N151",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10905-w/figures/2",
+    "image": "figures/N151.png",
+    "source": "N151.py",
+    "function": "render"
+  },
+  {
+    "id": "N152",
+    "title": "再生收益的地区差异",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N152",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10905-w/figures/3",
+    "image": "figures/N152.png",
+    "source": "N152.py",
+    "function": "render"
+  },
+  {
+    "id": "N153",
+    "title": "光伏收益与离散度的阈值比较",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N153",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10905-w/figures/4",
+    "image": "figures/N153.png",
+    "source": "N153.py",
+    "function": "render"
+  },
+  {
+    "id": "N154",
+    "title": "补贴路径与回收收益的权衡",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N154",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10905-w/figures/5",
+    "image": "figures/N154.png",
+    "source": "N154.py",
+    "function": "render"
+  },
+  {
+    "id": "N155",
+    "title": "文化遗产与植物调查的空间联系",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N155",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10741-y/figures/1",
+    "image": "figures/N155.png",
+    "source": "N155.py",
+    "function": "render"
+  },
+  {
+    "id": "N156",
+    "title": "植物气候影响的区域地图矩阵",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N156",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10741-y/figures/2",
+    "image": "figures/N156.png",
+    "source": "N156.py",
+    "function": "render"
+  },
+  {
+    "id": "N157",
+    "title": "文化遗产风险与空间暴露",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N157",
+      "系统边界与情景",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10741-y/figures/3",
+    "image": "figures/N157.png",
+    "source": "N157.py",
+    "function": "render"
+  },
+  {
+    "id": "N158",
+    "title": "大气甲烷记录的多尺度对读",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N158",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10938-1/figures/1",
+    "image": "figures/N158.png",
+    "source": "N158.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/18657346",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N159",
+    "title": "甲烷长期记录的分层时序",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N159",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10938-1/figures/2",
+    "image": "figures/N159.png",
+    "source": "N159.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/18657346",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N160",
+    "title": "乒乓球机器人的感知与控制",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N160",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10338-5/figures/1",
+    "image": "figures/N160.png",
+    "source": "N160.py",
+    "function": "render"
+  },
+  {
+    "id": "N161",
+    "title": "乒乓球场与传感器布置",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N161",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10338-5/figures/2",
+    "image": "figures/N161.png",
+    "source": "N161.py",
+    "function": "render"
+  },
+  {
+    "id": "N162",
+    "title": "人机对赛评估与落点分布",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N162",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10338-5/figures/3",
+    "image": "figures/N162.png",
+    "source": "N162.py",
+    "function": "render"
+  },
+  {
+    "id": "N163",
+    "title": "击球瞬间与运动轨迹同步",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N163",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10338-5/figures/4",
+    "image": "figures/N163.png",
+    "source": "N163.py",
+    "function": "render"
+  },
+  {
+    "id": "N164",
+    "title": "食物系统情景的多模型估计",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N164",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10775-2/figures/1",
+    "image": "figures/N164.png",
+    "source": "N164.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/14876855",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N165",
+    "title": "农产品产值与实物量的构成",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N165",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10775-2/figures/3",
+    "image": "figures/N165.png",
+    "source": "N165.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/14876855",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N166",
+    "title": "农业用地长期演化与未来分支",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N166",
+      "系统边界与情景",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10775-2/figures/4",
+    "image": "figures/N166.png",
+    "source": "N166.py",
+    "function": "render"
+  },
+  {
+    "id": "N167",
+    "title": "多模型集合的分析流程",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N167",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10775-2/figures/5",
+    "image": "figures/N167.png",
+    "source": "N167.py",
+    "function": "render"
+  },
+  {
+    "id": "N168",
+    "title": "全球氢源汇的时序分面",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N168",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09806-1/figures/1",
+    "image": "figures/N168.png",
+    "source": "N168.py",
+    "function": "render"
+  },
+  {
+    "id": "N169",
+    "title": "大气氢的来源与汇",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N169",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09806-1/figures/2",
+    "image": "figures/N169.png",
+    "source": "N169.py",
+    "function": "render"
+  },
+  {
+    "id": "N170",
+    "title": "全球氢源汇与纬向剖面",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N170",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-025-09806-1/figures/3",
+    "image": "figures/N170.png",
+    "source": "N170.py",
+    "function": "render"
+  },
+  {
+    "id": "N171",
+    "title": "分区氢收支瀑布图",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N171",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09806-1/figures/4",
+    "image": "figures/N171.png",
+    "source": "N171.py",
+    "function": "render"
+  },
+  {
+    "id": "N172",
+    "title": "全球氢使用与排放情景带",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N172",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09806-1/figures/5",
+    "image": "figures/N172.png",
+    "source": "N172.py",
+    "function": "render"
+  },
+  {
+    "id": "N173",
+    "title": "降水站观测覆盖与局部放大",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N173",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10300-5/figures/1",
+    "image": "figures/N173.png",
+    "source": "N173.py",
+    "function": "render"
+  },
+  {
+    "id": "N174",
+    "title": "全球雨量站密度的环形比较",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N174",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10300-5/figures/2",
+    "image": "figures/N174.png",
+    "source": "N174.py",
+    "function": "render"
+  },
+  {
+    "id": "N175",
+    "title": "新增观测站的选址优先级",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N175",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10300-5/figures/3",
+    "image": "figures/N175.png",
+    "source": "N175.py",
+    "function": "render"
+  },
+  {
+    "id": "N176",
+    "title": "未来选址优先级的变化",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N176",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10300-5/figures/4",
+    "image": "figures/N176.png",
+    "source": "N176.py",
+    "function": "render"
+  },
+  {
+    "id": "N177",
+    "title": "量子优化的双向变换步骤",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N177",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09527-5/figures/1",
+    "image": "figures/N177.png",
+    "source": "N177.py",
+    "function": "render"
+  },
+  {
+    "id": "N178",
+    "title": "两条函数曲线与区间标识",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N178",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09527-5/figures/2",
+    "image": "figures/N178.png",
+    "source": "N178.py",
+    "function": "render"
+  },
+  {
+    "id": "N179",
+    "title": "参数扫描阵列与性能轨迹",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N179",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09490-1/figures/2",
+    "image": "figures/N179.png",
+    "source": "N179.py",
+    "function": "render"
+  },
+  {
+    "id": "N180",
+    "title": "实验空间的分布与降维对照",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N180",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09490-1/figures/5",
+    "image": "figures/N180.png",
+    "source": "N180.py",
+    "function": "render"
+  },
+  {
+    "id": "N181",
+    "title": "全球河岸形态与局部剖面",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N181",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10218-y/figures/1",
+    "image": "figures/N181.png",
+    "source": "N181.py",
+    "function": "render",
+    "upstream": "https://github.com/jswade/SWOT-river-volume/blob/653d6943b7f9e673b429f11646229f7fbeb37e13/src/swot_volume_plots.py",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N182",
+    "title": "河道蓄水变化的全球对照",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N182",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10218-y/figures/2",
+    "image": "figures/N182.png",
+    "source": "N182.py",
+    "function": "render",
+    "upstream": "https://github.com/jswade/SWOT-river-volume/blob/653d6943b7f9e673b429f11646229f7fbeb37e13/src/swot_volume_plots.py",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N183",
+    "title": "流域观测的分级着色",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N183",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-026-10218-y/figures/3",
+    "image": "figures/N183.png",
+    "source": "N183.py",
+    "function": "render",
+    "upstream": "https://github.com/jswade/SWOT-river-volume/blob/653d6943b7f9e673b429f11646229f7fbeb37e13/src/swot_volume_plots.py",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N184",
+    "title": "月度河道蓄水估计对照",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N184",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10218-y/figures/4",
+    "image": "figures/N184.png",
+    "source": "N184.py",
+    "function": "render",
+    "upstream": "https://github.com/jswade/SWOT-river-volume/blob/653d6943b7f9e673b429f11646229f7fbeb37e13/src/swot_volume_plots.py",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N185",
+    "title": "人机手写界面的采集示意",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N185",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09255-w/figures/1",
+    "image": "figures/N185.png",
+    "source": "N185.py",
+    "function": "render"
+  },
+  {
+    "id": "N186",
+    "title": "手势分类表现与泛化能力",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N186",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09255-w/figures/2",
+    "image": "figures/N186.png",
+    "source": "N186.py",
+    "function": "render"
+  },
+  {
+    "id": "N187",
+    "title": "手势解码任务与混淆矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N187",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09255-w/figures/3",
+    "image": "figures/N187.png",
+    "source": "N187.py",
+    "function": "render"
+  },
+  {
+    "id": "N188",
+    "title": "解码网络的逐层嵌入",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N188",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09255-w/figures/4",
+    "image": "figures/N188.png",
+    "source": "N188.py",
+    "function": "render"
+  },
+  {
+    "id": "N189",
+    "title": "手写解码个性化的样本效应",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N189",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09255-w/figures/5",
+    "image": "figures/N189.png",
+    "source": "N189.py",
+    "function": "render"
+  },
+  {
+    "id": "N190",
+    "title": "全球物候与多尺度局部视图",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N190",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09410-3/figures/1",
+    "image": "figures/N190.png",
+    "source": "N190.py",
+    "function": "render",
+    "upstream": "https://github.com/erthward/phen_asynch/blob/4918409ab4921b7f6b21c4c7100a61922c42909f/src/phen/anal/div/plot_EOF_and_RGB_results.py",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N191",
+    "title": "空间物候差异与气候关联",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N191",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09410-3/figures/3",
+    "image": "figures/N191.png",
+    "source": "N191.py",
+    "function": "render"
+  },
+  {
+    "id": "N192",
+    "title": "物候变化的跨物种图解",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N192",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09410-3/figures/4",
+    "image": "figures/N192.png",
+    "source": "N192.py",
+    "function": "render"
+  },
+  {
+    "id": "N193",
+    "title": "样点分布与生境丰富度",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N193",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09277-4/figures/1",
+    "image": "figures/N193.png",
+    "source": "N193.py",
+    "function": "render"
+  },
+  {
+    "id": "N194",
+    "title": "真菌丰富度与空间不确定性",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N194",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09277-4/figures/2",
+    "image": "figures/N194.png",
+    "source": "N194.py",
+    "function": "render"
+  },
+  {
+    "id": "N195",
+    "title": "真菌热点与保护区占比",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N195",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09277-4/figures/4",
+    "image": "figures/N195.png",
+    "source": "N195.py",
+    "function": "render"
+  },
+  {
+    "id": "N196",
+    "title": "两栖动物空间分布与密度侧图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N196",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08665-0/figures/1",
+    "image": "figures/N196.png",
+    "source": "N196.py",
+    "function": "render",
+    "upstream": "https://github.com/p-pottier/Vulnerability_amphibians_global_warming/blob/f47fb6b4935ac4265c0302e2a1c7e51d7b49fdf9/R/Master_file.Rmd#L33608",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N197",
+    "title": "两栖动物系统树与分类覆盖",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N197",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08665-0/figures/2",
+    "image": "figures/N197.png",
+    "source": "N197.py",
+    "function": "render",
+    "upstream": "https://github.com/p-pottier/Vulnerability_amphibians_global_warming/blob/f47fb6b4935ac4265c0302e2a1c7e51d7b49fdf9/R/Master_file.Rmd#L33720",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N198",
+    "title": "气候情景与纬向热安全裕度",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N198",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08665-0/figures/3",
+    "image": "figures/N198.png",
+    "source": "N198.py",
+    "function": "render",
+    "upstream": "https://github.com/p-pottier/Vulnerability_amphibians_global_warming/blob/f47fb6b4935ac4265c0302e2a1c7e51d7b49fdf9/R/Master_file.Rmd#L33831",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N199",
+    "title": "受影响物种与纬度梯度",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N199",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08665-0/figures/5",
+    "image": "figures/N199.png",
+    "source": "N199.py",
+    "function": "render",
+    "upstream": "https://github.com/p-pottier/Vulnerability_amphibians_global_warming/blob/f47fb6b4935ac4265c0302e2a1c7e51d7b49fdf9/R/Master_file.Rmd#L34780",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N200",
+    "title": "卫星测高的跨尺度细节",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N200",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08722-8/figures/1",
+    "image": "figures/N200.png",
+    "source": "N200.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/14736001",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N201",
+    "title": "全球海洋中小尺度信号",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N201",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08722-8/figures/2",
+    "image": "figures/N201.png",
+    "source": "N201.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/14736001",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N202",
+    "title": "内波振幅的条带放大",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N202",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08722-8/figures/3",
+    "image": "figures/N202.png",
+    "source": "N202.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/14736001",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N203",
+    "title": "海洋涡旋的多源观测",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N203",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08722-8/figures/4",
+    "image": "figures/N203.png",
+    "source": "N203.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/14736001",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N204",
+    "title": "农业观测覆盖与样本分布",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N204",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09085-w/figures/1",
+    "image": "figures/N204.png",
+    "source": "N204.py",
+    "function": "render"
+  },
+  {
+    "id": "N205",
+    "title": "农作物产量变化的六幅情景图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N205",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09085-w/figures/2",
+    "image": "figures/N205.png",
+    "source": "N205.py",
+    "function": "render"
+  },
+  {
+    "id": "N206",
+    "title": "主要作物的经济影响与响应曲线",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N206",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09085-w/figures/3",
+    "image": "figures/N206.png",
+    "source": "N206.py",
+    "function": "render"
+  },
+  {
+    "id": "N207",
+    "title": "地球边界的四时期扇区对比",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N207",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08928-w/figures/1",
+    "image": "figures/N207.png",
+    "source": "N207.py",
+    "function": "render",
+    "upstream": "https://github.com/imagepbl/planetary_boundaries",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N208",
+    "title": "发展情景下的行星边界",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N208",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08928-w/figures/2",
+    "image": "figures/N208.png",
+    "source": "N208.py",
+    "function": "render",
+    "upstream": "https://github.com/imagepbl/planetary_boundaries",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N209",
+    "title": "多条发展路径的边界对读",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N209",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08928-w/figures/3",
+    "image": "figures/N209.png",
+    "source": "N209.py",
+    "function": "render",
+    "upstream": "https://github.com/imagepbl/planetary_boundaries",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N210",
+    "title": "地球系统基础模型的编码与解码",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N210",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09005-y/figures/1",
+    "image": "figures/N210.png",
+    "source": "N210.py",
+    "function": "render"
+  },
+  {
+    "id": "N211",
+    "title": "预报空间误差与分层评分",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N211",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09005-y/figures/2",
+    "image": "figures/N211.png",
+    "source": "N211.py",
+    "function": "render"
+  },
+  {
+    "id": "N212",
+    "title": "海洋预报与实况场的地图对读",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N212",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09005-y/figures/3",
+    "image": "figures/N212.png",
+    "source": "N212.py",
+    "function": "render"
+  },
+  {
+    "id": "N213",
+    "title": "气旋预报技巧与实例轨迹",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N213",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09005-y/figures/4",
+    "image": "figures/N213.png",
+    "source": "N213.py",
+    "function": "render"
+  },
+  {
+    "id": "N214",
+    "title": "天气基准评分与区域案例",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N214",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09005-y/figures/5",
+    "image": "figures/N214.png",
+    "source": "N214.py",
+    "function": "render"
+  },
+  {
+    "id": "N215",
+    "title": "多样性调查点与样本构成",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N215",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08752-2/figures/1",
+    "image": "figures/N215.png",
+    "source": "N215.py",
+    "function": "render",
+    "upstream": "https://github.com/fkeck/metabeta/blob/3e6e612eada21e694e93c88573e8bb05e9950d7c/R/PBL_plots.R#L3",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N216",
+    "title": "人类活动对群落同质化的效应",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N216",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08752-2/figures/2",
+    "image": "figures/N216.png",
+    "source": "N216.py",
+    "function": "render",
+    "upstream": "https://github.com/fkeck/metabeta/blob/3e6e612eada21e694e93c88573e8bb05e9950d7c/R/PBL_plots.R#L235",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N217",
+    "title": "局部多样性变化的分层效应",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N217",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08752-2/figures/3",
+    "image": "figures/N217.png",
+    "source": "N217.py",
+    "function": "render",
+    "upstream": "https://github.com/fkeck/metabeta/blob/3e6e612eada21e694e93c88573e8bb05e9950d7c/R/PBL_plots.R#L239",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N218",
+    "title": "多样性关系与分组效应对照",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N218",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-08752-2/figures/4",
+    "image": "figures/N218.png",
+    "source": "N218.py",
+    "function": "render",
+    "upstream": "https://github.com/fkeck/metabeta/blob/3e6e612eada21e694e93c88573e8bb05e9950d7c/R/PBL_plots.R#L245",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N219",
+    "title": "碳预算修正量的分项瀑布",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N219",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-025-09802-5/figures/1",
+    "image": "figures/N219.png",
+    "source": "N219.py",
+    "function": "render"
+  },
+  {
+    "id": "N220",
+    "title": "碳汇变化与累积影响",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N220",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09802-5/figures/2",
+    "image": "figures/N220.png",
+    "source": "N220.py",
+    "function": "render"
+  },
+  {
+    "id": "N221",
+    "title": "全球碳收支的逐项平衡",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N221",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41586-025-09802-5/figures/3",
+    "image": "figures/N221.png",
+    "source": "N221.py",
+    "function": "render"
+  },
+  {
+    "id": "N222",
+    "title": "陆地碳通量归因的地图与周边小图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N222",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09802-5/figures/4",
+    "image": "figures/N222.png",
+    "source": "N222.py",
+    "function": "render"
+  },
+  {
+    "id": "N223",
+    "title": "极端气候情景的筛选过程",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N223",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10237-9/figures/1",
+    "image": "figures/N223.png",
+    "source": "N223.py",
+    "function": "render"
+  },
+  {
+    "id": "N224",
+    "title": "极端降水情景的尾部比较",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N224",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10237-9/figures/2",
+    "image": "figures/N224.png",
+    "source": "N224.py",
+    "function": "render",
+    "upstream": "https://github.com/emanueleBevH2O/Code-for-Bevacqua-et-al-2026/blob/20ac9e729cea9460d9aad09c76121891a1df3b59/bbb_unifiedFinalCodeForMultipleSectors/analysis_multipleSectors_014.5_v2.R#L3320",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N225",
+    "title": "极端干旱的区域上下界",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N225",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10237-9/figures/3",
+    "image": "figures/N225.png",
+    "source": "N225.py",
+    "function": "render",
+    "upstream": "https://github.com/emanueleBevH2O/Code-for-Bevacqua-et-al-2026/blob/20ac9e729cea9460d9aad09c76121891a1df3b59/bbb_unifiedFinalCodeForMultipleSectors/analysis_multipleSectors_014.5_v2.R#L3320",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N226",
+    "title": "火险天气与极端情景分位",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N226",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10237-9/figures/4",
+    "image": "figures/N226.png",
+    "source": "N226.py",
+    "function": "render",
+    "upstream": "https://github.com/emanueleBevH2O/Code-for-Bevacqua-et-al-2026/blob/20ac9e729cea9460d9aad09c76121891a1df3b59/bbb_unifiedFinalCodeForMultipleSectors/analysis_multipleSectors_014.5_v2.R#L3320",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N227",
+    "title": "全球土地系统制图框架",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N227",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41597-025-04991-0/figures/1",
+    "image": "figures/N227.png",
+    "source": "N227.py",
+    "function": "render"
+  },
+  {
+    "id": "N228",
+    "title": "土地用途的分类层次",
+    "kind": "算法与流程",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N228",
+      "算法与流程",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41597-025-04991-0/figures/2",
+    "image": "figures/N228.png",
+    "source": "N228.py",
+    "function": "render"
+  },
+  {
+    "id": "N229",
+    "title": "土地覆盖与利用方式的多对多映射",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N229",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41597-025-04991-0/figures/4",
+    "image": "figures/N229.png",
+    "source": "N229.py",
+    "function": "render"
+  },
+  {
+    "id": "N230",
+    "title": "全球三角洲沉降的定位气泡",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N230",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09928-6/figures/1",
+    "image": "figures/N230.png",
+    "source": "N230.py",
+    "function": "render"
+  },
+  {
+    "id": "N231",
+    "title": "三角洲沉降强度与局部影像",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N231",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09928-6/figures/2",
+    "image": "figures/N231.png",
+    "source": "N231.py",
+    "function": "render"
+  },
+  {
+    "id": "N232",
+    "title": "沉降驱动的气泡与三元图",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N232",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09928-6/figures/3",
+    "image": "figures/N232.png",
+    "source": "N232.py",
+    "function": "render"
+  },
+  {
+    "id": "N233",
+    "title": "沉降相对贡献的双向排序",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N233",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09928-6/figures/4",
+    "image": "figures/N233.png",
+    "source": "N233.py",
+    "function": "render"
+  },
+  {
+    "id": "N234",
+    "title": "相对海平面变化与适应能力",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N234",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-09928-6/figures/5",
+    "image": "figures/N234.png",
+    "source": "N234.py",
+    "function": "render"
+  },
+  {
+    "id": "N235",
+    "title": "社会缺口与生态超限的双向环",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N235",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09385-1/figures/1",
+    "image": "figures/N235.png",
+    "source": "N235.py",
+    "function": "render"
+  },
+  {
+    "id": "N236",
+    "title": "社会与生态指标的双向偏差",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N236",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09385-1/figures/2",
+    "image": "figures/N236.png",
+    "source": "N236.py",
+    "function": "render",
+    "upstream": "https://github.com/a-fanning/doughnut-v3/blob/bfc78f5230a85dfee4c874f8d48ea154bff3dbc7/Analysis-Final/scripts/7_baguette.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N237",
+    "title": "不同群体的社会生态边界",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N237",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09385-1/figures/3",
+    "image": "figures/N237.png",
+    "source": "N237.py",
+    "function": "render"
+  },
+  {
+    "id": "N238",
+    "title": "社会短缺与生态超限的分面比较",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N238",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-025-09385-1/figures/4",
+    "image": "figures/N238.png",
+    "source": "N238.py",
+    "function": "render",
+    "upstream": "https://github.com/a-fanning/doughnut-v3/blob/bfc78f5230a85dfee4c874f8d48ea154bff3dbc7/Analysis-Final/scripts/11_grpMultiPanel.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N239",
+    "title": "城市研究数据库的规模与结构",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N239",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s44284-025-00260-8/figures/1",
+    "image": "figures/N239.png",
+    "source": "N239.py",
+    "function": "render"
+  },
+  {
+    "id": "N240",
+    "title": "研究地点覆盖与区域偏差",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N240",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s44284-025-00260-8/figures/2",
+    "image": "figures/N240.png",
+    "source": "N240.py",
+    "function": "render"
+  },
+  {
+    "id": "N241",
+    "title": "主题规模的正负偏差排序",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N241",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s44284-025-00260-8/figures/3",
+    "image": "figures/N241.png",
+    "source": "N241.py",
+    "function": "render"
+  },
+  {
+    "id": "N242",
+    "title": "城市研究引用来源的占比",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N242",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s44284-025-00260-8/figures/4",
+    "image": "figures/N242.png",
+    "source": "N242.py",
+    "function": "render"
+  },
+  {
+    "id": "N243",
+    "title": "研究覆盖与基准线对照",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N243",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s44284-025-00260-8/figures/5",
+    "image": "figures/N243.png",
+    "source": "N243.py",
+    "function": "render"
+  },
+  {
+    "id": "N244",
+    "title": "英国低碳技术的地方特征",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N244",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-024-01542-6/figures/1",
+    "image": "figures/N244.png",
+    "source": "N244.py",
+    "function": "render"
+  },
+  {
+    "id": "N245",
+    "title": "地方能源成本的双路径计算",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N245",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-024-01542-6/figures/2",
+    "image": "figures/N245.png",
+    "source": "N245.py",
+    "function": "render"
+  },
+  {
+    "id": "N246",
+    "title": "区域成本分布与局部差异",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N246",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-024-01542-6/figures/3",
+    "image": "figures/N246.png",
+    "source": "N246.py",
+    "function": "render",
+    "upstream": "https://github.com/sheridanfew/UKLCTD/blob/1812a49607dc51fca72ed1e394835d2e7a7370bf/Plot_violins_and_distribution.R",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N247",
+    "title": "城乡差异与技术组合的交互",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N247",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41560-024-01542-6/figures/4",
+    "image": "figures/N247.png",
+    "source": "N247.py",
+    "function": "render"
+  },
+  {
+    "id": "N248",
+    "title": "局部节约潜力与位置放大",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N248",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-024-01542-6/figures/5",
+    "image": "figures/N248.png",
+    "source": "N248.py",
+    "function": "render"
+  },
+  {
+    "id": "N249",
+    "title": "区域电网的节点容量与负荷时序",
+    "kind": "网络与流向",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N249",
+      "网络与流向",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-53274-6/figures/1",
+    "image": "figures/N249.png",
+    "source": "N249.py",
+    "function": "render",
+    "upstream": "https://github.com/REAM-lab/switch/blob/97db8b734916fdbd0bfe10a6d2ff99940554d818/papers/Martin_Staadecker_et_al_2022/figure-1-baseline.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N250",
+    "title": "储能需求的四因素敏感性",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N250",
+      "系统边界与情景",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-53274-6/figures/2",
+    "image": "figures/N250.png",
+    "source": "N250.py",
+    "function": "render",
+    "upstream": "https://github.com/REAM-lab/switch/blob/97db8b734916fdbd0bfe10a6d2ff99940554d818/papers/Martin_Staadecker_et_al_2022/figure-2-analysis-of-4-factors.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N251",
+    "title": "不同发电结构下的电网布局",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N251",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-53274-6/figures/3",
+    "image": "figures/N251.png",
+    "source": "N251.py",
+    "function": "render",
+    "upstream": "https://github.com/REAM-lab/switch/blob/97db8b734916fdbd0bfe10a6d2ff99940554d818/papers/Martin_Staadecker_et_al_2022/figure-3-wind-vs-solar.py",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N252",
+    "title": "输电约束放宽前后的地区差异",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N252",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-53274-6/figures/4",
+    "image": "figures/N252.png",
+    "source": "N252.py",
+    "function": "render",
+    "upstream": "https://github.com/REAM-lab/switch/blob/97db8b734916fdbd0bfe10a6d2ff99940554d818/papers/Martin_Staadecker_et_al_2022/figure-4-baseline-vs-unlimited-tx.py",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N253",
+    "title": "长时储能的参数响应",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N253",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-53274-6/figures/5",
+    "image": "figures/N253.png",
+    "source": "N253.py",
+    "function": "render",
+    "upstream": "https://github.com/REAM-lab/switch/blob/97db8b734916fdbd0bfe10a6d2ff99940554d818/papers/Martin_Staadecker_et_al_2022/figure-5-impact-of-ldes-on-grid.py",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N254",
+    "title": "风光资源选址与装机优化",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N254",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-023-06180-8/figures/1",
+    "image": "figures/N254.png",
+    "source": "N254.py",
+    "function": "render"
+  },
+  {
+    "id": "N255",
+    "title": "减排成本的分布与边际排序",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N255",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06180-8/figures/2",
+    "image": "figures/N255.png",
+    "source": "N255.py",
+    "function": "render"
+  },
+  {
+    "id": "N256",
+    "title": "碳中和路径与系统成本",
+    "kind": "系统边界与情景",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N256",
+      "系统边界与情景",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-023-06180-8/figures/3",
+    "image": "figures/N256.png",
+    "source": "N256.py",
+    "function": "render"
+  },
+  {
+    "id": "N257",
+    "title": "区域能源流向与协同收益",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N257",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06180-8/figures/4",
+    "image": "figures/N257.png",
+    "source": "N257.py",
+    "function": "render"
+  },
+  {
+    "id": "N258",
+    "title": "电力供给低谷与储能调节",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N258",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-72681-5/figures/1",
+    "image": "figures/N258.png",
+    "source": "N258.py",
+    "function": "render"
+  },
+  {
+    "id": "N259",
+    "title": "极端低谷与储能规模关联",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N259",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-72681-5/figures/2",
+    "image": "figures/N259.png",
+    "source": "N259.py",
+    "function": "render"
+  },
+  {
+    "id": "N260",
+    "title": "跨地区用电需求季节性",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N260",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-026-72681-5/figures/3",
+    "image": "figures/N260.png",
+    "source": "N260.py",
+    "function": "render"
+  },
+  {
+    "id": "N261",
+    "title": "最低成本储能规模的箱线比较",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N261",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://www.nature.com/articles/s41467-026-72681-5/figures/4",
+    "image": "figures/N261.png",
+    "source": "N261.py",
+    "function": "render"
+  },
+  {
+    "id": "N262",
+    "title": "住宅电费与可负担性的空间格局",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N262",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-75104-7/figures/1",
+    "image": "figures/N262.png",
+    "source": "N262.py",
+    "function": "render"
+  },
+  {
+    "id": "N263",
+    "title": "各国电价的分组小倍图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N263",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-75104-7/figures/2",
+    "image": "figures/N263.png",
+    "source": "N263.py",
+    "function": "render"
+  },
+  {
+    "id": "N264",
+    "title": "收入门槛与分层用电负担",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N264",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-75104-7/figures/3",
+    "image": "figures/N264.png",
+    "source": "N264.py",
+    "function": "render"
+  },
+  {
+    "id": "N265",
+    "title": "理论用电能力与实际用电分层",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N265",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-75104-7/figures/4",
+    "image": "figures/N265.png",
+    "source": "N265.py",
+    "function": "render"
+  },
+  {
+    "id": "N266",
+    "title": "电力企业财务与住户负担",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N266",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-75104-7/figures/5",
+    "image": "figures/N266.png",
+    "source": "N266.py",
+    "function": "render"
+  },
+  {
+    "id": "N267",
+    "title": "三维多目标最优解集",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N267",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41598-026-81911-1/figures/5",
+    "image": "figures/N267.png",
+    "source": "N267.py",
+    "function": "render"
+  },
+  {
+    "id": "N268",
+    "title": "电力传输的全周期成本曲线",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N268",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-71221-5/figures/1",
+    "image": "figures/N268.png",
+    "source": "N268.py",
+    "function": "render"
+  },
+  {
+    "id": "N269",
+    "title": "三种隧道内场强的截面对比",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N269",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-71221-5/figures/2",
+    "image": "figures/N269.png",
+    "source": "N269.py",
+    "function": "render"
+  },
+  {
+    "id": "N270",
+    "title": "导体排布与响应曲面",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N270",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-71221-5/figures/3",
+    "image": "figures/N270.png",
+    "source": "N270.py",
+    "function": "render"
+  },
+  {
+    "id": "N271",
+    "title": "隧道通风与热场剖面",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N271",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-71221-5/figures/4",
+    "image": "figures/N271.png",
+    "source": "N271.py",
+    "function": "render"
+  },
+  {
+    "id": "N272",
+    "title": "分区能源情景的多指标差异",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N272",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-73522-1/figures/2",
+    "image": "figures/N272.png",
+    "source": "N272.py",
+    "function": "render",
+    "upstream": "https://github.com/NatasjaF/Cost_of_capital/blob/d59b0ca1ab5e2293132f5882fb62aa3018040402/figure_code/Figure_2.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N273",
+    "title": "区域能源变化的正负堆叠",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N273",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-73522-1/figures/3",
+    "image": "figures/N273.png",
+    "source": "N273.py",
+    "function": "render",
+    "upstream": "https://github.com/NatasjaF/Cost_of_capital/blob/d59b0ca1ab5e2293132f5882fb62aa3018040402/figure_code/Figure_3.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N274",
+    "title": "区域脱碳模型与地理分区",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N274",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-73522-1/figures/5",
+    "image": "figures/N274.png",
+    "source": "N274.py",
+    "function": "render",
+    "upstream": "https://github.com/NatasjaF/Cost_of_capital/blob/d59b0ca1ab5e2293132f5882fb62aa3018040402/figure_code/Figure_5b.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "N275",
+    "title": "两类电池的内部机理对照",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N275",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-74015-x/figures/1",
+    "image": "figures/N275.png",
+    "source": "N275.py",
+    "function": "render"
+  },
+  {
+    "id": "N276",
+    "title": "电池结构与性能的跨尺度验证",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N276",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-74015-x/figures/2",
+    "image": "figures/N276.png",
+    "source": "N276.py",
+    "function": "render"
+  },
+  {
+    "id": "N277",
+    "title": "溶剂化结构的二维信号与谱线",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N277",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-74015-x/figures/4",
+    "image": "figures/N277.png",
+    "source": "N277.py",
+    "function": "render"
+  },
+  {
+    "id": "N278",
+    "title": "次季节预报的计算步骤",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N278",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-11126-x/figures/1",
+    "image": "figures/N278.png",
+    "source": "N278.py",
+    "function": "render"
+  },
+  {
+    "id": "N279",
+    "title": "全球预报技巧的空间小倍图",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N279",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-11126-x/figures/2",
+    "image": "figures/N279.png",
+    "source": "N279.py",
+    "function": "render"
+  },
+  {
+    "id": "N280",
+    "title": "预测时效的分组技能评分",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N280",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-11126-x/figures/3",
+    "image": "figures/N280.png",
+    "source": "N280.py",
+    "function": "render"
+  },
+  {
+    "id": "N281",
+    "title": "全球气溶胶预测的模型架构",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N281",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10234-y/figures/1",
+    "image": "figures/N281.png",
+    "source": "N281.py",
+    "function": "render"
+  },
+  {
+    "id": "N282",
+    "title": "气溶胶模型的误差曲线与地图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N282",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10234-y/figures/2",
+    "image": "figures/N282.png",
+    "source": "N282.py",
+    "function": "render"
+  },
+  {
+    "id": "N283",
+    "title": "气溶胶多组分误差热图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N283",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10234-y/figures/3",
+    "image": "figures/N283.png",
+    "source": "N283.py",
+    "function": "render"
+  },
+  {
+    "id": "N284",
+    "title": "空间预测案例的六行对读",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N284",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-026-10234-y/figures/4",
+    "image": "figures/N284.png",
+    "source": "N284.py",
+    "function": "render"
+  },
+  {
+    "id": "N285",
+    "title": "集中调度与分布式协作",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N285",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-59231-1/figures/2",
+    "image": "figures/N285.png",
+    "source": "N285.py",
+    "function": "render"
+  },
+  {
+    "id": "N286",
+    "title": "碳封存场地与地下结构",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N286",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-10130-5/figures/1",
+    "image": "figures/N286.png",
+    "source": "N286.py",
+    "function": "render"
+  },
+  {
+    "id": "N287",
+    "title": "残缺铭文的修复任务",
+    "kind": "问题背景图",
+    "description": "独立示例 · D 素材示意。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N287",
+      "问题背景图",
+      "素材示意"
+    ],
+    "grade": "D",
+    "reference": "https://www.nature.com/articles/s41586-022-04448-z/figures/1",
+    "image": "figures/N287.png",
+    "source": "N287.py",
+    "function": "render"
+  },
+  {
+    "id": "N288",
+    "title": "同一组出行记录的两种方向性",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N288",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-48909-7/figures/1",
+    "image": "figures/N288.png",
+    "source": "N288.py",
+    "function": "render"
+  },
+  {
+    "id": "N289",
+    "title": "城市路网中的三种路线形态",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N289",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-017-02374-7/figures/1",
+    "image": "figures/N289.png",
+    "source": "N289.py",
+    "function": "render"
+  },
+  {
+    "id": "N290",
+    "title": "导航干预前后的路径选择",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N290",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s44284-026-00443-x/figures/1",
+    "image": "figures/N290.png",
+    "source": "N290.py",
+    "function": "render"
+  },
+  {
+    "id": "N291",
+    "title": "北极观测与地方知识的互补",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N291",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-026-03899-w/figures/1",
+    "image": "figures/N291.png",
+    "source": "N291.py",
+    "function": "render"
+  },
+  {
+    "id": "N292",
+    "title": "沙滩防洪作用的沿岸剖面",
+    "kind": "问题背景图",
+    "description": "独立示例 · D 素材示意。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N292",
+      "问题背景图",
+      "素材示意"
+    ],
+    "grade": "D",
+    "reference": "https://www.nature.com/articles/s41467-023-39168-z/figures/1",
+    "image": "figures/N292.png",
+    "source": "N292.py",
+    "function": "render"
+  },
+  {
+    "id": "N293",
+    "title": "三角洲应对洪水的六种方案",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N293",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-69517-7/figures/1",
+    "image": "figures/N293.png",
+    "source": "N293.py",
+    "function": "render"
+  },
+  {
+    "id": "N294",
+    "title": "海岸越浪与低地暴露",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N294",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-021-24008-9/figures/1",
+    "image": "figures/N294.png",
+    "source": "N294.py",
+    "function": "render"
+  },
+  {
+    "id": "N295",
+    "title": "从山地到河口的盐分来源",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N295",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-021-24281-8/figures/1",
+    "image": "figures/N295.png",
+    "source": "N295.py",
+    "function": "render",
+    "upstream": "https://zenodo.org/records/4704824",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "N296",
+    "title": "机器人操作任务与物品归位",
+    "kind": "问题背景图",
+    "description": "独立示例 · D 素材示意。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N296",
+      "问题背景图",
+      "素材示意"
+    ],
+    "grade": "D",
+    "reference": "https://www.nature.com/articles/s42256-023-00709-2/figures/1",
+    "image": "figures/N296.png",
+    "source": "N296.py",
+    "function": "render"
+  },
+  {
+    "id": "N297",
+    "title": "人机竞速的场地与赛道",
+    "kind": "问题背景图",
+    "description": "独立示例 · D 素材示意。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N297",
+      "问题背景图",
+      "素材示意"
+    ],
+    "grade": "D",
+    "reference": "https://www.nature.com/articles/s41586-023-06419-4/figures/1",
+    "image": "figures/N297.png",
+    "source": "N297.py",
+    "function": "render"
+  },
+  {
+    "id": "N298",
+    "title": "增强现实设备的使用情境",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N298",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-022-31893-1/figures/1",
+    "image": "figures/N298.png",
+    "source": "N298.py",
+    "function": "render"
+  },
+  {
+    "id": "N299",
+    "title": "城市适应气候变化的生活场景",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N299",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s44284-025-00354-3/figures/2",
+    "image": "figures/N299.png",
+    "source": "N299.py",
+    "function": "render"
+  },
+  {
+    "id": "N300",
+    "title": "微塑料从日常消费到资源回收",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N300",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-53055-1/figures/1",
+    "image": "figures/N300.png",
+    "source": "N300.py",
+    "function": "render"
+  },
+  {
+    "id": "N301",
+    "title": "从塑料产品到城市再利用",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N301",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-70325-2/figures/1",
+    "image": "figures/N301.png",
+    "source": "N301.py",
+    "function": "render"
+  },
+  {
+    "id": "N302",
+    "title": "人驾与自动驾驶的混合车队",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N302",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-62597-x/figures/1",
+    "image": "figures/N302.png",
+    "source": "N302.py",
+    "function": "render"
+  },
+  {
+    "id": "N303",
+    "title": "两种土地利用下的流域水量平衡",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N303",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-024-01891-w/figures/1",
+    "image": "figures/N303.png",
+    "source": "N303.py",
+    "function": "render"
+  },
+  {
+    "id": "N304",
+    "title": "铅暴露的来源与人群影响",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N304",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s43247-025-02735-x/figures/1",
+    "image": "figures/N304.png",
+    "source": "N304.py",
+    "function": "render"
+  },
+  {
+    "id": "N305",
+    "title": "红树林消浪的岸带分区",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N305",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-025-02178-4/figures/1",
+    "image": "figures/N305.png",
+    "source": "N305.py",
+    "function": "render"
+  },
+  {
+    "id": "N306",
+    "title": "盐沼消浪的实地尺度与模拟场地",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N306",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-11145-8/figures/1",
+    "image": "figures/N306.png",
+    "source": "N306.py",
+    "function": "render"
+  },
+  {
+    "id": "N307",
+    "title": "动作采集与触觉回传",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N307",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-63644-3/figures/1",
+    "image": "figures/N307.png",
+    "source": "N307.py",
+    "function": "render"
+  },
+  {
+    "id": "N308",
+    "title": "出行辅助设备的真实使用者",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N308",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-67126-4/figures/1",
+    "image": "figures/N308.png",
+    "source": "N308.py",
+    "function": "render"
+  },
+  {
+    "id": "N309",
+    "title": "步态采集的穿戴位置",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N309",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-020-19424-2/figures/1",
+    "image": "figures/N309.png",
+    "source": "N309.py",
+    "function": "render"
+  },
+  {
+    "id": "N310",
+    "title": "城市出行与电网调峰",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N310",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-65073-8/figures/1",
+    "image": "figures/N310.png",
+    "source": "N310.py",
+    "function": "render"
+  },
+  {
+    "id": "N311",
+    "title": "旁观者与参与者的信任博弈",
+    "kind": "问题背景图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N311",
+      "问题背景图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-38592-5/figures/1",
+    "image": "figures/N311.png",
+    "source": "N311.py",
+    "function": "render"
+  },
+  {
+    "id": "N312",
+    "title": "邻域半径与社区资源共享",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N312",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-019-08935-2/figures/1",
+    "image": "figures/N312.png",
+    "source": "N312.py",
+    "function": "render"
+  },
+  {
+    "id": "N313",
+    "title": "海葵式感光软体结构",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N313",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-69611-w/figures/1",
+    "image": "figures/N313.png",
+    "source": "N313.py",
+    "function": "render"
+  },
+  {
+    "id": "N314",
+    "title": "耦合谐振器中的信号传递",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N314",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41377-024-01577-0/figures/1",
+    "image": "figures/N314.png",
+    "source": "N314.py",
+    "function": "render"
+  },
+  {
+    "id": "N315",
+    "title": "吸附材料的状态变化",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N315",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-07449-2/figures/1",
+    "image": "figures/N315.png",
+    "source": "N315.py",
+    "function": "render"
+  },
+  {
+    "id": "N316",
+    "title": "太阳能驱动的分区转换",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N316",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-56314-x/figures/1",
+    "image": "figures/N316.png",
+    "source": "N316.py",
+    "function": "render"
+  },
+  {
+    "id": "N317",
+    "title": "双层薄膜的自组装",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N317",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-07481-2/figures/1",
+    "image": "figures/N317.png",
+    "source": "N317.py",
+    "function": "render"
+  },
+  {
+    "id": "N318",
+    "title": "光热分离的腔体与传递过程",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N318",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s44221-026-00700-2/figures/1",
+    "image": "figures/N318.png",
+    "source": "N318.py",
+    "function": "render"
+  },
+  {
+    "id": "N319",
+    "title": "集光装置与能量传输回路",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N319",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-023-01247-2/figures/1",
+    "image": "figures/N319.png",
+    "source": "N319.py",
+    "function": "render"
+  },
+  {
+    "id": "N320",
+    "title": "太阳能结晶器的内部光路",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N320",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-021-21124-4/figures/1",
+    "image": "figures/N320.png",
+    "source": "N320.py",
+    "function": "render"
+  },
+  {
+    "id": "N321",
+    "title": "盐晶累积的阶段演化",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N321",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-021-21124-4/figures/5",
+    "image": "figures/N321.png",
+    "source": "N321.py",
+    "function": "render"
+  },
+  {
+    "id": "N322",
+    "title": "生态系统形成的多重驱动",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N322",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-022-05318-4/figures/1",
+    "image": "figures/N322.png",
+    "source": "N322.py",
+    "function": "render"
+  },
+  {
+    "id": "N323",
+    "title": "双部门经济与气候反馈",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N323",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-023-01109-5/figures/1",
+    "image": "figures/N323.png",
+    "source": "N323.py",
+    "function": "render"
+  },
+  {
+    "id": "N324",
+    "title": "章鱼触腕与分布式感知",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N324",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s42256-026-01230-y/figures/1",
+    "image": "figures/N324.png",
+    "source": "N324.py",
+    "function": "render"
+  },
+  {
+    "id": "N325",
+    "title": "芯片元件的三种空间布置",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N325",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-77493-1/figures/1",
+    "image": "figures/N325.png",
+    "source": "N325.py",
+    "function": "render"
+  },
+  {
+    "id": "N326",
+    "title": "多层光子结构中的传播路径",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N326",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-026-72316-9/figures/1",
+    "image": "figures/N326.png",
+    "source": "N326.py",
+    "function": "render"
+  },
+  {
+    "id": "N327",
+    "title": "仿生相机的畸变校正",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N327",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-50271-7/figures/1",
+    "image": "figures/N327.png",
+    "source": "N327.py",
+    "function": "render"
+  },
+  {
+    "id": "N328",
+    "title": "光伏组件的昼夜散热",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N328",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-38081-9/figures/1",
+    "image": "figures/N328.png",
+    "source": "N328.py",
+    "function": "render"
+  },
+  {
+    "id": "N329",
+    "title": "热驱动制冷的机械联动",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N329",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41560-026-02122-6/figures/1",
+    "image": "figures/N329.png",
+    "source": "N329.py",
+    "function": "render"
+  },
+  {
+    "id": "N330",
+    "title": "空气取水与滴灌的衔接",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N330",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-024-50715-0/figures/1",
+    "image": "figures/N330.png",
+    "source": "N330.py",
+    "function": "render"
+  },
+  {
+    "id": "N331",
+    "title": "直接照射与聚光传热",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N331",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-39190-1/figures/1",
+    "image": "figures/N331.png",
+    "source": "N331.py",
+    "function": "render"
+  },
+  {
+    "id": "N332",
+    "title": "地下扰动的五种作用机制",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N332",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-022-30903-6/figures/1",
+    "image": "figures/N332.png",
+    "source": "N332.py",
+    "function": "render"
+  },
+  {
+    "id": "N333",
+    "title": "文化因素与土地利用反馈",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N333",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41893-024-01381-z/figures/1",
+    "image": "figures/N333.png",
+    "source": "N333.py",
+    "function": "render"
+  },
+  {
+    "id": "N334",
+    "title": "海洋物质循环与仿生电池",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N334",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-022-33358-x/figures/1",
+    "image": "figures/N334.png",
+    "source": "N334.py",
+    "function": "render"
+  },
+  {
+    "id": "N335",
+    "title": "微塑料捕集装置的运动循环",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N335",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-61899-4/figures/1",
+    "image": "figures/N335.png",
+    "source": "N335.py",
+    "function": "render"
+  },
+  {
+    "id": "N336",
+    "title": "陆海之间的氮氧化物循环",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N336",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-43866-z/figures/1",
+    "image": "figures/N336.png",
+    "source": "N336.py",
+    "function": "render"
+  },
+  {
+    "id": "N337",
+    "title": "两个历史时期的大气环流",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N337",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-020-19021-3/figures/1",
+    "image": "figures/N337.png",
+    "source": "N337.py",
+    "function": "render"
+  },
+  {
+    "id": "N338",
+    "title": "植物获取氮的多条路径",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N338",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-75889-7/figures/2",
+    "image": "figures/N338.png",
+    "source": "N338.py",
+    "function": "render"
+  },
+  {
+    "id": "N339",
+    "title": "发声辅助贴片的感知机制",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N339",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-45915-7/figures/1",
+    "image": "figures/N339.png",
+    "source": "N339.py",
+    "function": "render"
+  },
+  {
+    "id": "N340",
+    "title": "北极食物网与多重压力",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N340",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-020-19899-z/figures/1",
+    "image": "figures/N340.png",
+    "source": "N340.py",
+    "function": "render"
+  },
+  {
+    "id": "N341",
+    "title": "关联博弈与独立博弈",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N341",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-020-17730-3/figures/1",
+    "image": "figures/N341.png",
+    "source": "N341.py",
+    "function": "render"
+  },
+  {
+    "id": "N342",
+    "title": "自动化实验室的决策闭环",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N342",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-59231-1/figures/1",
+    "image": "figures/N342.png",
+    "source": "N342.py",
+    "function": "render"
+  },
+  {
+    "id": "N343",
+    "title": "论文到交互式助手的转换流程",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N343",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-026-11044-y/figures/1",
+    "image": "figures/N343.png",
+    "source": "N343.py",
+    "function": "render"
+  },
+  {
+    "id": "N344",
+    "title": "世界模型的训练与想象轨迹",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N344",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-08744-2/figures/1",
+    "image": "figures/N344.png",
+    "source": "N344.py",
+    "function": "render"
+  },
+  {
+    "id": "N345",
+    "title": "候选生成与评分反馈闭环",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N345",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06924-6/figures/1",
+    "image": "figures/N345.png",
+    "source": "N345.py",
+    "function": "render"
+  },
+  {
+    "id": "N346",
+    "title": "语音与文本的多入口翻译流程",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N346",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-08359-z/figures/1",
+    "image": "figures/N346.png",
+    "source": "N346.py",
+    "function": "render"
+  },
+  {
+    "id": "N347",
+    "title": "语义分组与不确定性评估",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N347",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-024-07421-0/figures/1",
+    "image": "figures/N347.png",
+    "source": "N347.py",
+    "function": "render"
+  },
+  {
+    "id": "N348",
+    "title": "文献检索与回答评估框架",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N348",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-025-10072-4/figures/1",
+    "image": "figures/N348.png",
+    "source": "N348.py",
+    "function": "render"
+  },
+  {
+    "id": "N349",
+    "title": "自动化材料实验的计算与执行",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N349",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41586-023-06734-w/figures/1",
+    "image": "figures/N349.png",
+    "source": "N349.py",
+    "function": "render"
+  },
+  {
+    "id": "N350",
+    "title": "海洋碳氧循环的分层收支",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N350",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-023-06772-4/figures/1",
+    "image": "figures/N350.png",
+    "source": "N350.py",
+    "function": "render"
+  },
+  {
+    "id": "N351",
+    "title": "古文字修复的多任务网络",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N351",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41586-022-04448-z/figures/2",
+    "image": "figures/N351.png",
+    "source": "N351.py",
+    "function": "render"
+  },
+  {
+    "id": "N352",
+    "title": "城市腹地的空间划分步骤",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N352",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s44284-024-00083-z/figures/3",
+    "image": "figures/N352.png",
+    "source": "N352.py",
+    "function": "render"
+  },
+  {
+    "id": "N353",
+    "title": "两类电动汽车的灵活性评估",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N353",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-023-43884-x/figures/1",
+    "image": "figures/N353.png",
+    "source": "N353.py",
+    "function": "render"
+  },
+  {
+    "id": "N354",
+    "title": "退役电池的梯次利用与循环",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N354",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-49868-9/figures/1",
+    "image": "figures/N354.png",
+    "source": "N354.py",
+    "function": "render"
+  },
+  {
+    "id": "N355",
+    "title": "图像降采样与模型评估",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N355",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-024-45105-5/figures/1",
+    "image": "figures/N355.png",
+    "source": "N355.py",
+    "function": "render"
+  },
+  {
+    "id": "N356",
+    "title": "机器人分层决策架构",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N356",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s42256-023-00709-2/figures/4",
+    "image": "figures/N356.png",
+    "source": "N356.py",
+    "function": "render"
+  },
+  {
+    "id": "N357",
+    "title": "云端控制与混合车队",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N357",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-62597-x/figures/2",
+    "image": "figures/N357.png",
+    "source": "N357.py",
+    "function": "render"
+  },
+  {
+    "id": "N358",
+    "title": "结构设计到成品的图解步骤",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N358",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-75175-6/figures/2",
+    "image": "figures/N358.png",
+    "source": "N358.py",
+    "function": "render"
+  },
+  {
+    "id": "N359",
+    "title": "交互建模的分步操作矩阵",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N359",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-026-75175-6/figures/3",
+    "image": "figures/N359.png",
+    "source": "N359.py",
+    "function": "render"
+  },
+  {
+    "id": "N360",
+    "title": "城市活动记录与群体嵌入",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N360",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s44284-026-00477-1/figures/4",
+    "image": "figures/N360.png",
+    "source": "N360.py",
+    "function": "render"
+  },
+  {
+    "id": "N361",
+    "title": "城市绿地文献筛选双通道",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N361",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s44284-023-00020-6/figures/1",
+    "image": "figures/N361.png",
+    "source": "N361.py",
+    "function": "render"
+  },
+  {
+    "id": "N362",
+    "title": "农业系统转型的实施路径",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N362",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43247-023-00902-6/figures/2",
+    "image": "figures/N362.png",
+    "source": "N362.py",
+    "function": "render"
+  },
+  {
+    "id": "N363",
+    "title": "级联停电的多源图层与模型",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N363",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-025-57565-4/figures/1",
+    "image": "figures/N363.png",
+    "source": "N363.py",
+    "function": "render"
+  },
+  {
+    "id": "N364",
+    "title": "车网互动中的出行与充电决策",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N364",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-025-65073-8/figures/2",
+    "image": "figures/N364.png",
+    "source": "N364.py",
+    "function": "render"
+  },
+  {
+    "id": "N365",
+    "title": "多部门气候影响的统一评估",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N365",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-018-02984-9/figures/1",
+    "image": "figures/N365.png",
+    "source": "N365.py",
+    "function": "render"
+  },
+  {
+    "id": "N366",
+    "title": "碳移除部署与气候模型衔接",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N366",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-020-20437-0/figures/1",
+    "image": "figures/N366.png",
+    "source": "N366.py",
+    "function": "render"
+  },
+  {
+    "id": "N367",
+    "title": "从交互事件到时变网络",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N367",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41467-020-16088-w/figures/1",
+    "image": "figures/N367.png",
+    "source": "N367.py",
+    "function": "render"
+  },
+  {
+    "id": "N368",
+    "title": "博弈选择与网络关系更新",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N368",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s41467-020-20436-1/figures/1",
+    "image": "figures/N368.png",
+    "source": "N368.py",
+    "function": "render"
+  },
+  {
+    "id": "N369",
+    "title": "群体合作中的策略干预",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N369",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s41562-023-01686-7/figures/1",
+    "image": "figures/N369.png",
+    "source": "N369.py",
+    "function": "render"
+  },
+  {
+    "id": "N370",
+    "title": "年龄分层散点与小提琴对照",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N370",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/2",
+    "image": "figures/N370.png",
+    "source": "N370.py",
+    "function": "render"
+  },
+  {
+    "id": "N371",
+    "title": "状态转移示意与高分位点云",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N371",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/3",
+    "image": "figures/N371.png",
+    "source": "N371.py",
+    "function": "render"
+  },
+  {
+    "id": "N372",
+    "title": "影像分级与百分比堆叠柱",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N372",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/5",
+    "image": "figures/N372.png",
+    "source": "N372.py",
+    "function": "render"
+  },
+  {
+    "id": "N373",
+    "title": "并行干预时间线与分面响应曲线",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N373",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/6",
+    "image": "figures/N373.png",
+    "source": "N373.py",
+    "function": "render"
+  },
+  {
+    "id": "N374",
+    "title": "个体轨迹与阶梯生存曲线",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N374",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/8",
+    "image": "figures/N374.png",
+    "source": "N374.py",
+    "function": "render"
+  },
+  {
+    "id": "N375",
+    "title": "多通道显微图与区域占比定量",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N375",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/10",
+    "image": "figures/N375.png",
+    "source": "N375.py",
+    "function": "render"
+  },
+  {
+    "id": "N376",
+    "title": "主成分散点与分组指标矩阵",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "N376",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://www.nature.com/articles/s43587-026-01238-4/figures/12",
+    "image": "figures/N376.png",
+    "source": "N376.py",
+    "function": "render"
+  },
+  {
+    "id": "S01",
+    "title": "城市组织形态的网络原型",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S01",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665940/figure/F1/",
+    "image": "figures/S01.png",
+    "source": "S01.py",
+    "function": "render"
+  },
+  {
+    "id": "S02",
+    "title": "真实城市网络与模拟网络比较",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S02",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665940/figure/F2/",
+    "image": "figures/S02.png",
+    "source": "S02.py",
+    "function": "render",
+    "upstream": "https://github.com/SergiLozanoP/urban_revolution_nets/blob/cb43d7f52182b595988034800dbb096741b63370/Uruk_nets_submission.R#L266",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S03",
+    "title": "聚落联系网络的历史演化",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S03",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665940/figure/F3/",
+    "image": "figures/S03.png",
+    "source": "S03.py",
+    "function": "render"
+  },
+  {
+    "id": "S04",
+    "title": "聚落网络的社区演化",
+    "kind": "网络与流向",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S04",
+      "网络与流向",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665940/figure/F4/",
+    "image": "figures/S04.png",
+    "source": "S04.py",
+    "function": "render"
+  },
+  {
+    "id": "S05",
+    "title": "天气模型精度与计算成本",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S05",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101865/figure/F1/",
+    "image": "figures/S05.png",
+    "source": "S05.py",
+    "function": "render"
+  },
+  {
+    "id": "S06",
+    "title": "多气象变量的误差技巧对照",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S06",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101865/figure/F2/",
+    "image": "figures/S06.png",
+    "source": "S06.py",
+    "function": "render"
+  },
+  {
+    "id": "S07",
+    "title": "生成式天气预报的多指标验证",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S07",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101865/figure/F4/",
+    "image": "figures/S07.png",
+    "source": "S07.py",
+    "function": "render"
+  },
+  {
+    "id": "S08",
+    "title": "湿度场的多模型目视比较",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S08",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101865/figure/F5/",
+    "image": "figures/S08.png",
+    "source": "S08.py",
+    "function": "render"
+  },
+  {
+    "id": "S09",
+    "title": "三种注意力机制的空间范围",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S09",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101865/figure/F6/",
+    "image": "figures/S09.png",
+    "source": "S09.py",
+    "function": "render"
+  },
+  {
+    "id": "S10",
+    "title": "城市树木排放的来源与日周期",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S10",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488892/figure/F1/",
+    "image": "figures/S10.png",
+    "source": "S10.py",
+    "function": "render"
+  },
+  {
+    "id": "S11",
+    "title": "排放量与温度的非线性关联",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S11",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488892/figure/F2/",
+    "image": "figures/S11.png",
+    "source": "S11.py",
+    "function": "render"
+  },
+  {
+    "id": "S12",
+    "title": "不同树种的标准化排放排序",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S12",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488892/figure/F3/",
+    "image": "figures/S12.png",
+    "source": "S12.py",
+    "function": "render"
+  },
+  {
+    "id": "S13",
+    "title": "树种排放估计与分布示意",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S13",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488892/figure/F4/",
+    "image": "figures/S13.png",
+    "source": "S13.py",
+    "function": "render"
+  },
+  {
+    "id": "S14",
+    "title": "树种排放潜力与相关性",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S14",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488892/figure/F5/",
+    "image": "figures/S14.png",
+    "source": "S14.py",
+    "function": "render"
+  },
+  {
+    "id": "S15",
+    "title": "野生动物贸易记录的来源构成",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S15",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721986/figure/F1/",
+    "image": "figures/S15.png",
+    "source": "S15.py",
+    "function": "render"
+  },
+  {
+    "id": "S16",
+    "title": "多源物种记录的交集图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S16",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721986/figure/F2/",
+    "image": "figures/S16.png",
+    "source": "S16.py",
+    "function": "render"
+  },
+  {
+    "id": "S17",
+    "title": "野生动物贸易的数据收集路径",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S17",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721986/figure/F3/",
+    "image": "figures/S17.png",
+    "source": "S17.py",
+    "function": "render"
+  },
+  {
+    "id": "S18",
+    "title": "气旋预报的配对误差箱线",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S18",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12577690/figure/F4/",
+    "image": "figures/S18.png",
+    "source": "S18.py",
+    "function": "render"
+  },
+  {
+    "id": "S19",
+    "title": "温度预测的逐日地图与误差序列",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S19",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12577690/figure/F5/",
+    "image": "figures/S19.png",
+    "source": "S19.py",
+    "function": "render"
+  },
+  {
+    "id": "S20",
+    "title": "集合预报的扰动与滚动推演",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S20",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12577690/figure/F6/",
+    "image": "figures/S20.png",
+    "source": "S20.py",
+    "function": "render"
+  },
+  {
+    "id": "S21",
+    "title": "区域同步火险的时空演化",
+    "kind": "地图与空间",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S21",
+      "地图与空间",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915598/figure/F1/",
+    "image": "figures/S21.png",
+    "source": "S21.py",
+    "function": "render"
+  },
+  {
+    "id": "S22",
+    "title": "跨区火险同步的地理网络",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S22",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915598/figure/F2/",
+    "image": "figures/S22.png",
+    "source": "S22.py",
+    "function": "render"
+  },
+  {
+    "id": "S23",
+    "title": "国家间火险同步的跨洋连线",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S23",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915598/figure/F3/",
+    "image": "figures/S23.png",
+    "source": "S23.py",
+    "function": "render"
+  },
+  {
+    "id": "S24",
+    "title": "气候变量与同步火险的关联",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S24",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915598/figure/F4/",
+    "image": "figures/S24.png",
+    "source": "S24.py",
+    "function": "render"
+  },
+  {
+    "id": "S25",
+    "title": "多源影像数据分析路线",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S25",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754032/figure/F1/",
+    "image": "figures/S25.png",
+    "source": "S25.py",
+    "function": "render"
+  },
+  {
+    "id": "S26",
+    "title": "功能网络枢纽与空间指标关系",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S26",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754032/figure/F3/",
+    "image": "figures/S26.png",
+    "source": "S26.py",
+    "function": "render"
+  },
+  {
+    "id": "S27",
+    "title": "分组空间图与统计分布的纵向联排",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S27",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754032/figure/F6/",
+    "image": "figures/S27.png",
+    "source": "S27.py",
+    "function": "render"
+  },
+  {
+    "id": "S28",
+    "title": "热浪与污染重叠的空间变化",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S28",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666011/figure/F1/",
+    "image": "figures/S28.png",
+    "source": "S28.py",
+    "function": "render"
+  },
+  {
+    "id": "S29",
+    "title": "全球与分洲双重暴露趋势",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S29",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666011/figure/F2/",
+    "image": "figures/S29.png",
+    "source": "S29.py",
+    "function": "render"
+  },
+  {
+    "id": "S30",
+    "title": "双重暴露天数及变化趋势",
+    "kind": "地图与空间",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S30",
+      "地图与空间",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666011/figure/F3/",
+    "image": "figures/S30.png",
+    "source": "S30.py",
+    "function": "render"
+  },
+  {
+    "id": "S31",
+    "title": "逐年暴露人天数的区域构成",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S31",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666011/figure/F4/",
+    "image": "figures/S31.png",
+    "source": "S31.py",
+    "function": "render"
+  },
+  {
+    "id": "S32",
+    "title": "国家暴露水平与复合风险",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S32",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666011/figure/F5/",
+    "image": "figures/S32.png",
+    "source": "S32.py",
+    "function": "render"
+  },
+  {
+    "id": "S33",
+    "title": "海洋保护区与漂流装置的重叠",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S33",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274597/figure/F1/",
+    "image": "figures/S33.png",
+    "source": "S33.py",
+    "function": "render",
+    "upstream": "https://github.com/jcvdav/LSMPA_dFADs/blob/b63d8cc1ef0f858e03f406d835035fb883d96105/scripts/02_analysis_and_content/01_global_map_of_ps_and_mpas.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S34",
+    "title": "保护区周边的捕捞压力",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S34",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274597/figure/F2/",
+    "image": "figures/S34.png",
+    "source": "S34.py",
+    "function": "render",
+    "upstream": "https://github.com/jcvdav/LSMPA_dFADs/blob/b63d8cc1ef0f858e03f406d835035fb883d96105/scripts/02_analysis_and_content/04_dfad_gradient.R",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "S35",
+    "title": "保护措施与受影响物种",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S35",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274597/figure/F3/",
+    "image": "figures/S35.png",
+    "source": "S35.py",
+    "function": "render"
+  },
+  {
+    "id": "S36",
+    "title": "漂流装置影响与干预措施的桑基图",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S36",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274597/figure/F4/",
+    "image": "figures/S36.png",
+    "source": "S36.py",
+    "function": "render"
+  },
+  {
+    "id": "S37",
+    "title": "城市通行屏障的空间测量",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S37",
+      "矩阵与多面板",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850554/figure/F1/",
+    "image": "figures/S37.png",
+    "source": "S37.py",
+    "function": "render",
+    "upstream": "https://github.com/SUNLab-NetSI/invisible_barriers/blob/ce5c0227f2d53108b9ecd890b54efd8d2808157d/scripts/fig1_c.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S38",
+    "title": "城市出行嵌入与隐性边界",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S38",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850554/figure/F2/",
+    "image": "figures/S38.png",
+    "source": "S38.py",
+    "function": "render",
+    "upstream": "https://github.com/SUNLab-NetSI/invisible_barriers/blob/ce5c0227f2d53108b9ecd890b54efd8d2808157d/scripts/fig2_a_c.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S39",
+    "title": "屏障因素的分层贡献",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S39",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850554/figure/F3/",
+    "image": "figures/S39.png",
+    "source": "S39.py",
+    "function": "render",
+    "upstream": "https://github.com/SUNLab-NetSI/invisible_barriers/blob/ce5c0227f2d53108b9ecd890b54efd8d2808157d/scripts/fig3_a.R",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S40",
+    "title": "跨区域出行特征与概率差异",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S40",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850554/figure/F4/",
+    "image": "figures/S40.png",
+    "source": "S40.py",
+    "function": "render",
+    "upstream": "https://github.com/SUNLab-NetSI/invisible_barriers/blob/ce5c0227f2d53108b9ecd890b54efd8d2808157d/scripts/fig4.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S41",
+    "title": "行人与机器人交互的评估框架",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S41",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440412/figure/F1/",
+    "image": "figures/S41.png",
+    "source": "S41.py",
+    "function": "render"
+  },
+  {
+    "id": "S42",
+    "title": "人机交互的几何标注规则",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S42",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440412/figure/F3/",
+    "image": "figures/S42.png",
+    "source": "S42.py",
+    "function": "render"
+  },
+  {
+    "id": "S43",
+    "title": "行人交互下的运动分布与轨迹",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S43",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440412/figure/F4/",
+    "image": "figures/S43.png",
+    "source": "S43.py",
+    "function": "render"
+  },
+  {
+    "id": "S44",
+    "title": "速度变化分布与显著区域",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S44",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440412/figure/F5/",
+    "image": "figures/S44.png",
+    "source": "S44.py",
+    "function": "render"
+  },
+  {
+    "id": "S45",
+    "title": "就业前景的跨期分布",
+    "kind": "趋势与验证",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S45",
+      "趋势与验证",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965289/figure/F1/",
+    "image": "figures/S45.png",
+    "source": "S45.py",
+    "function": "render"
+  },
+  {
+    "id": "S46",
+    "title": "职业流动的平均边际效应",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S46",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965289/figure/F3/",
+    "image": "figures/S46.png",
+    "source": "S46.py",
+    "function": "render"
+  },
+  {
+    "id": "S47",
+    "title": "职业状态的转移与自循环",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S47",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965289/figure/F4/",
+    "image": "figures/S47.png",
+    "source": "S47.py",
+    "function": "render"
+  },
+  {
+    "id": "S48",
+    "title": "不同就业组的向上流动概率",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S48",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965289/figure/F5/",
+    "image": "figures/S48.png",
+    "source": "S48.py",
+    "function": "render"
+  },
+  {
+    "id": "S49",
+    "title": "可伸展机器人的仿生结构",
+    "kind": "算法与流程",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S49",
+      "算法与流程",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829565/figure/F1/",
+    "image": "figures/S49.png",
+    "source": "S49.py",
+    "function": "render"
+  },
+  {
+    "id": "S50",
+    "title": "机器人动作帧与性能验证",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S50",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829565/figure/F4/",
+    "image": "figures/S50.png",
+    "source": "S50.py",
+    "function": "render"
+  },
+  {
+    "id": "S51",
+    "title": "河道形态与水位变化",
+    "kind": "科学插画",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S51",
+      "科学插画",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662209/figure/F1/",
+    "image": "figures/S51.png",
+    "source": "S51.py",
+    "function": "render"
+  },
+  {
+    "id": "S52",
+    "title": "流量波动与河道迁移",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S52",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662209/figure/F2/",
+    "image": "figures/S52.png",
+    "source": "S52.py",
+    "function": "render",
+    "upstream": "https://github.com/ChenliangWuGeo/Lowermost-Mississippi-River-bank-erodibility-and-stage-variability/blob/a26f8c7b7a294cac739271e51e64c7b767ec9f5e/globalMigrationRate/plotMigRate.m",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S53",
+    "title": "河道路径与沿程水位变化",
+    "kind": "地图与空间",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S53",
+      "地图与空间",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662209/figure/F3/",
+    "image": "figures/S53.png",
+    "source": "S53.py",
+    "function": "render",
+    "upstream": "https://github.com/ChenliangWuGeo/Lowermost-Mississippi-River-bank-erodibility-and-stage-variability/blob/a26f8c7b7a294cac739271e51e64c7b767ec9f5e/mississippiBank/plotAll.m",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S54",
+    "title": "媒体网络中的传播中心",
+    "kind": "网络与流向",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S54",
+      "网络与流向",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175900/figure/F1/",
+    "image": "figures/S54.png",
+    "source": "S54.py",
+    "function": "render",
+    "upstream": "https://github.com/arash-am/How-Media-Competition-Fuels-the-Spread-of-Misinformation/tree/dfc7dde9f545fd31fe5e0d11515d1a7abe6284a2/codes-data",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "S55",
+    "title": "不同目标函数的形态比较",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S55",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175900/figure/F3/",
+    "image": "figures/S55.png",
+    "source": "S55.py",
+    "function": "render",
+    "upstream": "https://github.com/arash-am/How-Media-Competition-Fuels-the-Spread-of-Misinformation/tree/dfc7dde9f545fd31fe5e0d11515d1a7abe6284a2/codes-data",
+    "scope": "绘图代码包"
+  },
+  {
+    "id": "S56",
+    "title": "意见极化的山脊分布",
+    "kind": "分布与比较",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S56",
+      "分布与比较",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175900/figure/F4/",
+    "image": "figures/S56.png",
+    "source": "S56.py",
+    "function": "render",
+    "upstream": "https://github.com/arash-am/How-Media-Competition-Fuels-the-Spread-of-Misinformation/blob/dfc7dde9f545fd31fe5e0d11515d1a7abe6284a2/codes-data/Limited%20Action%20Equilibrium%28Figure%204%29.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S57",
+    "title": "信息暴露与意见分布对读",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S57",
+      "矩阵与多面板",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175900/figure/F5/",
+    "image": "figures/S57.png",
+    "source": "S57.py",
+    "function": "render",
+    "upstream": "https://github.com/arash-am/How-Media-Competition-Fuels-the-Spread-of-Misinformation/blob/dfc7dde9f545fd31fe5e0d11515d1a7abe6284a2/codes-data/Arm%20Race%28Figure%205%29.ipynb",
+    "scope": "分图脚本"
+  },
+  {
+    "id": "S58",
+    "title": "竞技胜率函数的双参数敏感性",
+    "kind": "趋势与验证",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S58",
+      "趋势与验证",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540035/figure/F1/",
+    "image": "figures/S58.png",
+    "source": "S58.py",
+    "function": "render"
+  },
+  {
+    "id": "S59",
+    "title": "竞技项目中运气与竞争深度的后验",
+    "kind": "趋势与验证",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S59",
+      "趋势与验证",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540035/figure/F2/",
+    "image": "figures/S59.png",
+    "source": "S59.py",
+    "function": "render"
+  },
+  {
+    "id": "S60",
+    "title": "排名模型在多项目上的误差比较",
+    "kind": "分布与比较",
+    "description": "独立示例 · A 风格接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S60",
+      "分布与比较",
+      "风格接近"
+    ],
+    "grade": "A",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540035/figure/F3/",
+    "image": "figures/S60.png",
+    "source": "S60.py",
+    "function": "render"
+  },
+  {
+    "id": "S61",
+    "title": "实验示意与个体观测的联合排版",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S61",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618107/figure/F1/",
+    "image": "figures/S61.png",
+    "source": "S61.py",
+    "function": "render"
+  },
+  {
+    "id": "S62",
+    "title": "分组行为指标与空间成像对照",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S62",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618107/figure/F4/",
+    "image": "figures/S62.png",
+    "source": "S62.py",
+    "function": "render"
+  },
+  {
+    "id": "S63",
+    "title": "隐状态推断的行为与模型验证",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S63",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618349/figure/F1/",
+    "image": "figures/S63.png",
+    "source": "S63.py",
+    "function": "render"
+  },
+  {
+    "id": "S64",
+    "title": "事件对齐的时序响应与热图",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S64",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618349/figure/F2/",
+    "image": "figures/S64.png",
+    "source": "S64.py",
+    "function": "render"
+  },
+  {
+    "id": "S65",
+    "title": "群体活动的多尺度关联",
+    "kind": "矩阵与多面板",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S65",
+      "矩阵与多面板",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616439/figure/F2/",
+    "image": "figures/S65.png",
+    "source": "S65.py",
+    "function": "render"
+  },
+  {
+    "id": "S66",
+    "title": "空间图像与组间效应的组合",
+    "kind": "分布与比较",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S66",
+      "分布与比较",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616439/figure/F4/",
+    "image": "figures/S66.png",
+    "source": "S66.py",
+    "function": "render"
+  },
+  {
+    "id": "S67",
+    "title": "三轨网络架构与性能排名",
+    "kind": "算法与流程",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S67",
+      "算法与流程",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612213/figure/F1/",
+    "image": "figures/S67.png",
+    "source": "S67.py",
+    "function": "render"
+  },
+  {
+    "id": "S68",
+    "title": "三维结构的叠合与多视角对读",
+    "kind": "科学插画",
+    "description": "独立示例 · D 素材示意。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S68",
+      "科学插画",
+      "素材示意"
+    ],
+    "grade": "D",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612213/figure/F2/",
+    "image": "figures/S68.png",
+    "source": "S68.py",
+    "function": "render"
+  },
+  {
+    "id": "S69",
+    "title": "结构全貌与局部接触细节",
+    "kind": "科学插画",
+    "description": "独立示例 · D 素材示意。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S69",
+      "科学插画",
+      "素材示意"
+    ],
+    "grade": "D",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612213/figure/F3/",
+    "image": "figures/S69.png",
+    "source": "S69.py",
+    "function": "render"
+  },
+  {
+    "id": "S70",
+    "title": "降雨变化的海陆驱动",
+    "kind": "问题背景图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S70",
+      "问题背景图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644793/figure/F5/",
+    "image": "figures/S70.png",
+    "source": "S70.py",
+    "function": "render"
+  },
+  {
+    "id": "S71",
+    "title": "仿生隔热层的界面传热",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S71",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356254/figure/F1/",
+    "image": "figures/S71.png",
+    "source": "S71.py",
+    "function": "render"
+  },
+  {
+    "id": "S72",
+    "title": "沉积剖面与示踪预测",
+    "kind": "原理示意图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S72",
+      "原理示意图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159699/figure/F1/",
+    "image": "figures/S72.png",
+    "source": "S72.py",
+    "function": "render"
+  },
+  {
+    "id": "S73",
+    "title": "羽片结构与仿生飞行动作",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S73",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13394483/figure/F1/",
+    "image": "figures/S73.png",
+    "source": "S73.py",
+    "function": "render"
+  },
+  {
+    "id": "S74",
+    "title": "甲虫机器人的抓取与控制",
+    "kind": "原理示意图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S74",
+      "原理示意图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488934/figure/F1/",
+    "image": "figures/S74.png",
+    "source": "S74.py",
+    "function": "render"
+  },
+  {
+    "id": "S75",
+    "title": "贸易路线与运输排放估计",
+    "kind": "流程与框架图",
+    "description": "独立示例 · C 构图参考。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S75",
+      "流程与框架图",
+      "构图参考"
+    ],
+    "grade": "C",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13048254/figure/F1/",
+    "image": "figures/S75.png",
+    "source": "S75.py",
+    "function": "render"
+  },
+  {
+    "id": "S76",
+    "title": "海岸洪涝风险建模与解释",
+    "kind": "流程与框架图",
+    "description": "独立示例 · B 部分接近。使用模拟数据，仅用于看画法。",
+    "tags": [
+      "S76",
+      "流程与框架图",
+      "部分接近"
+    ],
+    "grade": "B",
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101877/figure/F2/",
+    "image": "figures/S76.png",
+    "source": "S76.py",
+    "function": "render"
+  }
+]

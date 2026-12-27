@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Independent holdout branch</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Independent holdout branch</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Model selection uses development records only</text>
+  <line x1="116" y1="198" x2="116" y2="373" stroke="#475f72" stroke-width="2" />
+  <line x1="116" y1="373" x2="218.0" y2="373.0" stroke="#bc530f" stroke-width="3" />
+  <polyline points="215.14,378.11 226.00,373.00 215.14,367.89" fill="#bc530f" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="180" y1="198" x2="218.0" y2="198.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="215.14,203.11 226.00,198.00 215.14,192.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="413" y1="198" x2="492.0" y2="198.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="489.14,203.11 500.00,198.00 489.14,192.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="578" y1="198" x2="681" y2="198" stroke="#007675" stroke-width="2" />
+  <line x1="681" y1="198" x2="681.0" y2="329.0" stroke="#007675" stroke-width="2" />
+  <polyline points="675.89,326.14 681.00,337.00 686.11,326.14" fill="#007675" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="413" y1="373" x2="589.0" y2="373.0" stroke="#bc530f" stroke-width="3" />
+  <polyline points="586.14,378.11 597.00,373.00 586.14,367.89" fill="#bc530f" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <rect x="46.5" y="164" width="133" height="68" fill="white" stroke="#152f43" stroke-width="2" rx="6" />
+  <text x="113" y="194" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">All cases</text>
+  <text x="113" y="218" font-size="16" text-anchor="middle" fill="#475f72">n = 750</text>
+  <rect x="227.0" y="164" width="186" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="320" y="194" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Development</text>
+  <text x="320" y="218" font-size="16" text-anchor="middle" fill="#475f72">480 fit + 120 tune</text>
+  <rect x="227.0" y="339" width="186" height="68" fill="white" stroke="#bc530f" stroke-width="2" rx="6" />
+  <text x="320" y="369" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">Held out</text>
+  <text x="320" y="393" font-size="16" text-anchor="middle" fill="#475f72">n = 150</text>
+  <rect x="502.0" y="164" width="152" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="578" y="204" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Freeze model</text>
+  <rect x="599.5" y="339" width="163" height="68" fill="white" stroke="#152f43" stroke-width="2" rx="6" />
+  <text x="681" y="379" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Test once</text>
+</svg>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Greenhouse yield by treatment</title>
+  <desc>Each cell shows harvest mass in kg per plot. Darker cells indicate higher yields. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Greenhouse yield by treatment</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Each cell shows harvest mass in kg per plot. Darker cells indicate higher yields.</text>
+  <text x="151" y="116" text-anchor="end" fill="#486075" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Water (L/day)</text>
+  <text x="442" y="116" text-anchor="middle" fill="#486075" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Temperature (°C)</text>
+  <text x="226" y="150" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">14</text>
+  <text x="334" y="150" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">18</text>
+  <text x="442" y="150" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">22</text>
+  <text x="550" y="150" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">26</text>
+  <text x="658" y="150" text-anchor="middle" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">30</text>
+  <text x="133" y="207" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">2</text>
+  <rect x="173" y="167" width="106" height="68" fill="#b1d4d3" />
+  <text x="226" y="207" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">12</text>
+  <rect x="281" y="167" width="106" height="68" fill="#8cc1be" />
+  <text x="334" y="207" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">19</text>
+  <rect x="389" y="167" width="106" height="68" fill="#63aaa7" />
+  <text x="442" y="207" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">27</text>
+  <rect x="497" y="167" width="106" height="68" fill="#91c3c1" />
+  <text x="550" y="207" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">18</text>
+  <rect x="605" y="167" width="106" height="68" fill="#b6d7d6" />
+  <text x="658" y="207" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">11</text>
+  <text x="133" y="277" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">4</text>
+  <rect x="173" y="237" width="106" height="68" fill="#8cc1be" />
+  <text x="226" y="277" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">19</text>
+  <rect x="281" y="237" width="106" height="68" fill="#4e9f9b" />
+  <text x="334" y="277" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">31</text>
+  <rect x="389" y="237" width="106" height="68" fill="#2a8c86" />
+  <text x="442" y="277" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">38</text>
+  <rect x="497" y="237" width="106" height="68" fill="#53a29e" />
+  <text x="550" y="277" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">30</text>
+  <rect x="605" y="237" width="106" height="68" fill="#87bebb" />
+  <text x="658" y="277" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">20</text>
+  <text x="133" y="347" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">6</text>
+  <rect x="173" y="307" width="106" height="68" fill="#6db0ad" />
+  <text x="226" y="347" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">25</text>
+  <rect x="281" y="307" width="106" height="68" fill="#3e9792" />
+  <text x="334" y="347" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">34</text>
+  <rect x="389" y="307" width="106" height="68" fill="#00766e" />
+  <text x="442" y="347" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">46</text>
+  <rect x="497" y="307" width="106" height="68" fill="#15817a" />
+  <text x="550" y="347" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">42</text>
+  <rect x="605" y="307" width="106" height="68" fill="#449a95" />
+  <text x="658" y="347" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">33</text>
+  <text x="133" y="417" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">8</text>
+  <rect x="173" y="377" width="106" height="68" fill="#91c3c1" />
+  <text x="226" y="417" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">18</text>
+  <rect x="281" y="377" width="106" height="68" fill="#58a5a1" />
+  <text x="334" y="417" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">29</text>
+  <rect x="389" y="377" width="106" height="68" fill="#34928c" />
+  <text x="442" y="417" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">36</text>
+  <rect x="497" y="377" width="106" height="68" fill="#1f8780" />
+  <text x="550" y="417" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">40</text>
+  <rect x="605" y="377" width="106" height="68" fill="#4e9f9b" />
+  <text x="658" y="417" text-anchor="middle" fill="#163149" font-size="17" font-weight="600" font-family="Arial, Helvetica, sans-serif">31</text>
+</svg>

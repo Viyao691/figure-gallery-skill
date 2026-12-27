@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Comparing two partitions</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Comparing two partitions</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The graph and node positions are fixed. Only group membership changes.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Dashed links cross a group boundary. Solid links stay inside one group.</text>
+<text x="213.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">A    Two groups</text>
+<path d="M186.00,226.00L130.00,282.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M130.00,282.00L74.00,226.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M74.00,226.00L130.00,170.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M130.00,170.00L186.00,226.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M130.00,282.00L130.00,170.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M186.00,226.00L240.00,336.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M352.00,336.00L296.00,392.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M296.00,392.00L240.00,336.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M240.00,336.00L296.00,280.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M296.00,280.00L352.00,336.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M296.00,392.00L296.00,280.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M186.00,226.00L296.00,280.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="186.00" cy="226.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="186.00" y="231.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="130.00" cy="282.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="130.00" y="287.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="74.00" cy="226.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="74.00" y="231.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="130.00" cy="170.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="130.00" y="175.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="352.00" cy="336.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="352.00" y="341.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<circle cx="296.00" cy="392.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="296.00" y="397.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">F</text>
+<circle cx="240.00" cy="336.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="240.00" y="341.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">G</text>
+<circle cx="296.00" cy="280.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="296.00" y="285.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">H</text>
+<text x="587.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">B    Three groups</text>
+<path d="M560.00,226.00L504.00,282.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M504.00,282.00L448.00,226.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M448.00,226.00L504.00,170.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M504.00,170.00L560.00,226.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M504.00,282.00L504.00,170.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M560.00,226.00L614.00,336.00" stroke="#bd512d" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M726.00,336.00L670.00,392.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M670.00,392.00L614.00,336.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M614.00,336.00L670.00,280.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M670.00,280.00L726.00,336.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M670.00,392.00L670.00,280.00" stroke="#345d99" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M560.00,226.00L670.00,280.00" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="560.00" cy="226.00" r="19" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="560.00" y="231.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="504.00" cy="282.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="504.00" y="287.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="448.00" cy="226.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="448.00" y="231.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="504.00" cy="170.00" r="19" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="504.00" y="175.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="726.00" cy="336.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="726.00" y="341.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<circle cx="670.00" cy="392.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="670.00" y="397.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">F</text>
+<circle cx="614.00" cy="336.00" r="19" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="614.00" y="341.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">G</text>
+<circle cx="670.00" cy="280.00" r="19" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="670.00" y="285.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">H</text>
+</svg>

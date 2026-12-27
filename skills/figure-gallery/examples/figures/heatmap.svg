@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Weekly occupancy</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Weekly occupancy</text>
+  <text x="360" y="80" font-size="17" text-anchor="start" fill="#475f72">Occupancy (%)</text>
+  <rect x="513" y="66" width="47" height="15" fill="#e5f3f4" />
+  <rect x="560" y="66" width="47" height="15" fill="#b6dddc" />
+  <rect x="607" y="66" width="47" height="15" fill="#75b9b9" />
+  <rect x="654" y="66" width="47" height="15" fill="#257c89" />
+  <rect x="701" y="66" width="47" height="15" fill="#104765" />
+  <text x="513" y="60" font-size="15" text-anchor="middle" fill="#475f72">0</text>
+  <text x="560" y="60" font-size="15" text-anchor="middle" fill="#475f72">20</text>
+  <text x="607" y="60" font-size="15" text-anchor="middle" fill="#475f72">40</text>
+  <text x="654" y="60" font-size="15" text-anchor="middle" fill="#475f72">60</text>
+  <text x="701" y="60" font-size="15" text-anchor="middle" fill="#475f72">80</text>
+  <text x="748" y="60" font-size="15" text-anchor="middle" fill="#475f72">100</text>
+  <text x="115" y="133" font-size="19" text-anchor="end" fill="#152f43">Mon</text>
+  <rect x="135" y="104" width="100" height="42" fill="#e5f3f4" />
+  <text x="185" y="132" font-size="19" text-anchor="middle" fill="#152f43">12</text>
+  <rect x="238" y="104" width="100" height="42" fill="#b6dddc" />
+  <text x="288" y="132" font-size="19" text-anchor="middle" fill="#152f43">36</text>
+  <rect x="341" y="104" width="100" height="42" fill="#104765" />
+  <text x="391" y="132" font-size="19" text-anchor="middle" fill="white">83</text>
+  <rect x="444" y="104" width="100" height="42" fill="#257c89" />
+  <text x="494" y="132" font-size="19" text-anchor="middle" fill="white">70</text>
+  <rect x="547" y="104" width="100" height="42" fill="#257c89" />
+  <text x="597" y="132" font-size="19" text-anchor="middle" fill="white">75</text>
+  <rect x="650" y="104" width="100" height="42" fill="#b6dddc" />
+  <text x="700" y="132" font-size="19" text-anchor="middle" fill="#152f43">32</text>
+  <text x="115" y="178" font-size="19" text-anchor="end" fill="#152f43">Tue</text>
+  <rect x="135" y="149" width="100" height="42" fill="#e5f3f4" />
+  <text x="185" y="177" font-size="19" text-anchor="middle" fill="#152f43">8</text>
+  <rect x="238" y="149" width="100" height="42" fill="#b6dddc" />
+  <text x="288" y="177" font-size="19" text-anchor="middle" fill="#152f43">34</text>
+  <rect x="341" y="149" width="100" height="42" fill="#104765" />
+  <text x="391" y="177" font-size="19" text-anchor="middle" fill="white">89</text>
+  <rect x="444" y="149" width="100" height="42" fill="#257c89" />
+  <text x="494" y="177" font-size="19" text-anchor="middle" fill="white">72</text>
+  <rect x="547" y="149" width="100" height="42" fill="#104765" />
+  <text x="597" y="177" font-size="19" text-anchor="middle" fill="white">80</text>
+  <rect x="650" y="149" width="100" height="42" fill="#b6dddc" />
+  <text x="700" y="177" font-size="19" text-anchor="middle" fill="#152f43">38</text>
+  <text x="115" y="223" font-size="19" text-anchor="end" fill="#152f43">Wed</text>
+  <rect x="135" y="194" width="100" height="42" fill="#e5f3f4" />
+  <text x="185" y="222" font-size="19" text-anchor="middle" fill="#152f43">10</text>
+  <rect x="238" y="194" width="100" height="42" fill="#b6dddc" />
+  <text x="288" y="222" font-size="19" text-anchor="middle" fill="#152f43">37</text>
+  <rect x="341" y="194" width="100" height="42" fill="#104765" />
+  <text x="391" y="222" font-size="19" text-anchor="middle" fill="white">92</text>
+  <rect x="444" y="194" width="100" height="42" fill="#257c89" />
+  <text x="494" y="222" font-size="19" text-anchor="middle" fill="white">76</text>
+  <rect x="547" y="194" width="100" height="42" fill="#257c89" />
+  <text x="597" y="222" font-size="19" text-anchor="middle" fill="white">79</text>
+  <rect x="650" y="194" width="100" height="42" fill="#75b9b9" />
+  <text x="700" y="222" font-size="19" text-anchor="middle" fill="#152f43">41</text>
+  <text x="115" y="268" font-size="19" text-anchor="end" fill="#152f43">Thu</text>
+  <rect x="135" y="239" width="100" height="42" fill="#e5f3f4" />
+  <text x="185" y="267" font-size="19" text-anchor="middle" fill="#152f43">13</text>
+  <rect x="238" y="239" width="100" height="42" fill="#75b9b9" />
+  <text x="288" y="267" font-size="19" text-anchor="middle" fill="#152f43">41</text>
+  <rect x="341" y="239" width="100" height="42" fill="#104765" />
+  <text x="391" y="267" font-size="19" text-anchor="middle" fill="white">88</text>
+  <rect x="444" y="239" width="100" height="42" fill="#257c89" />
+  <text x="494" y="267" font-size="19" text-anchor="middle" fill="white">73</text>
+  <rect x="547" y="239" width="100" height="42" fill="#104765" />
+  <text x="597" y="267" font-size="19" text-anchor="middle" fill="white">84</text>
+  <rect x="650" y="239" width="100" height="42" fill="#75b9b9" />
+  <text x="700" y="267" font-size="19" text-anchor="middle" fill="#152f43">45</text>
+  <text x="115" y="313" font-size="19" text-anchor="end" fill="#152f43">Fri</text>
+  <rect x="135" y="284" width="100" height="42" fill="#e5f3f4" />
+  <text x="185" y="312" font-size="19" text-anchor="middle" fill="#152f43">14</text>
+  <rect x="238" y="284" width="100" height="42" fill="#b6dddc" />
+  <text x="288" y="312" font-size="19" text-anchor="middle" fill="#152f43">31</text>
+  <rect x="341" y="284" width="100" height="42" fill="#257c89" />
+  <text x="391" y="312" font-size="19" text-anchor="middle" fill="white">78</text>
+  <rect x="444" y="284" width="100" height="42" fill="#257c89" />
+  <text x="494" y="312" font-size="19" text-anchor="middle" fill="white">69</text>
+  <rect x="547" y="284" width="100" height="42" fill="#257c89" />
+  <text x="597" y="312" font-size="19" text-anchor="middle" fill="white">60</text>
+  <rect x="650" y="284" width="100" height="42" fill="#75b9b9" />
+  <text x="700" y="312" font-size="19" text-anchor="middle" fill="#152f43">57</text>
+  <text x="115" y="358" font-size="19" text-anchor="end" fill="#152f43">Sat</text>
+  <rect x="135" y="329" width="100" height="42" fill="#b6dddc" />
+  <text x="185" y="357" font-size="19" text-anchor="middle" fill="#152f43">23</text>
+  <rect x="238" y="329" width="100" height="42" fill="#e5f3f4" />
+  <text x="288" y="357" font-size="19" text-anchor="middle" fill="#152f43">18</text>
+  <rect x="341" y="329" width="100" height="42" fill="#b6dddc" />
+  <text x="391" y="357" font-size="19" text-anchor="middle" fill="#152f43">32</text>
+  <rect x="444" y="329" width="100" height="42" fill="#75b9b9" />
+  <text x="494" y="357" font-size="19" text-anchor="middle" fill="#152f43">53</text>
+  <rect x="547" y="329" width="100" height="42" fill="#257c89" />
+  <text x="597" y="357" font-size="19" text-anchor="middle" fill="white">66</text>
+  <rect x="650" y="329" width="100" height="42" fill="#b6dddc" />
+  <text x="700" y="357" font-size="19" text-anchor="middle" fill="#152f43">37</text>
+  <text x="115" y="403" font-size="19" text-anchor="end" fill="#152f43">Sun</text>
+  <rect x="135" y="374" width="100" height="42" fill="#e5f3f4" />
+  <text x="185" y="402" font-size="19" text-anchor="middle" fill="#152f43">19</text>
+  <rect x="238" y="374" width="100" height="42" fill="#e5f3f4" />
+  <text x="288" y="402" font-size="19" text-anchor="middle" fill="#152f43">16</text>
+  <rect x="341" y="374" width="100" height="42" fill="#b6dddc" />
+  <text x="391" y="402" font-size="19" text-anchor="middle" fill="#152f43">29</text>
+  <rect x="444" y="374" width="100" height="42" fill="#75b9b9" />
+  <text x="494" y="402" font-size="19" text-anchor="middle" fill="#152f43">47</text>
+  <rect x="547" y="374" width="100" height="42" fill="#75b9b9" />
+  <text x="597" y="402" font-size="19" text-anchor="middle" fill="#152f43">51</text>
+  <rect x="650" y="374" width="100" height="42" fill="#b6dddc" />
+  <text x="700" y="402" font-size="19" text-anchor="middle" fill="#152f43">22</text>
+  <text x="185" y="447" font-size="18" text-anchor="middle" fill="#475f72">00:00</text>
+  <text x="288" y="447" font-size="18" text-anchor="middle" fill="#475f72">04:00</text>
+  <text x="391" y="447" font-size="18" text-anchor="middle" fill="#475f72">08:00</text>
+  <text x="494" y="447" font-size="18" text-anchor="middle" fill="#475f72">12:00</text>
+  <text x="597" y="447" font-size="18" text-anchor="middle" fill="#475f72">16:00</text>
+  <text x="700" y="447" font-size="18" text-anchor="middle" fill="#475f72">20:00</text>
+  <text x="444" y="481" font-size="20" text-anchor="middle" fill="#152f43">Start of four-hour window</text>
+</svg>

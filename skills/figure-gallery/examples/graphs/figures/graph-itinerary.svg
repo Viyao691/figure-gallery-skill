@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A return trip across four stops</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A return trip across four stops</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Horizontal teal segments are dwell times. Blue segments connect consecutive stops.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Time of day is on the horizontal axis. Vertical spacing represents stop order only.</text>
+<text x="118.00" y="399.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Depot</text>
+<path d="M135.00,394.00L746.00,394.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="118.00" y="322.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Dock</text>
+<path d="M135.00,317.00L746.00,317.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="118.00" y="245.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Garden</text>
+<path d="M135.00,240.00L746.00,240.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="118.00" y="168.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Summit</text>
+<path d="M135.00,163.00L746.00,163.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M140.00,394.00L175.00,394.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="157.50" y="379.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">14 min</text>
+<path d="M175.00,394.00L215.00,317.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M215.00,317.00L250.00,317.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="232.50" y="302.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">14 min</text>
+<path d="M250.00,317.00L292.50,240.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M292.50,240.00L322.50,240.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="307.50" y="225.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">12 min</text>
+<path d="M322.50,240.00L370.00,163.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M370.00,163.00L467.50,163.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="418.75" y="148.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">39 min</text>
+<path d="M467.50,163.00L515.00,240.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M515.00,240.00L552.50,240.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="533.75" y="225.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">15 min</text>
+<path d="M552.50,240.00L585.00,317.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M585.00,317.00L635.00,317.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="610.00" y="302.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">20 min</text>
+<path d="M635.00,317.00L692.50,394.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M692.50,394.00L740.00,394.00" stroke="#087b74" stroke-width="10.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="716.25" y="379.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="700">19 min</text>
+<text x="140.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">08:00</text>
+<text x="215.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">08:30</text>
+<text x="290.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">09:00</text>
+<text x="365.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">09:30</text>
+<text x="440.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">10:00</text>
+<text x="515.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">10:30</text>
+<text x="590.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">11:00</text>
+<text x="665.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">11:30</text>
+<text x="740.00" y="431.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">12:00</text>
+</svg>

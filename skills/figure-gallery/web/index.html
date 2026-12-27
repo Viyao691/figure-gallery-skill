@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>绘图例馆 · Figure Gallery</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/gallery.css">
+<script defer src="/gallery.js"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="/">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4">
+   <rect x="2" y="2" width="28" height="28" rx="7"/><path d="M8 23V16M14 23V10M20 23v-6M25 23V7"/>
+  </svg>
+  <b>绘图例馆</b><span>Figure Gallery</span>
+ </a>
+ <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+ <input id="query" type="search" aria-label="搜索图型、用途或编号" placeholder="搜索图型、用途或编号，例如「预测区间」"></label>
+ <div class="tools"><button id="prefs">团队偏好</button><button id="add" class="primary">＋ 导入图稿</button></div>
+</header>
+<div class="layout">
+ <aside><nav id="collections" aria-label="图集"></nav><div class="local">仅在本机运行</div></aside>
+ <main>
+  <div class="heading"><h1 id="heading">全部图例</h1><span id="amount"></span>
+   <select id="grade" aria-label="按重绘等级筛选">
+    <option value="">全部等级</option><option value="A">A · 风格接近</option>
+    <option value="B">B · 部分接近</option><option value="C">C · 构图参考</option><option value="D">D · 素材示意</option>
+   </select>
+   <button id="compare">对比与交接 (0)</button>
+  </div>
+  <div class="hints" id="hints"></div>
+  <p id="status" role="status"></p>
+  <div id="grid" class="grid" aria-live="polite"></div>
+  <div class="pager" id="pager"></div>
+ </main>
+</div>
+<dialog id="overlay" aria-labelledby="title">
+ <div class="heading bar"><h2 id="title"></h2><button id="close" aria-label="关闭">关闭 ×</button></div>
+ <div id="panel"></div><p class="error" id="error" role="alert"></p>
+</dialog>
+</body>
+</html>

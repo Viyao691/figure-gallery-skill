@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Overlap between projected shadows</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Overlap between projected shadows</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Parallel rays project two vertical screens onto a horizontal surface.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The lower strips separate the two footprints. Orange marks their intersection.</text>
+<path d="M177.00,189.00L177.00,373.00L480.60,373.00Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="0.210" stroke-linejoin="round"/>
+<path d="M81.30,131.00L480.60,373.00" stroke="#087b74" stroke-width="1.70" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M81.30,131.00L174.43,187.45" stroke="#087b74" stroke-width="2.20" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M170.94,179.71L177.00,189.00L165.96,187.92Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M177.00,189.00L177.00,373.00" stroke="#087b74" stroke-width="9.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M177.00,387.00L480.60,387.00" stroke="#087b74" stroke-width="9.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="198.00" y="194.00" text-anchor="start" fill="#087b74" font-size="16" font-weight="700">A   184 cm</text>
+<path d="M379.00,243.00L379.00,373.00L593.50,373.00Z" stroke="none" stroke-width="1.00" fill="#345d99" opacity="0.210" stroke-linejoin="round"/>
+<path d="M283.30,185.00L593.50,373.00" stroke="#345d99" stroke-width="1.70" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M283.30,185.00L376.43,241.45" stroke="#345d99" stroke-width="2.20" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M372.94,233.71L379.00,243.00L367.96,241.92Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<path d="M379.00,243.00L379.00,373.00" stroke="#345d99" stroke-width="9.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M379.00,409.00L593.50,409.00" stroke="#345d99" stroke-width="9.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="400.00" y="248.00" text-anchor="start" fill="#345d99" font-size="16" font-weight="700">B   130 cm</text>
+<path d="M52.00,373.00L752.00,373.00" stroke="#173247" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<rect x="379.00" y="381.00" width="101.60" height="34.00" rx="0" fill="#bd512d" stroke="none"/>
+<text x="406.00" y="439.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Shared footprint    101.6 cm</text>
+</svg>

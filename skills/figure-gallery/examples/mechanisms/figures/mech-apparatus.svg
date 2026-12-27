@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A constant flow into a receiver</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A constant flow into a receiver</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">A pump transfers liquid from a feed tank into an initially empty receiver.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The dashed line marks usable capacity. Collection stops at this limit.</text>
+<rect x="72.00" y="286.00" width="161.00" height="103.00" rx="0" fill="#e3ecfb" stroke="none"/>
+<path d="M71.00,247.00L71.00,389.00L234.00,389.00L234.00,247.00" stroke="#496375" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M152.00,358.00L152.00,160.00L382.00,160.00L382.00,239.00" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M388.72,225.00L382.00,239.00L375.28,225.00Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="254.00" cy="160.00" r="27" fill="#ffffff" stroke="#087b74" stroke-width="3"/>
+<path d="M244.00,145.00L268.00,160.00L244.00,175.00Z" stroke="none" stroke-width="1.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="254.00" y="115.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Pump    1.5 L/min</text>
+<rect x="313.00" y="293.60" width="140.00" height="95.40" rx="0" fill="#9ecde2" stroke="none"/>
+<path d="M312.00,218.00L312.00,389.00L454.00,389.00L454.00,218.00" stroke="#496375" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M315.00,230.00L452.00,230.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="152.00" y="422.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Feed tank</text>
+<text x="383.00" y="422.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Receiver</text>
+<text x="544.00" y="159.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Usable volume</text>
+<text x="544.00" y="195.00" text-anchor="start" fill="#173247" font-size="25" font-weight="700">20 L</text>
+<text x="544.00" y="250.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Collected</text>
+<text x="544.00" y="286.00" text-anchor="start" fill="#087b74" font-size="25" font-weight="700">12 L</text>
+<text x="544.00" y="341.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Remaining</text>
+<text x="544.00" y="377.00" text-anchor="start" fill="#173247" font-size="25" font-weight="700">8 L</text>
+<text x="544.00" y="424.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Elapsed    8 min</text>
+</svg>

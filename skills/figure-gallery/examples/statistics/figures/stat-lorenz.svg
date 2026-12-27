@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Distribution of orders across stores</title>
+  <desc>Stores are ranked by order volume. The dashed line shows equal shares. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Distribution of orders across stores</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Stores are ranked by order volume. The dashed line shows equal shares.</text>
+  <line x1="92" y1="420" x2="739" y2="420" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="81" y="425" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="92" y1="364.2" x2="739" y2="364.2" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="81" y="369.2" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.2</text>
+  <line x1="92" y1="308.4" x2="739" y2="308.4" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="81" y="313.4" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.4</text>
+  <line x1="92" y1="252.6" x2="739" y2="252.6" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="81" y="257.6" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.6</text>
+  <line x1="92" y1="196.8" x2="739" y2="196.8" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="81" y="201.8" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.8</text>
+  <line x1="92" y1="141" x2="739" y2="141" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="81" y="146" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <text x="92" y="126" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Cumulative share of orders</text>
+  <text x="92" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <text x="221.4" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.2</text>
+  <text x="350.8" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.4</text>
+  <text x="480.2" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.6</text>
+  <text x="609.6" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.8</text>
+  <text x="739" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <line x1="92" y1="420" x2="739" y2="420" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="415.5" y="467" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Cumulative share of stores</text>
+  <line x1="92" y1="420" x2="739" y2="141" stroke="#486075" stroke-width="1.5" stroke-dasharray="6 4" />
+  <polyline points="92,420 156.7,417.21 221.4,411.63 286.1,403.26 350.8,392.1 415.5,375.36 480.2,355.83 544.9,327.93 609.6,288.87 674.3,235.86 739,141" stroke="#00766e" stroke-width="2.6" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <circle cx="92" cy="420" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="156.7" cy="417.21" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="221.4" cy="411.63" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="286.1" cy="403.26" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="350.8" cy="392.1" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="415.5" cy="375.36" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="480.2" cy="355.83" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="544.9" cy="327.93" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="609.6" cy="288.87" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="674.3" cy="235.86" r="4" fill="#00766e" fill-opacity="1" />
+  <circle cx="739" cy="141" r="4" fill="#00766e" fill-opacity="1" />
+  <polyline points="92,420 156.7,411.63 221.4,400.47 286.1,386.52 350.8,366.99 415.5,344.67 480.2,316.77 544.9,283.29 609.6,244.23 674.3,196.8 739,141" stroke="#365cac" stroke-width="2.6" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <circle cx="92" cy="420" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="156.7" cy="411.63" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="221.4" cy="400.47" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="286.1" cy="386.52" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="350.8" cy="366.99" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="415.5" cy="344.67" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="480.2" cy="316.77" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="544.9" cy="283.29" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="609.6" cy="244.23" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="674.3" cy="196.8" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="739" cy="141" r="4" fill="#365cac" fill-opacity="1" />
+  <circle cx="343" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="356" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Period A  /  Gini 0.490</text>
+  <circle cx="554" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="567" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Period B  /  Gini 0.306</text>
+</svg>

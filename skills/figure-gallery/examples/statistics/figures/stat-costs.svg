@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Monthly production costs</title>
+  <desc>Layer thickness measures each component. The upper edge gives total monthly cost. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Monthly production costs</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Layer thickness measures each component. The upper edge gives total monthly cost.</text>
+  <circle cx="299" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="312" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Labor</text>
+  <circle cx="444" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="457" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Materials</text>
+  <circle cx="589" cy="99" r="6" fill="#be530f" fill-opacity="1" />
+  <text x="602" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Energy</text>
+  <line x1="82" y1="425" x2="747" y2="425" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="430" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="82" y1="353.25" x2="747" y2="353.25" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="358.25" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">40</text>
+  <line x1="82" y1="281.5" x2="747" y2="281.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="286.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">80</text>
+  <line x1="82" y1="209.75" x2="747" y2="209.75" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="214.75" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">120</text>
+  <line x1="82" y1="138" x2="747" y2="138" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="71" y="143" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">160</text>
+  <text x="82" y="123" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Cost ($k)</text>
+  <text x="82" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <text x="142.455" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">2</text>
+  <text x="202.909" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">3</text>
+  <text x="263.364" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">4</text>
+  <text x="323.818" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">5</text>
+  <text x="384.273" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">6</text>
+  <text x="444.727" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">7</text>
+  <text x="505.182" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">8</text>
+  <text x="565.636" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">9</text>
+  <text x="626.091" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">10</text>
+  <text x="686.545" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">11</text>
+  <text x="747" y="446" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">12</text>
+  <line x1="82" y1="425" x2="747" y2="425" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="414.5" y="472" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Month</text>
+  <polygon points="82,356.837 142.455,346.075 202.909,337.106 263.364,342.488 323.818,333.519 384.273,322.756 444.727,313.788 505.182,304.819 565.636,311.994 626.091,295.85 686.545,283.294 747,281.5 747,425 686.545,425 626.091,425 565.636,425 505.182,425 444.727,425 384.273,425 323.818,425 263.364,425 202.909,425 142.455,425 82,425" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" fill="#00766e" fill-opacity="0.94" />
+  <polygon points="82,313.788 142.455,294.056 202.909,297.644 263.364,285.087 323.818,267.15 384.273,258.181 444.727,254.594 505.182,236.656 565.636,220.512 626.091,213.338 686.545,202.575 747,181.05 747,281.5 686.545,283.294 626.091,295.85 565.636,311.994 505.182,304.819 444.727,313.788 384.273,322.756 323.818,333.519 263.364,342.488 202.909,337.106 142.455,346.075 82,356.837" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" fill="#365cac" fill-opacity="0.94" />
+  <polygon points="82,299.438 142.455,281.5 202.909,277.913 263.364,263.562 323.818,238.45 384.273,224.1 444.727,216.925 505.182,206.162 565.636,193.606 626.091,191.812 686.545,184.637 747,164.906 747,181.05 686.545,202.575 626.091,213.338 565.636,220.512 505.182,236.656 444.727,254.594 384.273,258.181 323.818,267.15 263.364,285.087 202.909,297.644 142.455,294.056 82,313.788" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" fill="#be530f" fill-opacity="0.94" />
+</svg>

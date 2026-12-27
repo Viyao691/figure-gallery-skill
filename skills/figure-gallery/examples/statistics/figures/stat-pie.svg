@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Commuting modes across both peaks</title>
+  <desc>The pie combines both periods. The opposing bars show trip counts by time of day. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Commuting modes across both peaks</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">The pie combines both periods. The opposing bars show trip counts by time of day.</text>
+  <circle cx="89" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="102" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Walk</text>
+  <circle cx="253" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="266" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Bike</text>
+  <circle cx="417" cy="99" r="6" fill="#be530f" fill-opacity="1" />
+  <text x="430" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Rail</text>
+  <circle cx="581" cy="99" r="6" fill="#8a4f8f" fill-opacity="1" />
+  <text x="594" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Car</text>
+  <text x="224" y="150" text-anchor="middle" fill="#163149" font-size="16" font-weight="600" font-family="Arial, Helvetica, sans-serif">All trips</text>
+  <text x="483" y="150" text-anchor="middle" fill="#163149" font-size="16" font-weight="600" font-family="Arial, Helvetica, sans-serif">Morning</text>
+  <text x="672" y="150" text-anchor="middle" fill="#163149" font-size="16" font-weight="600" font-family="Arial, Helvetica, sans-serif">Evening</text>
+  <path d="M 224,168 A 139 139 0 0 1 356.197,349.953 L 224,307 Z" fill="#00766e" stroke="#ffffff" stroke-width="2" />
+  <text x="295.193" y="261.275" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">30.0%</text>
+  <text x="576" y="207" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Walk</text>
+  <rect x="430" y="189" width="114" height="26" fill="#00766e" />
+  <rect x="608" y="189" width="66" height="26" fill="#00766e" />
+  <text x="422" y="207" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">38</text>
+  <text x="682" y="207" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">22</text>
+  <path d="M 356.197,349.953 A 139 139 0 0 1 111.547,388.702 L 224,307 Z" fill="#365cac" stroke="#ffffff" stroke-width="2" />
+  <text x="237.766" y="399.917" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">35.0%</text>
+  <text x="576" y="272" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Bike</text>
+  <rect x="472" y="254" width="72" height="26" fill="#365cac" />
+  <rect x="608" y="254" width="138" height="26" fill="#365cac" />
+  <text x="464" y="272" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">24</text>
+  <text x="754" y="272" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">46</text>
+  <path d="M 111.547,388.702 A 139 139 0 0 1 111.547,225.298 L 224,307 Z" fill="#be530f" stroke="#ffffff" stroke-width="2" />
+  <text x="136" y="313" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">20.0%</text>
+  <text x="576" y="337" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Rail</text>
+  <rect x="508" y="319" width="36" height="26" fill="#be530f" />
+  <rect x="608" y="319" width="84" height="26" fill="#be530f" />
+  <text x="500" y="337" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">12</text>
+  <text x="700" y="337" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">28</text>
+  <path d="M 111.547,225.298 A 139 139 0 0 1 224,168 L 224,307 Z" fill="#8a4f8f" stroke="#ffffff" stroke-width="2" />
+  <text x="184.049" y="234.591" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">15.0%</text>
+  <text x="576" y="402" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Car</text>
+  <rect x="481" y="384" width="63" height="26" fill="#8a4f8f" />
+  <rect x="608" y="384" width="27" height="26" fill="#8a4f8f" />
+  <text x="473" y="402" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">21</text>
+  <text x="643" y="402" text-anchor="start" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">9</text>
+</svg>

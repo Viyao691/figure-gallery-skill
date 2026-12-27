@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Before and after training</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Before and after training</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Each dot pairs one trainee. The right panel compares deciles across all trainees.</text>
+  <text x="68.0" y="427" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="122.8" y="427" font-size="16" text-anchor="middle" fill="#475f72">10</text>
+  <text x="177.6" y="427" font-size="16" text-anchor="middle" fill="#475f72">20</text>
+  <text x="232.4" y="427" font-size="16" text-anchor="middle" fill="#475f72">30</text>
+  <text x="287.2" y="427" font-size="16" text-anchor="middle" fill="#475f72">40</text>
+  <text x="342.0" y="427" font-size="16" text-anchor="middle" fill="#475f72">50</text>
+  <line x1="68" y1="402.0" x2="342" y2="402.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="58" y="408.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="68" y1="352.6" x2="342" y2="352.6" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="58" y="358.6" font-size="16" text-anchor="end" fill="#475f72">10</text>
+  <line x1="68" y1="303.2" x2="342" y2="303.2" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="58" y="309.2" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="68" y1="253.8" x2="342" y2="253.8" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="58" y="259.8" font-size="16" text-anchor="end" fill="#475f72">30</text>
+  <line x1="68" y1="204.4" x2="342" y2="204.4" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="58" y="210.4" font-size="16" text-anchor="end" fill="#475f72">40</text>
+  <line x1="68" y1="155.0" x2="342" y2="155.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="58" y="161.0" font-size="16" text-anchor="end" fill="#475f72">50</text>
+  <text x="205.0" y="458" font-size="18" text-anchor="middle" fill="#152f43">Before (points)</text>
+  <text x="68" y="131" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Individual scores · after (points)</text>
+  <line x1="68.0" y1="402.0" x2="342.0" y2="155.0" stroke="#475f72" stroke-width="2" stroke-dasharray="5 5" />
+  <circle cx="111.84" cy="347.66" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="133.76" cy="327.9" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="122.8" cy="357.54" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="139.24" cy="318.02" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="155.68" cy="322.96" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="128.28" cy="332.84" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="166.64" cy="293.32" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="183.08" cy="278.5" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="172.12" cy="288.38" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="199.52" cy="273.56" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="177.6" cy="293.32" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="205.0" cy="258.74" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="221.44" cy="278.5" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="232.4" cy="268.62" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="221.44" cy="248.86" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="254.32" cy="248.86" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="243.36" cy="214.28" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="226.92" cy="229.1" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="259.8" cy="214.28" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="276.24" cy="229.1" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="270.76" cy="194.52" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="287.2" cy="179.7" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="292.68" cy="219.22" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <circle cx="309.12" cy="174.76" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="458.0" y="427" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="512.8" y="427" font-size="16" text-anchor="middle" fill="#475f72">10</text>
+  <text x="567.6" y="427" font-size="16" text-anchor="middle" fill="#475f72">20</text>
+  <text x="622.4" y="427" font-size="16" text-anchor="middle" fill="#475f72">30</text>
+  <text x="677.2" y="427" font-size="16" text-anchor="middle" fill="#475f72">40</text>
+  <text x="732.0" y="427" font-size="16" text-anchor="middle" fill="#475f72">50</text>
+  <line x1="458" y1="402.0" x2="732" y2="402.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="448" y="408.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="458" y1="352.6" x2="732" y2="352.6" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="448" y="358.6" font-size="16" text-anchor="end" fill="#475f72">10</text>
+  <line x1="458" y1="303.2" x2="732" y2="303.2" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="448" y="309.2" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="458" y1="253.8" x2="732" y2="253.8" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="448" y="259.8" font-size="16" text-anchor="end" fill="#475f72">30</text>
+  <line x1="458" y1="204.4" x2="732" y2="204.4" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="448" y="210.4" font-size="16" text-anchor="end" fill="#475f72">40</text>
+  <line x1="458" y1="155.0" x2="732" y2="155.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="448" y="161.0" font-size="16" text-anchor="end" fill="#475f72">50</text>
+  <text x="595.0" y="458" font-size="18" text-anchor="middle" fill="#152f43">Before (points)</text>
+  <text x="458" y="131" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Score deciles · after (points)</text>
+  <line x1="458.0" y1="402.0" x2="732.0" y2="155.0" stroke="#475f72" stroke-width="2" stroke-dasharray="5 5" />
+  <polyline points="519.92,331.36 539.10,320.00 561.57,293.32 576.37,278.50 603.22,271.09 615.82,250.84 634.46,229.10 654.18,217.24 673.91,200.45" fill="none" stroke="#bc530f" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="519.92" cy="331.36" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="539.1" cy="320.0" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="561.57" cy="293.32" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="576.37" cy="278.5" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="603.22" cy="271.09" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="615.82" cy="250.84" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="634.46" cy="229.1" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="654.18" cy="217.24" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="673.91" cy="200.45" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+</svg>

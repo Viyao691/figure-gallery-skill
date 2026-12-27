@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>References over time</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">References over time</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each arrow runs from a later paper to an earlier paper that it cites.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Teal arrows show direct references made by the highlighted paper. IDs are fictional.</text>
+<path d="M96.00,155.00L96.00,417.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="96.00" y="132.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2018</text>
+<path d="M246.00,155.00L246.00,417.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="246.00" y="132.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2019</text>
+<path d="M396.00,155.00L396.00,417.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="396.00" y="132.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2020</text>
+<path d="M546.00,155.00L546.00,417.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="546.00" y="132.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2021</text>
+<path d="M696.00,155.00L696.00,417.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="696.00" y="132.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2022</text>
+<path d="M227.89,271.37L116.70,206.14" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M120.31,213.83L114.11,204.63L125.17,205.55Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M227.17,291.29L117.52,345.38" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M125.92,346.59L114.83,346.71L121.68,337.98Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M375.03,207.95L119.97,195.20" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M126.72,200.34L116.97,195.05L127.20,190.75Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M377.12,218.19L267.58,271.50" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M275.97,272.75L264.88,272.81L271.77,264.12Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M375.10,383.91L119.88,358.39" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M126.37,363.86L116.90,358.09L127.32,354.31Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M378.74,374.03L265.72,295.67" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M268.74,303.61L263.26,293.97L274.21,295.72Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M528.10,290.02L416.46,221.55" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M419.92,229.30L413.90,219.98L424.94,221.12Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M527.73,311.35L416.88,374.17" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M425.34,374.89L414.27,375.65L420.60,366.54Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M675.05,190.40L419.95,207.40" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M427.25,211.73L416.95,207.60L426.61,202.15Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M679.17,201.56L565.23,286.64" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M573.71,286.30L562.83,288.44L567.97,278.61Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M675.05,367.40L419.95,384.40" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M427.25,388.73L416.95,384.60L426.61,379.15Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M676.73,357.65L568.02,310.54" stroke="#496375" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M572.54,317.73L565.27,309.35L576.35,308.92Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="96.00" cy="194.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="96.00" y="199.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P1</text>
+<circle cx="96.00" cy="356.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="96.00" y="361.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P2</text>
+<circle cx="246.00" cy="282.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="246.00" y="287.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P3</text>
+<circle cx="396.00" cy="209.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="396.00" y="214.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P4</text>
+<circle cx="396.00" cy="386.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="396.00" y="391.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P5</text>
+<circle cx="546.00" cy="301.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="546.00" y="306.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P6</text>
+<circle cx="696.00" cy="189.00" r="21" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="696.00" y="194.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P7</text>
+<circle cx="696.00" cy="366.00" r="21" fill="#173247" stroke="#ffffff" stroke-width="2"/>
+<text x="696.00" y="371.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">P8</text>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Two schedules on a common clock</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Two schedules on a common clock</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Bars show working time from a shared project start</text>
+  <line x1="165" y1="140" x2="165" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="165" y="127" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <line x1="213" y1="140" x2="213" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="213" y="127" font-size="16" text-anchor="middle" fill="#475f72">1</text>
+  <line x1="261" y1="140" x2="261" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="261" y="127" font-size="16" text-anchor="middle" fill="#475f72">2</text>
+  <line x1="309" y1="140" x2="309" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="309" y="127" font-size="16" text-anchor="middle" fill="#475f72">3</text>
+  <line x1="357" y1="140" x2="357" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="357" y="127" font-size="16" text-anchor="middle" fill="#475f72">4</text>
+  <line x1="405" y1="140" x2="405" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="405" y="127" font-size="16" text-anchor="middle" fill="#475f72">5</text>
+  <line x1="453" y1="140" x2="453" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="453" y="127" font-size="16" text-anchor="middle" fill="#475f72">6</text>
+  <line x1="501" y1="140" x2="501" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="501" y="127" font-size="16" text-anchor="middle" fill="#475f72">7</text>
+  <line x1="549" y1="140" x2="549" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="549" y="127" font-size="16" text-anchor="middle" fill="#475f72">8</text>
+  <line x1="597" y1="140" x2="597" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="597" y="127" font-size="16" text-anchor="middle" fill="#475f72">9</text>
+  <line x1="645" y1="140" x2="645" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="645" y="127" font-size="16" text-anchor="middle" fill="#475f72">10</text>
+  <line x1="693" y1="140" x2="693" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="693" y="127" font-size="16" text-anchor="middle" fill="#475f72">11</text>
+  <line x1="741" y1="140" x2="741" y2="430" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="741" y="127" font-size="16" text-anchor="middle" fill="#475f72">12</text>
+  <text x="144" y="180" font-size="18" text-anchor="end" fill="#152f43">Survey</text>
+  <rect x="165" y="149" width="96" height="23" fill="#235899" />
+  <rect x="165" y="176" width="96" height="23" fill="#007675" />
+  <text x="144" y="252" font-size="18" text-anchor="end" fill="#152f43">Signals</text>
+  <rect x="261" y="221" width="192" height="23" fill="#235899" />
+  <rect x="261" y="248" width="192" height="23" fill="#007675" />
+  <text x="144" y="324" font-size="18" text-anchor="end" fill="#152f43">Costs</text>
+  <rect x="453" y="293" width="144" height="23" fill="#235899" />
+  <rect x="261" y="320" width="144" height="23" fill="#007675" />
+  <text x="144" y="396" font-size="18" text-anchor="end" fill="#152f43">Review</text>
+  <rect x="597" y="365" width="96" height="23" fill="#235899" />
+  <rect x="453" y="392" width="96" height="23" fill="#007675" />
+  <text x="168" y="470" font-size="18" text-anchor="start" fill="#152f43">Days elapsed</text>
+  <line x1="360" y1="464" x2="390" y2="464" stroke="#235899" stroke-width="3.5" />
+  <text x="399" y="470" font-size="17" text-anchor="start" fill="#152f43">Sequential</text>
+  <line x1="555" y1="464" x2="585" y2="464" stroke="#007675" stroke-width="3.5" />
+  <text x="594" y="470" font-size="17" text-anchor="start" fill="#152f43">Parallel tasks</text>
+</svg>

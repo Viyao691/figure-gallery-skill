@@ -1,0 +1,383 @@
+[
+  {
+    "id": "mech-hysteresis",
+    "title": "往复压缩的能量损耗",
+    "kind": "力位移回线",
+    "tags": [
+      "hysteresis",
+      "energy",
+      "力学",
+      "回滞",
+      "耗能",
+      "加载",
+      "卸载"
+    ],
+    "description": "适合用闭合回线显示一个周期的耗能。两支曲线共用位移采样点，调换单位时同步换算积分面积。",
+    "image": "figures/mech-hysteresis.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "hysteresis"
+  },
+  {
+    "id": "mech-contact",
+    "title": "弹性接触带的压力分布",
+    "kind": "接触载荷示意图",
+    "tags": [
+      "contact",
+      "pressure",
+      "力学",
+      "半椭圆",
+      "接触宽度"
+    ],
+    "description": "用于并列展示受力方向与接触压力。移用时给出压力峰值和接触半宽，区分总载荷与单位面积压力。",
+    "image": "figures/mech-contact.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "contact"
+  },
+  {
+    "id": "mech-timing",
+    "title": "双脉冲实验的采样窗口",
+    "kind": "实验与采样时序图",
+    "tags": [
+      "sampling",
+      "pulse",
+      "时序",
+      "脉冲",
+      "采样",
+      "窗口"
+    ],
+    "description": "适合给出刺激时长、采样间隔和分析窗的关系。修改脉冲与时间戳时保留同一时间原点。",
+    "image": "figures/mech-timing.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "timing"
+  },
+  {
+    "id": "mech-circuit",
+    "title": "阻容充电与阶跃响应",
+    "kind": "等效电路与响应图",
+    "tags": [
+      "RC",
+      "step",
+      "response",
+      "阻容",
+      "电容",
+      "时间常数"
+    ],
+    "description": "适合一阶系统的结构与响应对照。由电阻、电容计算时间常数，横轴同步重标，初始电压默认为零。",
+    "image": "figures/mech-circuit.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "circuit"
+  },
+  {
+    "id": "mech-ecosystem",
+    "title": "林地到湿地的水分通道",
+    "kind": "生态场景总览",
+    "tags": [
+      "wetland",
+      "hydrology",
+      "林地",
+      "湿地",
+      "渗流",
+      "径流"
+    ],
+    "description": "用于交代生态分区与水流通道。可移动乔木和芦苇，保持地表径流与地下渗流的线型有别。",
+    "image": "figures/mech-ecosystem.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "ecosystem"
+  },
+  {
+    "id": "mech-cutaway",
+    "title": "含水层的分层与厚度",
+    "kind": "立体剖切图",
+    "tags": [
+      "cutaway",
+      "aquifer",
+      "地质",
+      "三维",
+      "剖面",
+      "土层"
+    ],
+    "description": "展示地表环境和地下层序，层厚控制各切面的竖向比例。替换岩性时按从上到下的顺序录入。",
+    "image": "figures/mech-cutaway.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "cutaway"
+  },
+  {
+    "id": "mech-threshold",
+    "title": "亮斑强度与二值分割",
+    "kind": "图像处理前后对照",
+    "tags": [
+      "threshold",
+      "mask",
+      "segmentation",
+      "图像处理",
+      "分割",
+      "阈值"
+    ],
+    "description": "适合说明强度阈值的效果。程序从合成亮斑计算掩膜，修改阈值时输入图和处理结果保持像素对齐。",
+    "image": "figures/mech-threshold.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "threshold"
+  },
+  {
+    "id": "mech-balance",
+    "title": "湖盆水量收支",
+    "kind": "水量平衡图",
+    "tags": [
+      "water",
+      "balance",
+      "水文",
+      "水量",
+      "蓄水",
+      "净变化"
+    ],
+    "description": "展示控制体内各项收支与储量变化。先把流入、降雨、流出和蒸发换算到同一时间和面积口径。",
+    "image": "figures/mech-balance.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "balance"
+  },
+  {
+    "id": "mech-quadrats",
+    "title": "样方抽取与个体计数",
+    "kind": "取样网格图",
+    "tags": [
+      "quadrat",
+      "grid",
+      "sampling",
+      "样方",
+      "网格抽样",
+      "密度"
+    ],
+    "description": "适合展示抽样覆盖和样方计数。坐标从左上角起，按列号、行号选择样方，按点坐标重新统计数量。",
+    "image": "figures/mech-quadrats.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "quadrats"
+  },
+  {
+    "id": "mech-hull",
+    "title": "测量轮廓与外包边界",
+    "kind": "轮廓与凸包",
+    "tags": [
+      "convex",
+      "hull",
+      "outline",
+      "几何",
+      "凸包",
+      "边界"
+    ],
+    "description": "适合比较实际轮廓与凸包的差异。原始轮廓按沿边界的顺序输入，外包边界由单调链算法独立计算。",
+    "image": "figures/mech-hull.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "hull"
+  },
+  {
+    "id": "mech-choice",
+    "title": "格点上的局部移动选择",
+    "kind": "局部选择示意图",
+    "tags": [
+      "neighborhood",
+      "grid",
+      "局部搜索",
+      "选择",
+      "得分",
+      "四邻域"
+    ],
+    "description": "适合解释局部搜索的一次选点。输入评分网格和起点，仅比较可达的四个正交邻居。",
+    "image": "figures/mech-choice.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "choice"
+  },
+  {
+    "id": "mech-cutoff",
+    "title": "狭缝截光与透射光斑",
+    "kind": "光路截断图",
+    "tags": [
+      "aperture",
+      "rays",
+      "optics",
+      "光线",
+      "狭缝",
+      "光路",
+      "遮挡"
+    ],
+    "description": "适合说明点光源与光阑的几何关系。改变狭缝边界与入射角后，由光线在光阑处的高度判断能否到达屏幕。",
+    "image": "figures/mech-cutoff.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "cutoff"
+  },
+  {
+    "id": "mech-framing",
+    "title": "颗粒视场与等比例放大",
+    "kind": "局部取景图",
+    "tags": [
+      "inset",
+      "scale",
+      "microscopy",
+      "放大",
+      "视场",
+      "比例尺"
+    ],
+    "description": "适合概览中辨识不清的细节。移动选框时同步检查颗粒边界与留白，两侧的标尺代表同一物理长度。",
+    "image": "figures/mech-framing.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "framing"
+  },
+  {
+    "id": "mech-predation",
+    "title": "浅滩水草与捕食路径",
+    "kind": "栖境与捕食图",
+    "tags": [
+      "habitat",
+      "predator",
+      "prey",
+      "栖境",
+      "捕食",
+      "食物关系"
+    ],
+    "description": "适合展示植被庇护与开阔水面捕食路径的概念关系。可调整障碍、鱼群位置和追逐端点。",
+    "image": "figures/mech-predation.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "predation"
+  },
+  {
+    "id": "mech-projection",
+    "title": "双挡板的重叠投影",
+    "kind": "投影遮挡图",
+    "tags": [
+      "projection",
+      "overlap",
+      "shadow",
+      "遮挡",
+      "投影",
+      "重叠"
+    ],
+    "description": "适合比较平行光下两个屏障的投影重叠。改变挡板位置、高度或水平投影系数，同时更新区间交集。",
+    "image": "figures/mech-projection.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "projection"
+  },
+  {
+    "id": "mech-velocity",
+    "title": "两个运动体的相对速度",
+    "kind": "相对速度图",
+    "tags": [
+      "relative",
+      "velocity",
+      "vectors",
+      "运动",
+      "矢量",
+      "差向量"
+    ],
+    "description": "用共起点矢量比较两个运动体。替换东西、南北分量时保持参考系一致，从被减向量终点指向另一终点。",
+    "image": "figures/mech-velocity.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "velocity"
+  },
+  {
+    "id": "mech-terrain",
+    "title": "沿山脊剖面的日照与阴影",
+    "kind": "地形阴影图",
+    "tags": [
+      "terrain",
+      "hillshade",
+      "shadow",
+      "光照",
+      "地形",
+      "阴影",
+      "包络"
+    ],
+    "description": "适合展示沿测线的地形遮阴。按相同距离输入高程，程序逐段检查左侧高点遮挡并求光线与坡面的交点。",
+    "image": "figures/mech-terrain.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "terrain"
+  },
+  {
+    "id": "mech-intervention",
+    "title": "疏伐前后的林分变化",
+    "kind": "干预阶段图",
+    "tags": [
+      "treatment",
+      "intervention",
+      "生态",
+      "干预",
+      "森林",
+      "疏伐"
+    ],
+    "description": "适合对比干预前后和恢复期的变化。保持植株位置一致，高度为零代表树桩，按阶段统计存活棵数。",
+    "image": "figures/mech-intervention.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "intervention"
+  },
+  {
+    "id": "mech-vessel",
+    "title": "静水压力与液面深度",
+    "kind": "容器截面图",
+    "tags": [
+      "hydrostatic",
+      "pressure",
+      "液面",
+      "压强",
+      "深度",
+      "截面"
+    ],
+    "description": "适合把测点深度与静表压对应起来。深度由自由液面向下量取，保证密度与重力加速度使用国际单位。",
+    "image": "figures/mech-vessel.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "vessel"
+  },
+  {
+    "id": "mech-profile",
+    "title": "相对设计高程的挖填区",
+    "kind": "基准剖面图",
+    "tags": [
+      "profile",
+      "grade",
+      "terrain",
+      "基准",
+      "高程",
+      "挖填",
+      "断面"
+    ],
+    "description": "适合对照实测剖面与水平设计线。变更高程与采样间距后，按线性插值确定交点和挖填分界。",
+    "image": "figures/mech-profile.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "profile"
+  },
+  {
+    "id": "mech-apparatus",
+    "title": "恒流泵送与接收容量",
+    "kind": "实验装置与容量图",
+    "tags": [
+      "pump",
+      "capacity",
+      "装置",
+      "泵",
+      "容量",
+      "储液"
+    ],
+    "description": "适合展示实验装置与容积约束。按恒定流率和历时求收集量，达到可用容量后停止收集。",
+    "image": "figures/mech-apparatus.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "apparatus"
+  }
+]

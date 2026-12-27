@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Monthly water balance for a lake</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Monthly water balance for a lake</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">All volumes are converted to equivalent depths over the same lake area.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Storage change equals rain and inflow less evaporation and outflow.</text>
+<path d="M204 259L255 383H552L603 259Z" stroke="#345d99" stroke-width="2.00" fill="#9ecde2" opacity="1.000" stroke-linejoin="round"/>
+<path d="M34.00,236.00L191.00,236.00L248.00,391.00L559.00,391.00L617.00,236.00L760.00,236.00" stroke="#496375" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M221.00,287.00L590.00,287.00" stroke="#345d99" stroke-width="1.60" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="405.00" y="338.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Storage change    +12 mm</text>
+<text x="272.00" y="125.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Rain</text>
+<text x="272.00" y="149.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">84 mm</text>
+<text x="503.00" y="125.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Evaporation</text>
+<text x="503.00" y="149.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">35 mm</text>
+<path d="M272.00,164.00L272.00,251.00" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M279.20,239.00L272.00,254.00L264.80,239.00Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M503.00,254.00L503.00,167.00" stroke="#bd512d" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M495.80,179.00L503.00,164.00L510.20,179.00Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<path d="M48.00,215.00L165.00,215.00L233.00,257.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M227.01,247.66L233.00,257.00L221.97,255.83Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M570.00,257.00L644.00,215.00L750.00,215.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M740.00,210.20L750.00,215.00L740.00,219.80Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<text x="111.00" y="181.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Inlet</text>
+<text x="111.00" y="203.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">16 mm</text>
+<text x="688.00" y="181.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Outlet</text>
+<text x="688.00" y="203.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">53 mm</text>
+</svg>

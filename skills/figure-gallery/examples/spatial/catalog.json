@@ -1,0 +1,373 @@
+[
+  {
+    "id": "geo-cloud",
+    "title": "三维点云与投影",
+    "kind": "三维散点图",
+    "tags": [
+      "点云",
+      "三维",
+      "投影",
+      "地形",
+      "高度",
+      "point cloud",
+      "3D",
+      "projection"
+    ],
+    "description": "同一批点同时画轴测图和东向剖面。用右图的正投影读高度，避免把景深误认作垂直距离。",
+    "image": "figures/geo-cloud.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_cloud"
+  },
+  {
+    "id": "geo-pies",
+    "title": "饼图地图",
+    "kind": "饼图地图",
+    "tags": [
+      "空间分布",
+      "地图",
+      "构成",
+      "占比",
+      "pie map",
+      "composition"
+    ],
+    "description": "等大的圆比较各区电力来源占比。各扇区须共用顺序，先核对每个地区的分母。",
+    "image": "figures/geo-pies.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_pies"
+  },
+  {
+    "id": "geo-vector",
+    "title": "矢量场与轨迹",
+    "kind": "矢量场图",
+    "tags": [
+      "流线",
+      "方向",
+      "速度",
+      "场",
+      "轨迹",
+      "vector field",
+      "streamline",
+      "quiver"
+    ],
+    "description": "线性旋转流场配方向箭头与数值积分轨迹。箭杆按速度比例绘制，轨迹只表示示意模型下的运动。",
+    "image": "figures/geo-vector.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_vector"
+  },
+  {
+    "id": "geo-choropleth",
+    "title": "分区设色图",
+    "kind": "分区设色图",
+    "tags": [
+      "地理分布",
+      "区域比较",
+      "地图",
+      "分级设色",
+      "比率",
+      "choropleth",
+      "map",
+      "rates"
+    ],
+    "description": "用相同阈值和区内数字比较覆盖率。缺测区应另外标出，不能按零处理。",
+    "image": "figures/geo-choropleth.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_choropleth"
+  },
+  {
+    "id": "geo-area",
+    "title": "等面积圆",
+    "kind": "比例符号图",
+    "tags": [
+      "面积",
+      "空间分布",
+      "地图",
+      "比例圆",
+      "equal area",
+      "proportional circles"
+    ],
+    "description": "把每区果园总面积换成地图同尺度的圆，半径按面积平方根缩放。圆心只指示所属区域。",
+    "image": "figures/geo-area.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_area"
+  },
+  {
+    "id": "geo-grid-series",
+    "title": "分类栅格时序图",
+    "kind": "栅格地图",
+    "tags": [
+      "土地覆盖",
+      "地图",
+      "变化",
+      "多面板",
+      "栅格",
+      "land cover",
+      "raster",
+      "time series"
+    ],
+    "description": "依相同格网、范围和分类色标并排展示三个时期。先统一地类定义和每格面积。",
+    "image": "figures/geo-grid-series.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_grid_series"
+  },
+  {
+    "id": "geo-bivariate",
+    "title": "分区设色与比例符号图",
+    "kind": "复合地图",
+    "tags": [
+      "空间分布",
+      "样本量",
+      "比率",
+      "底图",
+      "比例符号",
+      "bivariate map",
+      "symbols"
+    ],
+    "description": "底色表示响应率，圆的面积表示应答人数。两个图例独立，核对大样本是否遮住小区域。",
+    "image": "figures/geo-bivariate.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_bivariate"
+  },
+  {
+    "id": "geo-uncertainty",
+    "title": "比例与不确定性地图",
+    "kind": "多面板地图",
+    "tags": [
+      "二项分布",
+      "标准误",
+      "样本量",
+      "不确定性",
+      "地图",
+      "uncertainty",
+      "standard error"
+    ],
+    "description": "并列显示二项成功比例和标准误。区分百分比与百分点，独立样本假设不成立时改用相应的方差估计。",
+    "image": "figures/geo-uncertainty.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_uncertainty"
+  },
+  {
+    "id": "geo-change",
+    "title": "前后期差值地图",
+    "kind": "差值地图",
+    "tags": [
+      "前后对比",
+      "地区变化",
+      "差异",
+      "发散色阶",
+      "difference map",
+      "diverging"
+    ],
+    "description": "以前期为基线计算百分点变化，增减两侧成对分档，保留符号。先核查两期边界和分母定义。",
+    "image": "figures/geo-change.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_change"
+  },
+  {
+    "id": "geo-passes",
+    "title": "传球有向网络",
+    "kind": "有向网络图",
+    "tags": [
+      "足球",
+      "传球次数",
+      "网络分析",
+      "方向",
+      "passes",
+      "directed network"
+    ],
+    "description": "固定球员平均位置，箭头给出传递方向，线宽正比于传球次数。替换时核对攻防方向和上场时间。",
+    "image": "figures/geo-passes.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_passes"
+  },
+  {
+    "id": "geo-river",
+    "title": "河道纵剖面",
+    "kind": "剖面图",
+    "tags": [
+      "水位",
+      "河床",
+      "高程",
+      "断面",
+      "river profile",
+      "water level"
+    ],
+    "description": "沿河距离为横轴，水面与河床共用高程基准，两者差值为水深。纵横比例不同，坡度须另算。",
+    "image": "figures/geo-river.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_river"
+  },
+  {
+    "id": "geo-outline",
+    "title": "轮廓叠合图",
+    "kind": "轮廓地图",
+    "tags": [
+      "轮廓",
+      "岸线",
+      "边界变化",
+      "叠合",
+      "shoreline",
+      "overlay"
+    ],
+    "description": "将两次岸线按同一坐标叠合，用虚实线和填色分辨边界，检查拍摄和水位条件可比性。",
+    "image": "figures/geo-outline.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_outline"
+  },
+  {
+    "id": "geo-coverage",
+    "title": "服务区覆盖变化图",
+    "kind": "覆盖地图",
+    "tags": [
+      "服务半径",
+      "选址",
+      "缓冲区",
+      "站点",
+      "coverage",
+      "catchment"
+    ],
+    "description": "标出新增服务点前后的覆盖范围与受益点。圆形范围假设直线距离，实际通行需接入路网。",
+    "image": "figures/geo-coverage.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_coverage"
+  },
+  {
+    "id": "geo-sampling",
+    "title": "采样点地图",
+    "kind": "点位地图",
+    "tags": [
+      "采样",
+      "监测站",
+      "样带",
+      "空间定位",
+      "sampling sites",
+      "transect"
+    ],
+    "description": "在局部平面坐标中叠加样带和采样点，按测线核对样本量。应保留未覆盖区域。",
+    "image": "figures/geo-sampling.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_sampling"
+  },
+  {
+    "id": "geo-bars",
+    "title": "点位与柱形图",
+    "kind": "柱状地图",
+    "tags": [
+      "站点",
+      "地区比较",
+      "地图",
+      "并列柱",
+      "bar map",
+      "station"
+    ],
+    "description": "每处测站并列画两个季度的读数，所有小柱共用零点和高度比例。实际柱高不能解释为空间距离。",
+    "image": "figures/geo-bars.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_bars"
+  },
+  {
+    "id": "geo-stations",
+    "title": "测站插值图",
+    "kind": "插值地图",
+    "tags": [
+      "反距离加权",
+      "温度",
+      "空间分布",
+      "插值",
+      "IDW",
+      "interpolation"
+    ],
+    "description": "根据测站距离平方的倒数加权估计网格温度。保留实测站点，远离测站部分需要额外检验。",
+    "image": "figures/geo-stations.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_stations"
+  },
+  {
+    "id": "geo-isolines",
+    "title": "栅格与等值线图",
+    "kind": "等值线图",
+    "tags": [
+      "空间场",
+      "阈值",
+      "栅格",
+      "热图",
+      "isolines",
+      "raster"
+    ],
+    "description": "网格填色概括数值大小，用等值线强调阈值位置。粗格边界和插值后的等值线含义不同。",
+    "image": "figures/geo-isolines.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_isolines"
+  },
+  {
+    "id": "geo-topography",
+    "title": "等高线与地形图",
+    "kind": "等高线图",
+    "tags": [
+      "地形",
+      "高程",
+      "地貌",
+      "高差",
+      "contour map",
+      "topography"
+    ],
+    "description": "按固定高度间隔画等高线，配合分层设色判断坡面和山脊。示例由两个合成峰生成。",
+    "image": "figures/geo-topography.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_topography"
+  },
+  {
+    "id": "geo-distance",
+    "title": "时间距离图",
+    "kind": "时空图",
+    "tags": [
+      "交通",
+      "列车",
+      "运行图",
+      "交会",
+      "space time",
+      "time distance",
+      "schedule"
+    ],
+    "description": "用折线表示往返班次，水平段为停站，斜率表示有向速度。交点只说明同一时间和里程。",
+    "image": "figures/geo-distance.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_distance"
+  },
+  {
+    "id": "geo-track",
+    "title": "轨迹与垂向剖面",
+    "kind": "轨迹剖面图",
+    "tags": [
+      "航迹",
+      "高程",
+      "空间路径",
+      "多面板",
+      "trajectory",
+      "vertical profile"
+    ],
+    "description": "用相同航点编号把平面航迹与垂向剖面对应。剖面横轴使用累计水平距离，须明确高度基准。",
+    "image": "figures/geo-track.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "geo_track"
+  }
+]

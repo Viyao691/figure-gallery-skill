@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>When does the preferred plan change?</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">When does the preferred plan change?</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Speed receives weight w. The remaining weight goes to quality.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The higher line gives the preferred plan. The orange point is the exact tie.</text>
+<text x="86.00" y="129.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Weighted score</text>
+<text x="86.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="214.50" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0.25</text>
+<text x="343.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0.5</text>
+<text x="471.50" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0.75</text>
+<text x="600.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">1</text>
+<path d="M86.00,383.00L600.00,383.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="74.00" y="388.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">40</text>
+<path d="M86.00,325.75L600.00,325.75" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="74.00" y="330.75" text-anchor="end" fill="#496375" font-size="14" font-weight="400">55</text>
+<path d="M86.00,268.50L600.00,268.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="74.00" y="273.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">70</text>
+<path d="M86.00,211.25L600.00,211.25" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="74.00" y="216.25" text-anchor="end" fill="#496375" font-size="14" font-weight="400">85</text>
+<path d="M86.00,154.00L600.00,154.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="74.00" y="159.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">100</text>
+<path d="M86.00,154.00L86.00,383.00L600.00,383.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="343.00" y="436.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Weight on speed</text>
+<path d="M86.00,337.20L600.00,184.53" stroke="#345d99" stroke-width="3.20" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="86.00" cy="337.20" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<circle cx="600.00" cy="184.53" r="5" fill="#345d99" stroke="none" stroke-width="1"/>
+<text x="614.00" y="189.53" text-anchor="start" fill="#345d99" font-size="16" font-weight="700">Express</text>
+<path d="M86.00,199.80L600.00,321.93" stroke="#087b74" stroke-width="3.20" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="86.00" cy="199.80" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="600.00" cy="321.93" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="614.00" y="326.93" text-anchor="start" fill="#087b74" font-size="16" font-weight="700">Precision</text>
+<path d="M343.00,260.87L343.00,383.00" stroke="#bd512d" stroke-width="1.60" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="343.00" cy="260.87" r="7" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="343.00" y="169.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Tie at w = 0.50</text>
+</svg>

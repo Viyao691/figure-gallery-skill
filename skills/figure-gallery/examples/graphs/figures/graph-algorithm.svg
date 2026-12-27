@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>An iterative search</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">An iterative search</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Evaluate the current candidate, test the stopping rule and update when needed.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The threshold applies to the absolute change in the objective between iterations.</text>
+<rect x="45.50" y="205.00" width="137.00" height="52.00" rx="5" fill="#f0f5f7" stroke="#173247"/>
+<text x="114.00" y="236.44" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Initialize</text>
+<path d="M183.00,231.00L236.00,231.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M229.00,226.20L239.00,231.00L229.00,235.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<rect x="240.50" y="205.00" width="147.00" height="52.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="314.00" y="236.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Evaluate</text>
+<path d="M388.00,231.00L436.00,231.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M429.00,226.20L439.00,231.00L429.00,235.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M440,231l87,-53 87,53 -87,53Z" stroke="#345d99" stroke-width="1.60" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<text x="527.00" y="236.00" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Stop?</text>
+<path d="M615.00,231.00L653.00,231.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M646.00,226.20L656.00,231.00L646.00,235.80Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="636.00" y="219.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">Yes</text>
+<rect x="657.00" y="209.00" width="108.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="711.00" y="236.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Return</text>
+<path d="M527.00,284.00L527.00,369.00L394.00,369.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M404.00,373.80L394.00,369.00L404.00,364.20Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<text x="547.00" y="329.00" text-anchor="middle" fill="#bd512d" font-size="15" font-weight="400">No</text>
+<rect x="234.50" y="345.50" width="159.00" height="47.00" rx="5" fill="#fae7db" stroke="#bd512d"/>
+<text x="314.00" y="374.44" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Update step</text>
+<path d="M314.00,345.00L314.00,260.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M309.20,267.00L314.00,257.00L318.80,267.00Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<text x="314.00" y="155.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">Stop at |Δf| &lt; 0.001</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Changing collaboration ties</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Changing collaboration ties</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The same five groups are tracked over three survey periods.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Orange links are new since the previous period. Missing links are omitted.</text>
+<text x="153.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Period 1</text>
+<path d="M153.00,188.00L241.45,252.26" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M241.45,252.26L207.66,356.24" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M98.34,356.24L64.55,252.26" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="153.00" cy="188.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="153.00" y="193.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="241.45" cy="252.26" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="241.45" y="257.26" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="207.66" cy="356.24" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="207.66" y="361.24" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="98.34" cy="356.24" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="98.34" y="361.24" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="64.55" cy="252.26" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="64.55" y="257.26" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<text x="153.00" y="430.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">3 links</text>
+<text x="400.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Period 2</text>
+<path d="M400.00,188.00L488.45,252.26" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M488.45,252.26L454.66,356.24" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M345.34,356.24L311.55,252.26" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M454.66,356.24L345.34,356.24" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M400.00,188.00L311.55,252.26" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="400.00" cy="188.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="400.00" y="193.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="488.45" cy="252.26" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="488.45" y="257.26" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="454.66" cy="356.24" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="454.66" y="361.24" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="345.34" cy="356.24" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="345.34" y="361.24" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="311.55" cy="252.26" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="311.55" y="257.26" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<text x="400.00" y="430.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">5 links</text>
+<text x="647.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Period 3</text>
+<path d="M647.00,188.00L735.45,252.26" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M735.45,252.26L701.66,356.24" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M647.00,188.00L558.55,252.26" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M647.00,188.00L592.34,356.24" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M735.45,252.26L558.55,252.26" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M701.66,356.24L558.55,252.26" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="647.00" cy="188.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="647.00" y="193.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="735.45" cy="252.26" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="735.45" y="257.26" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="701.66" cy="356.24" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="701.66" y="361.24" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="592.34" cy="356.24" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="592.34" y="361.24" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="558.55" cy="252.26" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="558.55" y="257.26" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">E</text>
+<text x="647.00" y="430.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">6 links</text>
+</svg>

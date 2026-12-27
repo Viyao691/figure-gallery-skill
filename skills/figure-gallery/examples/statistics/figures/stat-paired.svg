@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Cycle counts before and after redesign</title>
+  <desc>The bars show daily counts. Each line connects the same site across the two surveys. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Cycle counts before and after redesign</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">The bars show daily counts. Each line connects the same site across the two surveys.</text>
+  <circle cx="81" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="94" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Before</text>
+  <circle cx="182" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="195" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">After</text>
+  <line x1="74" y1="420" x2="385" y2="420" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="63" y="425" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="74" y1="349.75" x2="385" y2="349.75" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="63" y="354.75" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">20</text>
+  <line x1="74" y1="279.5" x2="385" y2="279.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="63" y="284.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">40</text>
+  <line x1="74" y1="209.25" x2="385" y2="209.25" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="63" y="214.25" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">60</text>
+  <line x1="74" y1="139" x2="385" y2="139" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="63" y="144" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">80</text>
+  <text x="498" y="105" text-anchor="start" fill="#163149" font-size="16" font-weight="600" font-family="Arial, Helvetica, sans-serif">Change by site</text>
+  <rect x="90" y="268.962" width="21" height="151.038" fill="#00766e" />
+  <rect x="115" y="181.15" width="21" height="238.85" fill="#365cac" />
+  <text x="113" y="445" text-anchor="middle" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site A</text>
+  <text x="488" y="174" text-anchor="end" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site A</text>
+  <text x="704" y="174" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">+25</text>
+  <line x1="529" y1="187.75" x2="665" y2="150.25" stroke="#486075" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="529" cy="187.75" r="14" fill="#00766e" fill-opacity="1" />
+  <text x="529" y="192.75" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">43</text>
+  <circle cx="665" cy="150.25" r="14" fill="#365cac" fill-opacity="1" />
+  <text x="665" y="155.25" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">68</text>
+  <rect x="167" y="219.787" width="21" height="200.213" fill="#00766e" />
+  <rect x="192" y="167.1" width="21" height="252.9" fill="#365cac" />
+  <text x="190" y="445" text-anchor="middle" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site B</text>
+  <text x="488" y="247" text-anchor="end" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site B</text>
+  <text x="704" y="247" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">+15</text>
+  <line x1="529" y1="253.25" x2="665" y2="230.75" stroke="#486075" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="529" cy="253.25" r="14" fill="#00766e" fill-opacity="1" />
+  <text x="529" y="258.25" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">57</text>
+  <circle cx="665" cy="230.75" r="14" fill="#365cac" fill-opacity="1" />
+  <text x="665" y="235.75" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">72</text>
+  <rect x="244" y="283.012" width="21" height="136.988" fill="#00766e" />
+  <rect x="269" y="226.812" width="21" height="193.188" fill="#365cac" />
+  <text x="267" y="445" text-anchor="middle" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site C</text>
+  <text x="488" y="320" text-anchor="end" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site C</text>
+  <text x="704" y="320" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">+16</text>
+  <line x1="529" y1="327" x2="665" y2="303" stroke="#486075" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="529" cy="327" r="14" fill="#00766e" fill-opacity="1" />
+  <text x="529" y="332" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">39</text>
+  <circle cx="665" cy="303" r="14" fill="#365cac" fill-opacity="1" />
+  <text x="665" y="308" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">55</text>
+  <rect x="321" y="195.2" width="21" height="224.8" fill="#00766e" />
+  <rect x="346" y="209.25" width="21" height="210.75" fill="#365cac" />
+  <text x="344" y="445" text-anchor="middle" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site D</text>
+  <text x="488" y="393" text-anchor="end" fill="#163149" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Site D</text>
+  <text x="704" y="393" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">-4</text>
+  <line x1="529" y1="385" x2="665" y2="391" stroke="#486075" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="529" cy="385" r="14" fill="#00766e" fill-opacity="1" />
+  <text x="529" y="390" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">64</text>
+  <circle cx="665" cy="391" r="14" fill="#365cac" fill-opacity="1" />
+  <text x="665" y="396" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600" font-family="Arial, Helvetica, sans-serif">60</text>
+</svg>

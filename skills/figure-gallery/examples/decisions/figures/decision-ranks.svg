@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>How plan rankings change by scenario</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">How plan rankings change by scenario</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Five plans compete under four demand conditions.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Rank 1 indicates the highest score within a scenario. Lines track the same plan.</text>
+<text x="158.00" y="128.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Baseline</text>
+<path d="M158.00,150.00L158.00,421.00" stroke="#cfdee5" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="316.33" y="128.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Growth</text>
+<path d="M316.33,150.00L316.33,421.00" stroke="#cfdee5" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="474.67" y="128.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Shortage</text>
+<path d="M474.67,150.00L474.67,421.00" stroke="#cfdee5" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="633.00" y="128.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Recovery</text>
+<path d="M633.00,150.00L633.00,421.00" stroke="#cfdee5" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M158.00,181.00L316.33,236.00L474.67,236.00L633.00,291.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="128.00" y="187.00" text-anchor="end" fill="#087b74" font-size="16" font-weight="700">Cove</text>
+<text x="663.00" y="297.00" text-anchor="start" fill="#087b74" font-size="16" font-weight="700">Cove</text>
+<circle cx="158.00" cy="181.00" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="158.00" y="186.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">1</text>
+<circle cx="316.33" cy="236.00" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="316.33" y="241.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">2</text>
+<circle cx="474.67" cy="236.00" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="474.67" y="241.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">2</text>
+<circle cx="633.00" cy="291.00" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="633.00" y="296.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">3</text>
+<path d="M158.00,236.00L316.33,181.00L474.67,291.00L633.00,236.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="128.00" y="242.00" text-anchor="end" fill="#345d99" font-size="16" font-weight="700">Grove</text>
+<text x="663.00" y="242.00" text-anchor="start" fill="#345d99" font-size="16" font-weight="700">Grove</text>
+<circle cx="158.00" cy="236.00" r="14" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="158.00" y="241.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">2</text>
+<circle cx="316.33" cy="181.00" r="14" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="316.33" y="186.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">1</text>
+<circle cx="474.67" cy="291.00" r="14" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="474.67" y="296.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">3</text>
+<circle cx="633.00" cy="236.00" r="14" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="633.00" y="241.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">2</text>
+<path d="M158.00,291.00L316.33,401.00L474.67,346.00L633.00,401.00" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="128.00" y="297.00" text-anchor="end" fill="#bd512d" font-size="16" font-weight="700">Hill</text>
+<text x="663.00" y="407.00" text-anchor="start" fill="#bd512d" font-size="16" font-weight="700">Hill</text>
+<circle cx="158.00" cy="291.00" r="14" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="158.00" y="296.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">3</text>
+<circle cx="316.33" cy="401.00" r="14" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="316.33" y="406.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">5</text>
+<circle cx="474.67" cy="346.00" r="14" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="474.67" y="351.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">4</text>
+<circle cx="633.00" cy="401.00" r="14" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="633.00" y="406.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">5</text>
+<path d="M158.00,346.00L316.33,291.00L474.67,181.00L633.00,181.00" stroke="#b48022" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="128.00" y="352.00" text-anchor="end" fill="#b48022" font-size="16" font-weight="700">Bay</text>
+<text x="663.00" y="187.00" text-anchor="start" fill="#b48022" font-size="16" font-weight="700">Bay</text>
+<circle cx="158.00" cy="346.00" r="14" fill="#b48022" stroke="#ffffff" stroke-width="2"/>
+<text x="158.00" y="351.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">4</text>
+<circle cx="316.33" cy="291.00" r="14" fill="#b48022" stroke="#ffffff" stroke-width="2"/>
+<text x="316.33" y="296.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">3</text>
+<circle cx="474.67" cy="181.00" r="14" fill="#b48022" stroke="#ffffff" stroke-width="2"/>
+<text x="474.67" y="186.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">1</text>
+<circle cx="633.00" cy="181.00" r="14" fill="#b48022" stroke="#ffffff" stroke-width="2"/>
+<text x="633.00" y="186.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">1</text>
+<path d="M158.00,401.00L316.33,346.00L474.67,401.00L633.00,346.00" stroke="#496375" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="128.00" y="407.00" text-anchor="end" fill="#496375" font-size="16" font-weight="700">Vale</text>
+<text x="663.00" y="352.00" text-anchor="start" fill="#496375" font-size="16" font-weight="700">Vale</text>
+<circle cx="158.00" cy="401.00" r="14" fill="#496375" stroke="#ffffff" stroke-width="2"/>
+<text x="158.00" y="406.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">5</text>
+<circle cx="316.33" cy="346.00" r="14" fill="#496375" stroke="#ffffff" stroke-width="2"/>
+<text x="316.33" y="351.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">4</text>
+<circle cx="474.67" cy="401.00" r="14" fill="#496375" stroke="#ffffff" stroke-width="2"/>
+<text x="474.67" y="406.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">5</text>
+<circle cx="633.00" cy="346.00" r="14" fill="#496375" stroke="#ffffff" stroke-width="2"/>
+<text x="633.00" y="351.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">4</text>
+</svg>

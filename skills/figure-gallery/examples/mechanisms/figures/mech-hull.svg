@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A contour and its convex hull</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A contour and its convex hull</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Both panels use the same ordered set of boundary samples.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Orange marks the extra region enclosed when inward bends are bridged.</text>
+<text x="213.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">A    Measured outline</text>
+<path d="M83.00,252.00L116.00,182.00L183.00,155.00L211.00,225.00L271.00,193.00L315.00,219.00L293.00,278.00L342.00,326.00L285.00,384.00L219.00,372.00L192.00,316.00L155.00,376.00L93.00,348.00L142.00,277.00Z" stroke="#087b74" stroke-width="2.00" fill="#d9efea" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="83.00" cy="252.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="116.00" cy="182.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="183.00" cy="155.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="211.00" cy="225.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="271.00" cy="193.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="315.00" cy="219.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="293.00" cy="278.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="342.00" cy="326.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="285.00" cy="384.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="219.00" cy="372.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="192.00" cy="316.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="155.00" cy="376.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="93.00" cy="348.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="142.00" cy="277.00" r="4" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="586.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">B    Convex envelope</text>
+<path d="M456.00,252.00L489.00,182.00L556.00,155.00L644.00,193.00L688.00,219.00L715.00,326.00L658.00,384.00L528.00,376.00L466.00,348.00Z" stroke="#bd512d" stroke-width="2.00" fill="#fae7db" opacity="1.000" stroke-linejoin="round"/>
+<path d="M456.00,252.00L489.00,182.00L556.00,155.00L584.00,225.00L644.00,193.00L688.00,219.00L666.00,278.00L715.00,326.00L658.00,384.00L592.00,372.00L565.00,316.00L528.00,376.00L466.00,348.00L515.00,277.00Z" stroke="#087b74" stroke-width="2.00" fill="#d9efea" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="456.00" cy="252.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="489.00" cy="182.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="556.00" cy="155.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="644.00" cy="193.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="688.00" cy="219.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="715.00" cy="326.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="658.00" cy="384.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="528.00" cy="376.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<circle cx="466.00" cy="348.00" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+</svg>

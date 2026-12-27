@@ -1,0 +1,311 @@
+[
+  {
+    "id": "trend-survival",
+    "title": "运行寿命与删失",
+    "kind": "生存曲线",
+    "tags": [
+      "Kaplan-Meier",
+      "survival",
+      "删失",
+      "可靠性",
+      "故障时间"
+    ],
+    "description": "比较两组寿命分布时，用阶梯表示事件，用短竖线标示删失。移用时保留每条记录的随访时长和事件状态。",
+    "image": "figures/trend-survival.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_survival"
+  },
+  {
+    "id": "trend-composition",
+    "title": "分区域通勤构成",
+    "kind": "分面构成图",
+    "tags": [
+      "小多图",
+      "百分比堆叠",
+      "composition",
+      "facets",
+      "stacked bar"
+    ],
+    "description": "分组样本量不同时可比较组内构成。各期独立归一到 100%，各分面的类别顺序和配色须一致。",
+    "image": "figures/trend-composition.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_composition"
+  },
+  {
+    "id": "trend-allocation",
+    "title": "配送批次累计份额",
+    "kind": "累计分配阶梯图",
+    "tags": [
+      "阶梯图",
+      "分配进度",
+      "cumulative allocation",
+      "step chart"
+    ],
+    "description": "展示各批次如何填满总配额。水平段表示该期间无新增交付，比较计划时先统一分母。",
+    "image": "figures/trend-allocation.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_allocation"
+  },
+  {
+    "id": "trend-event",
+    "title": "活动前后客流差",
+    "kind": "事件分面差异图",
+    "tags": [
+      "相对时间",
+      "基线",
+      "event study",
+      "small multiples"
+    ],
+    "description": "把多个地点对齐到活动发生日，观察相对基线的变化。改图时注明基线来源，勿把时间上的关联当成因果效应。",
+    "image": "figures/trend-event.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_event"
+  },
+  {
+    "id": "trend-fit",
+    "title": "线性标定与残差",
+    "kind": "拟合与残差图",
+    "tags": [
+      "回归",
+      "拟合优度",
+      "linear regression",
+      "residuals"
+    ],
+    "description": "对照拟合趋势和剩余误差，检查线性近似是否合适。两图复用同一输入轴和同一个拟合结果。",
+    "image": "figures/trend-fit.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_fit"
+  },
+  {
+    "id": "trend-prediction",
+    "title": "留出段预测与检验",
+    "kind": "留出预测带",
+    "tags": [
+      "样本外",
+      "预测区间",
+      "holdout",
+      "prediction interval",
+      "forecast"
+    ],
+    "description": "先冻结预测和分位点，再叠加留出段观测值。两段按采样顺序连续排布，标清预测带的覆盖水平。",
+    "image": "figures/trend-prediction.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_prediction"
+  },
+  {
+    "id": "trend-profile",
+    "title": "昼夜水温与定时剖面",
+    "kind": "时空热图与剖面",
+    "tags": [
+      "热图",
+      "水深",
+      "heatmap",
+      "profile",
+      "spatiotemporal"
+    ],
+    "description": "左图显示时空分布，右图提取指定时刻的同列数据。两图共用向下增加的深度轴，方格色阶须与温度刻度一致。",
+    "image": "figures/trend-profile.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_profile"
+  },
+  {
+    "id": "trend-coverage",
+    "title": "逐次预测区间命中",
+    "kind": "区间覆盖图",
+    "tags": [
+      "未命中",
+      "覆盖率",
+      "calibration",
+      "interval coverage"
+    ],
+    "description": "检查每次测试的实测值是否落在相应预测区间内。按同一规则计算包含端点的覆盖率，标记漏掉的实测值。",
+    "image": "figures/trend-coverage.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_coverage"
+  },
+  {
+    "id": "trend-irregular",
+    "title": "巡检间隔与温度读数",
+    "kind": "不等距时间轴",
+    "tags": [
+      "稀疏观测",
+      "不规则采样",
+      "irregular time",
+      "sampling"
+    ],
+    "description": "采样间隔不固定时，按真实天数确定横坐标。把长间隔单独标出，避免暗示有连续观测。",
+    "image": "figures/trend-irregular.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_irregular"
+  },
+  {
+    "id": "trend-probability",
+    "title": "降雨概率校准",
+    "kind": "概率诊断图",
+    "tags": [
+      "可靠性图",
+      "校准曲线",
+      "reliability diagram",
+      "probability calibration"
+    ],
+    "description": "左图比较分箱后的平均预测概率和实测频率，右图显示每箱样本量。替换时使用相同分箱和独立验证样本。",
+    "image": "figures/trend-probability.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_probability"
+  },
+  {
+    "id": "trend-pairs",
+    "title": "配对散点与边际分位数",
+    "kind": "分位数与配对散点图",
+    "tags": [
+      "配对",
+      "分位数图",
+      "paired scatter",
+      "quantile comparison"
+    ],
+    "description": "左图对齐单个对象，右图对齐两个总体的相同分位点。保持单位和坐标范围一致，避免把边际变化当成个体变化。",
+    "image": "figures/trend-pairs.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_pairs"
+  },
+  {
+    "id": "trend-normality",
+    "title": "残差形状与正态分位数",
+    "kind": "残差直方图与分位数图",
+    "tags": [
+      "Q-Q",
+      "正态性",
+      "histogram",
+      "normal quantile"
+    ],
+    "description": "分布形状与尾部诊断并排展示。两图使用同一组标准化残差，横轴刻度与分箱边界一致。",
+    "image": "figures/trend-normality.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_normality"
+  },
+  {
+    "id": "trend-correlation",
+    "title": "序列残差的相关结构",
+    "kind": "残差自相关与偏自相关图",
+    "tags": [
+      "ACF",
+      "PACF",
+      "lag",
+      "时序诊断"
+    ],
+    "description": "比较多个滞后阶数与近似白噪声参考界限。保证序列等间隔，用同一组残差算两图，参考线仅作探索性判断。",
+    "image": "figures/trend-correlation.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_correlation"
+  },
+  {
+    "id": "trend-surface",
+    "title": "联合响应与定温切片",
+    "kind": "响应面与切片",
+    "tags": [
+      "等值填色",
+      "响应面",
+      "response surface",
+      "slice"
+    ],
+    "description": "联合效应随两个输入变化时，用色块展现全域，再提取几条固定温度曲线。两图共用同一个响应函数和计量单位。",
+    "image": "figures/trend-surface.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_surface"
+  },
+  {
+    "id": "trend-rolling",
+    "title": "滚动预测窗口误差",
+    "kind": "滚动预测误差对照图",
+    "tags": [
+      "滚动验证",
+      "均方根误差",
+      "rolling RMSE",
+      "backtesting"
+    ],
+    "description": "沿时间比较两个方法的局部预测表现。以预测误差平方均值的平方根为纵轴，统一窗口结束位置和长度。",
+    "image": "figures/trend-rolling.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_rolling"
+  },
+  {
+    "id": "trend-decomposition",
+    "title": "成本差距的来源",
+    "kind": "方案差距与贡献分解图",
+    "tags": [
+      "瀑布图",
+      "成本",
+      "waterfall",
+      "decomposition"
+    ],
+    "description": "显示两方案总额及每项有符号的增减。中间项目从前一项的累计值起算，末柱必须和起始额加全部贡献一致。",
+    "image": "figures/trend-decomposition.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_decomposition"
+  },
+  {
+    "id": "trend-scenarios",
+    "title": "分情景需求路径",
+    "kind": "情景分面轨迹图",
+    "tags": [
+      "情景分析",
+      "轨迹",
+      "scenario",
+      "trajectory",
+      "facets"
+    ],
+    "description": "多种未来路径共用历史数据时，逐情景展示并保留同一参考线。冻结坐标范围与起点，便于横向读取差距。",
+    "image": "figures/trend-scenarios.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_scenarios"
+  },
+  {
+    "id": "trend-average",
+    "title": "不同窗口的平滑效果",
+    "kind": "滑动平均对照图",
+    "tags": [
+      "滑动窗口",
+      "平滑",
+      "moving average",
+      "smoothing"
+    ],
+    "description": "对照短窗响应速度和长窗平滑效果。均线只取当日及此前记录，窗口尚未填满时留空。",
+    "image": "figures/trend-average.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_average"
+  },
+  {
+    "id": "trend-convergence",
+    "title": "迭代误差与停止阈值",
+    "kind": "收敛曲线",
+    "tags": [
+      "对数轴",
+      "迭代",
+      "convergence",
+      "log scale"
+    ],
+    "description": "对照算法达到统一阈值所需的迭代次数。纵轴使用正值的十进制对数坐标，标出首次达标位置。",
+    "image": "figures/trend-convergence.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "trend_convergence"
+  }
+]

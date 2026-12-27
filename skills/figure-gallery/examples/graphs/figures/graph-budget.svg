@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Allocating a research budget</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Allocating a research budget</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Annual funding by source and programme, in thousands of dollars.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Bands inherit the source colour. The total on each side is the same.</text>
+<text x="185.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Sources</text>
+<text x="620.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Programmes</text>
+<rect x="182.00" y="171.00" width="8.00" height="85.98" rx="0" fill="#087b74" stroke="none"/>
+<text x="173.00" y="218.99" text-anchor="end" fill="#173247" font-size="15" font-weight="700">Public  49</text>
+<rect x="182.00" y="280.98" width="8.00" height="64.92" rx="0" fill="#345d99" stroke="none"/>
+<text x="173.00" y="318.44" text-anchor="end" fill="#173247" font-size="15" font-weight="700">Industry  37</text>
+<rect x="182.00" y="369.91" width="8.00" height="35.09" rx="0" fill="#bd512d" stroke="none"/>
+<text x="173.00" y="392.45" text-anchor="end" fill="#173247" font-size="15" font-weight="700">Foundation  20</text>
+<rect x="601.00" y="159.00" width="8.00" height="73.70" rx="0" fill="#173247" stroke="none"/>
+<text x="618.00" y="200.85" text-anchor="start" fill="#173247" font-size="15" font-weight="700">Fieldwork  42</text>
+<rect x="601.00" y="256.70" width="8.00" height="45.62" rx="0" fill="#173247" stroke="none"/>
+<text x="618.00" y="284.51" text-anchor="start" fill="#173247" font-size="15" font-weight="700">Analysis  26</text>
+<rect x="601.00" y="326.32" width="8.00" height="42.11" rx="0" fill="#173247" stroke="none"/>
+<text x="618.00" y="352.38" text-anchor="start" fill="#173247" font-size="15" font-weight="700">Equipment  24</text>
+<rect x="601.00" y="392.43" width="8.00" height="24.57" rx="0" fill="#173247" stroke="none"/>
+<text x="618.00" y="409.72" text-anchor="start" fill="#173247" font-size="15" font-weight="700">Training  14</text>
+<path d="M190,171.00C395.5,171.00 395.5,159.00 601,159.00v57.91C395.5,216.91 395.5,228.91 190,228.91Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,228.91C395.5,228.91 395.5,256.70 601,256.70v14.04C395.5,270.74 395.5,242.94 190,242.94Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,242.94C395.5,242.94 395.5,326.32 601,326.32v8.77C395.5,335.09 395.5,251.72 190,251.72Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,251.72C395.5,251.72 395.5,392.43 601,392.43v5.26C395.5,397.70 395.5,256.98 190,256.98Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,280.98C395.5,280.98 395.5,216.91 601,216.91v12.28C395.5,229.19 395.5,293.26 190,293.26Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,293.26C395.5,293.26 395.5,270.74 601,270.74v22.81C395.5,293.55 395.5,316.08 190,316.08Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,316.08C395.5,316.08 395.5,335.09 601,335.09v26.32C395.5,361.42 395.5,342.40 190,342.40Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,342.40C395.5,342.40 395.5,397.70 601,397.70v3.51C395.5,401.21 395.5,345.91 190,345.91Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,369.91C395.5,369.91 395.5,229.19 601,229.19v3.51C395.5,232.70 395.5,373.42 190,373.42Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,373.42C395.5,373.42 395.5,293.55 601,293.55v8.77C395.5,302.32 395.5,382.19 190,382.19Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,382.19C395.5,382.19 395.5,361.42 601,361.42v7.02C395.5,368.43 395.5,389.21 190,389.21Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="0.530" stroke-linejoin="round"/>
+<path d="M190,389.21C395.5,389.21 395.5,401.21 601,401.21v15.79C395.5,417.00 395.5,405.00 190,405.00Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="0.530" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Choosing a move from a local grid</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Choosing a move from a local grid</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Start at S and compare scores one step away in the four cardinal directions.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The ranking excludes diagonals and the starting cell. Higher scores are better.</text>
+<rect x="77.00" y="131.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="105.00" y="164.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">1</text>
+<rect x="133.00" y="131.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="161.00" y="164.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">4</text>
+<rect x="189.00" y="131.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="217.00" y="164.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">3</text>
+<rect x="245.00" y="131.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="273.00" y="164.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2</text>
+<rect x="301.00" y="131.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="329.00" y="164.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">4</text>
+<rect x="77.00" y="187.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="105.00" y="220.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">3</text>
+<rect x="133.00" y="187.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="161.00" y="220.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">5</text>
+<rect x="189.00" y="187.00" width="54.00" height="54.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="217.00" y="220.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">7</text>
+<rect x="245.00" y="187.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="273.00" y="220.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">3</text>
+<rect x="301.00" y="187.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="329.00" y="220.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">6</text>
+<rect x="77.00" y="243.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="105.00" y="276.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2</text>
+<rect x="133.00" y="243.00" width="54.00" height="54.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="161.00" y="276.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">4</text>
+<rect x="189.00" y="243.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<circle cx="217.00" cy="271.00" r="18" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="217.00" y="276.00" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">S</text>
+<rect x="245.00" y="243.00" width="54.00" height="54.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="273.00" y="276.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">9</text>
+<rect x="301.00" y="243.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="329.00" y="276.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">6</text>
+<rect x="77.00" y="299.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="105.00" y="332.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">7</text>
+<rect x="133.00" y="299.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="161.00" y="332.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2</text>
+<rect x="189.00" y="299.00" width="54.00" height="54.00" rx="0" fill="#d9efea" stroke="none"/>
+<text x="217.00" y="332.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">6</text>
+<rect x="245.00" y="299.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="273.00" y="332.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">4</text>
+<rect x="301.00" y="299.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="329.00" y="332.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">3</text>
+<rect x="77.00" y="355.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="105.00" y="388.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">5</text>
+<rect x="133.00" y="355.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="161.00" y="388.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">9</text>
+<rect x="189.00" y="355.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="217.00" y="388.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">2</text>
+<rect x="245.00" y="355.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="273.00" y="388.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">7</text>
+<rect x="301.00" y="355.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="329.00" y="388.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">3</text>
+<text x="578.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Reachable cells</text>
+<text x="493.00" y="184.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">East</text>
+<rect x="515.00" y="166.00" width="171.00" height="24.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="701.00" y="184.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">9</text>
+<text x="493.00" y="246.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">North</text>
+<rect x="515.00" y="228.00" width="133.00" height="24.00" rx="0" fill="#cfdee5" stroke="none"/>
+<text x="663.00" y="246.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">7</text>
+<text x="493.00" y="308.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">South</text>
+<rect x="515.00" y="290.00" width="114.00" height="24.00" rx="0" fill="#cfdee5" stroke="none"/>
+<text x="644.00" y="308.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">6</text>
+<text x="493.00" y="370.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">West</text>
+<rect x="515.00" y="352.00" width="76.00" height="24.00" rx="0" fill="#cfdee5" stroke="none"/>
+<text x="606.00" y="370.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">4</text>
+</svg>

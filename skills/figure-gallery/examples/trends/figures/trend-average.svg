@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Smoothing daily ridership</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Smoothing daily ridership</text>
+  <text x="77.0" y="432" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="188.33" y="432" font-size="16" text-anchor="middle" fill="#475f72">7</text>
+  <text x="299.67" y="432" font-size="16" text-anchor="middle" fill="#475f72">14</text>
+  <text x="411.0" y="432" font-size="16" text-anchor="middle" fill="#475f72">21</text>
+  <text x="522.33" y="432" font-size="16" text-anchor="middle" fill="#475f72">28</text>
+  <text x="633.67" y="432" font-size="16" text-anchor="middle" fill="#475f72">35</text>
+  <text x="745.0" y="432" font-size="16" text-anchor="middle" fill="#475f72">42</text>
+  <line x1="77" y1="407.0" x2="745" y2="407.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="413.0" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="77" y1="343.75" x2="745" y2="343.75" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="349.75" font-size="16" text-anchor="end" fill="#475f72">30</text>
+  <line x1="77" y1="280.5" x2="745" y2="280.5" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="286.5" font-size="16" text-anchor="end" fill="#475f72">40</text>
+  <line x1="77" y1="217.25" x2="745" y2="217.25" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="223.25" font-size="16" text-anchor="end" fill="#475f72">50</text>
+  <line x1="77" y1="154.0" x2="745" y2="154.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="67" y="160.0" font-size="16" text-anchor="end" fill="#475f72">60</text>
+  <text x="411.0" y="463" font-size="18" text-anchor="middle" fill="#152f43">Day</text>
+  <text x="77" y="130" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Passengers (thousands)</text>
+  <line x1="82" y1="78" x2="112" y2="78" stroke="#475f72" stroke-width="3.5" />
+  <text x="121" y="84" font-size="17" text-anchor="start" fill="#152f43">Daily</text>
+  <polyline points="92.90,322.25 108.81,288.09 124.71,299.48 140.62,291.88 156.52,252.67 172.43,228.63 188.33,293.78 204.24,278.60 220.14,246.98 236.05,286.19 251.95,327.94 267.86,293.78 283.76,305.17 299.67,345.01 315.57,360.83 331.48,318.45 347.38,309.60 363.29,346.91 379.19,325.41 395.10,269.75 411.00,279.24 426.90,281.76 442.81,259.00 458.71,233.69 474.62,270.38 490.52,264.69 506.43,227.37 522.33,218.52 538.24,277.97 554.14,281.13 570.05,248.88 585.95,295.05 601.86,333.63 617.76,293.15 633.67,293.15 649.57,330.47 665.48,329.20 681.38,291.88 697.29,276.07 713.19,289.36 729.10,274.18 745.00,215.35" fill="none" stroke="#475f72" stroke-width="1.6" stroke-linejoin="round" />
+  <polyline points="124.71,303.27 140.62,293.15 156.52,281.34 172.43,257.73 188.33,258.36 204.24,267.01 220.14,273.12 236.05,270.59 251.95,287.04 267.86,302.64 283.76,308.96 299.67,314.65 315.57,337.00 331.48,341.43 347.38,329.62 363.29,324.99 379.19,327.31 395.10,314.02 411.00,291.46 426.90,276.92 442.81,273.33 458.71,258.15 474.62,254.36 490.52,256.25 506.43,254.15 522.33,236.86 538.24,241.29 554.14,259.21 570.05,269.33 585.95,275.02 601.86,292.52 617.76,307.28 633.67,306.64 649.57,305.59 665.48,317.61 681.38,317.18 697.29,299.05 713.19,285.77 729.10,279.87 745.00,259.63" fill="none" stroke="#007675" stroke-width="3.4" stroke-linejoin="round" stroke-dasharray="7 4" />
+  <line x1="282" y1="78" x2="312" y2="78" stroke="#007675" stroke-width="3.5" stroke-dasharray="7 4" />
+  <text x="321" y="84" font-size="17" text-anchor="start" fill="#152f43">3-day mean</text>
+  <polyline points="220.14,278.04 236.05,274.03 251.95,278.46 267.86,277.83 283.76,279.31 299.67,289.57 315.57,304.25 331.48,306.99 347.38,310.44 363.29,321.54 379.19,325.90 395.10,319.43 411.00,317.82 426.90,315.22 442.81,305.66 458.71,291.53 474.62,286.19 490.52,281.20 506.43,267.92 522.33,256.04 538.24,256.96 554.14,257.17 570.05,253.51 585.95,257.52 601.86,268.62 617.76,271.15 633.67,274.32 649.57,285.77 665.48,298.07 681.38,299.62 697.29,299.05 713.19,303.55 729.10,301.23 745.00,288.09" fill="none" stroke="#bc530f" stroke-width="3.4" stroke-linejoin="round" />
+  <line x1="526" y1="78" x2="556" y2="78" stroke="#bc530f" stroke-width="3.5" />
+  <text x="565" y="84" font-size="17" text-anchor="start" fill="#152f43">9-day mean</text>
+</svg>

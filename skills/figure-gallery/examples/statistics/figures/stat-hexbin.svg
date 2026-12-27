@@ -1,0 +1,425 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Temperature response in two settings</title>
+  <desc>Group-specific regression fits at left. Darker cells at right contain more observations. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Temperature response in two settings</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Group-specific regression fits at left. Darker cells at right contain more observations.</text>
+  <circle cx="77" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="90" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Indoor</text>
+  <circle cx="202" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="215" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Outdoor</text>
+  <line x1="71" y1="420" x2="368" y2="420" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="425" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="71" y1="374.5" x2="368" y2="374.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="379.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">10</text>
+  <line x1="71" y1="329" x2="368" y2="329" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="334" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">20</text>
+  <line x1="71" y1="283.5" x2="368" y2="283.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="288.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">30</text>
+  <line x1="71" y1="238" x2="368" y2="238" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="243" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">40</text>
+  <line x1="71" y1="192.5" x2="368" y2="192.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="197.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">50</text>
+  <line x1="71" y1="147" x2="368" y2="147" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="60" y="152" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">60</text>
+  <text x="71" y="132" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Temperature (°C)</text>
+  <text x="71" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <text x="130.4" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">2</text>
+  <text x="189.8" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">4</text>
+  <text x="249.2" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">6</text>
+  <text x="308.6" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">8</text>
+  <text x="368" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">10</text>
+  <line x1="71" y1="420" x2="368" y2="420" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="219.5" y="467" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Exposure (h)</text>
+  <line x1="454" y1="420" x2="751" y2="420" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="425" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="454" y1="374.5" x2="751" y2="374.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="379.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">10</text>
+  <line x1="454" y1="329" x2="751" y2="329" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="334" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">20</text>
+  <line x1="454" y1="283.5" x2="751" y2="283.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="288.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">30</text>
+  <line x1="454" y1="238" x2="751" y2="238" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="243" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">40</text>
+  <line x1="454" y1="192.5" x2="751" y2="192.5" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="197.5" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">50</text>
+  <line x1="454" y1="147" x2="751" y2="147" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="443" y="152" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">60</text>
+  <text x="454" y="132" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Temperature (°C)</text>
+  <text x="454" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <text x="513.4" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">2</text>
+  <text x="572.8" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">4</text>
+  <text x="632.2" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">6</text>
+  <text x="691.6" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">8</text>
+  <text x="751" y="441" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">10</text>
+  <line x1="454" y1="420" x2="751" y2="420" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="602.5" y="467" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Exposure (h)</text>
+  <circle cx="252.17" cy="251.195" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="180.89" cy="307.16" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="296.72" cy="243.915" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="243.26" cy="283.045" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="264.05" cy="212.065" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="207.62" cy="263.935" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="231.38" cy="270.76" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="284.84" cy="203.875" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="139.31" cy="283.5" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="255.14" cy="232.54" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="269.99" cy="227.08" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="213.56" cy="276.22" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="338.3" cy="221.165" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="264.05" cy="239.365" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="163.07" cy="282.135" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="151.19" cy="298.515" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="308.6" cy="216.615" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="100.7" cy="327.635" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="171.98" cy="268.94" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="201.68" cy="307.615" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="180.89" cy="271.67" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="139.31" cy="319.445" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="219.5" cy="289.415" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="228.41" cy="270.305" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="151.19" cy="303.975" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="189.8" cy="282.135" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="243.26" cy="262.115" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="207.62" cy="268.485" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="166.04" cy="278.495" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="275.93" cy="239.365" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="139.31" cy="293.51" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="234.35" cy="261.205" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="287.81" cy="222.53" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="305.63" cy="237.545" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="228.41" cy="277.13" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="183.86" cy="316.715" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="269.99" cy="265.3" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="216.53" cy="272.58" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="228.41" cy="293.055" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="222.47" cy="264.39" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="234.35" cy="251.65" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="213.56" cy="258.475" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="186.83" cy="278.495" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="213.56" cy="278.95" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="154.16" cy="281.68" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="275.93" cy="249.83" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="284.84" cy="205.24" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="195.74" cy="278.95" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="163.07" cy="292.145" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="210.59" cy="278.04" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="180.89" cy="286.23" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="252.17" cy="240.275" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="154.16" cy="297.605" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="252.17" cy="260.75" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="207.62" cy="284.865" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="335.33" cy="212.52" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="174.95" cy="276.675" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="228.41" cy="267.12" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="228.41" cy="259.385" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="180.89" cy="318.99" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="222.47" cy="273.035" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="243.26" cy="287.595" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="118.52" cy="369.95" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="174.95" cy="300.79" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="317.51" cy="220.255" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="231.38" cy="230.72" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="133.37" cy="309.89" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="192.77" cy="271.67" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="252.17" cy="250.74" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="169.01" cy="284.41" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="338.3" cy="192.045" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="210.59" cy="275.765" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="240.29" cy="245.28" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="338.3" cy="215.25" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="290.78" cy="178.85" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="258.11" cy="239.365" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="124.46" cy="280.315" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="234.35" cy="248.01" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="323.45" cy="218.435" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="237.32" cy="253.47" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="269.99" cy="214.34" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="136.34" cy="305.34" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="261.08" cy="247.555" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="142.28" cy="332.64" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="267.02" cy="260.75" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="338.3" cy="226.625" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="228.41" cy="235.725" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="207.62" cy="268.485" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="278.9" cy="234.815" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="171.98" cy="265.3" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="281.87" cy="220.255" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="204.65" cy="293.51" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="225.44" cy="246.19" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="210.59" cy="252.105" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="124.46" cy="307.615" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="240.29" cy="264.845" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="255.14" cy="253.015" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="157.13" cy="300.335" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="154.16" cy="319.9" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="201.68" cy="273.49" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="216.53" cy="287.14" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="210.59" cy="277.13" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="243.26" cy="269.85" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="198.71" cy="293.055" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="186.83" cy="298.97" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="231.38" cy="239.365" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="130.4" cy="329.455" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="106.64" cy="317.625" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="255.14" cy="256.655" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="278.9" cy="212.975" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="249.2" cy="268.94" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="267.02" cy="236.635" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="186.83" cy="273.035" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="302.66" cy="208.425" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="177.92" cy="295.785" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="222.47" cy="268.03" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="225.44" cy="264.39" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="264.05" cy="281.68" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="169.01" cy="322.63" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="255.14" cy="245.735" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="222.47" cy="263.48" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="100.7" cy="314.44" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="305.63" cy="227.08" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="272.96" cy="244.37" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="160.1" cy="273.035" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="189.8" cy="273.49" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="296.72" cy="220.255" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="204.65" cy="260.75" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="151.19" cy="287.595" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="234.35" cy="238.455" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="151.19" cy="308.98" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="338.3" cy="198.415" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="180.89" cy="249.83" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <circle cx="136.34" cy="320.81" r="3.4" fill="#00766e" fill-opacity="0.45" />
+  <line x1="100.7" y1="327.639" x2="338.3" y2="205.423" stroke="#00766e" stroke-width="2.8" stroke-dasharray="none" />
+  <circle cx="228.41" cy="318.535" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="148.22" cy="314.44" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="180.89" cy="319.445" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="258.11" cy="308.98" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="284.84" cy="273.945" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="225.44" cy="302.61" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="237.32" cy="299.425" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="267.02" cy="303.065" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="195.74" cy="311.71" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="249.2" cy="258.02" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="213.56" cy="302.155" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="207.62" cy="282.135" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="207.62" cy="293.965" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="157.13" cy="294.42" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="323.45" cy="305.795" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="177.92" cy="323.54" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="151.19" cy="312.165" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="216.53" cy="287.14" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="243.26" cy="310.8" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="275.93" cy="291.69" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="177.92" cy="330.365" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="210.59" cy="349.475" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="112.58" cy="330.365" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="207.62" cy="308.07" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="228.41" cy="309.435" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="177.92" cy="303.52" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="225.44" cy="293.51" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="246.23" cy="299.425" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="169.01" cy="311.71" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="272.96" cy="312.62" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="264.05" cy="302.155" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="255.14" cy="318.99" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="183.86" cy="340.375" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="272.96" cy="299.425" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="320.48" cy="283.955" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="195.74" cy="324.45" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="228.41" cy="361.305" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="124.46" cy="332.64" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="100.7" cy="346.745" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="174.95" cy="303.52" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="278.9" cy="310.8" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="252.17" cy="313.075" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="166.04" cy="337.19" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="139.31" cy="313.53" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="293.75" cy="298.97" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="243.26" cy="290.325" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="166.04" cy="330.365" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="177.92" cy="324.45" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="198.71" cy="303.065" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="145.25" cy="332.185" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="290.78" cy="316.715" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="231.38" cy="324.905" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="234.35" cy="325.36" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="148.22" cy="326.27" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="249.2" cy="290.325" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="338.3" cy="258.475" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="133.37" cy="323.085" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="237.32" cy="299.88" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="314.54" cy="299.425" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="234.35" cy="311.255" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="246.23" cy="284.41" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="166.04" cy="335.37" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="222.47" cy="337.19" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="130.4" cy="336.28" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="195.74" cy="303.975" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="326.42" cy="285.775" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="124.46" cy="355.845" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="246.23" cy="298.97" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="255.14" cy="278.95" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="255.14" cy="341.74" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="163.07" cy="335.825" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="183.86" cy="334.005" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="252.17" cy="301.7" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="192.77" cy="352.205" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="272.96" cy="304.43" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="201.68" cy="312.165" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="118.52" cy="329" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="320.48" cy="278.04" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="180.89" cy="321.72" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="201.68" cy="297.605" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="228.41" cy="296.695" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="213.56" cy="298.06" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="231.38" cy="295.785" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="219.5" cy="325.36" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="222.47" cy="313.985" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="163.07" cy="307.16" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="145.25" cy="346.29" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="166.04" cy="323.995" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="320.48" cy="289.87" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="216.53" cy="304.885" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="204.65" cy="306.25" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="183.86" cy="314.44" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="305.63" cy="303.52" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="335.33" cy="295.33" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="166.04" cy="322.175" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="243.26" cy="284.865" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="160.1" cy="340.83" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="249.2" cy="299.88" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="252.17" cy="297.15" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="281.87" cy="285.32" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="195.74" cy="292.145" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="192.77" cy="308.525" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="234.35" cy="317.17" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="207.62" cy="308.07" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="192.77" cy="305.34" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="183.86" cy="318.535" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="234.35" cy="305.795" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="160.1" cy="303.52" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="130.4" cy="333.55" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="258.11" cy="307.16" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="278.9" cy="319.9" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="308.6" cy="278.495" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="222.47" cy="296.695" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="237.32" cy="292.6" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="115.55" cy="335.825" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="166.04" cy="313.985" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="198.71" cy="334.915" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="189.8" cy="315.35" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="210.59" cy="325.36" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="278.9" cy="305.795" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="299.69" cy="288.05" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="243.26" cy="328.09" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="210.59" cy="333.095" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="243.26" cy="326.27" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="258.11" cy="306.25" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="174.95" cy="354.935" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="192.77" cy="335.37" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="163.07" cy="304.43" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="255.14" cy="312.62" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="192.77" cy="294.42" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="207.62" cy="309.435" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="201.68" cy="300.79" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="174.95" cy="311.255" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <circle cx="180.89" cy="321.265" r="3.4" fill="#365cac" fill-opacity="0.45" />
+  <line x1="100.7" y1="336.356" x2="338.3" y2="285.225" stroke="#365cac" stroke-width="2.8" stroke-dasharray="none" />
+  <text x="751" y="105" text-anchor="end" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Counts per filled cell: 1 to 10</text>
+  <polygon points="635.865,265 644.526,260 644.526,250 635.865,245 627.205,250 627.205,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#4d938d" fill-opacity="1" />
+  <polygon points="566.583,325 575.244,320 575.244,310 566.583,305 557.923,310 557.923,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#005d57" fill-opacity="1" />
+  <polygon points="679.167,250 687.827,245 687.827,235 679.167,230 670.506,235 670.506,245" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="618.545,295 627.205,290 627.205,280 618.545,275 609.885,280 609.885,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#60a19b" fill-opacity="1" />
+  <polygon points="644.526,220 653.186,215 653.186,205 644.526,200 635.865,205 635.865,215" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="592.564,280 601.224,275 601.224,265 592.564,260 583.904,265 583.904,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#136b65" fill-opacity="1" />
+  <polygon points="609.885,280 618.545,275 618.545,265 609.885,260 601.224,265 601.224,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#136b65" fill-opacity="1" />
+  <polygon points="661.846,220 670.506,215 670.506,205 661.846,200 653.186,205 653.186,215" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="514.622,295 523.282,290 523.282,280 514.622,275 505.962,280 505.962,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="635.865,235 644.526,230 644.526,220 635.865,215 627.205,220 627.205,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="653.186,235 661.846,230 661.846,220 653.186,215 644.526,220 644.526,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="722.468,235 731.128,230 731.128,220 722.468,215 713.808,220 713.808,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="644.526,250 653.186,245 653.186,235 644.526,230 635.865,235 635.865,245" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#60a19b" fill-opacity="1" />
+  <polygon points="549.263,295 557.923,290 557.923,280 549.263,275 540.603,280 540.603,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="540.603,310 549.263,305 549.263,295 540.603,290 531.942,295 531.942,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#3a8680" fill-opacity="1" />
+  <polygon points="696.487,220 705.147,215 705.147,205 696.487,200 687.827,205 687.827,215" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="488.641,340 497.301,335 497.301,325 488.641,320 479.981,325 479.981,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="557.923,280 566.583,275 566.583,265 557.923,260 549.263,265 549.263,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="583.904,325 592.564,320 592.564,310 583.904,305 575.244,310 575.244,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="514.622,325 523.282,320 523.282,310 514.622,305 505.962,310 505.962,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#60a19b" fill-opacity="1" />
+  <polygon points="601.224,295 609.885,290 609.885,280 601.224,275 592.564,280 592.564,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="566.583,295 575.244,290 575.244,280 566.583,275 557.923,280 557.923,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="627.205,280 635.865,275 635.865,265 627.205,260 618.545,265 618.545,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="661.846,250 670.506,245 670.506,235 661.846,230 653.186,235 653.186,245" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="523.282,310 531.942,305 531.942,295 523.282,290 514.622,295 514.622,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="618.545,265 627.205,260 627.205,250 618.545,245 609.885,250 609.885,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#60a19b" fill-opacity="1" />
+  <polygon points="670.506,235 679.167,230 679.167,220 670.506,215 661.846,220 661.846,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="696.487,250 705.147,245 705.147,235 696.487,230 687.827,235 687.827,245" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="644.526,280 653.186,275 653.186,265 644.526,260 635.865,265 635.865,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="609.885,310 618.545,305 618.545,295 609.885,290 601.224,295 601.224,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#4d938d" fill-opacity="1" />
+  <polygon points="601.224,265 609.885,260 609.885,250 601.224,245 592.564,250 592.564,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="531.942,295 540.603,290 540.603,280 531.942,275 523.282,280 523.282,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="653.186,265 661.846,260 661.846,250 653.186,245 644.526,250 644.526,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="583.904,295 592.564,290 592.564,280 583.904,275 575.244,280 575.244,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="627.205,250 635.865,245 635.865,235 627.205,230 618.545,235 618.545,245" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="713.808,220 722.468,215 722.468,205 713.808,200 705.147,205 705.147,215" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="497.301,385 505.962,380 505.962,370 497.301,365 488.641,370 488.641,380" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="557.923,310 566.583,305 566.583,295 557.923,290 549.263,295 549.263,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="705.147,235 713.808,230 713.808,220 705.147,215 696.487,220 696.487,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="618.545,235 627.205,230 627.205,220 618.545,215 609.885,220 609.885,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="575.244,280 583.904,275 583.904,265 575.244,260 566.583,265 566.583,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="722.468,205 731.128,200 731.128,190 722.468,185 713.808,190 713.808,200" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="679.167,190 687.827,185 687.827,175 679.167,170 670.506,175 670.506,185" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="523.282,340 531.942,335 531.942,325 523.282,320 514.622,325 514.622,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="609.885,250 618.545,245 618.545,235 609.885,230 601.224,235 601.224,245" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="592.564,310 601.224,305 601.224,295 592.564,290 583.904,295 583.904,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#005d57" fill-opacity="1" />
+  <polygon points="505.962,310 514.622,305 514.622,295 505.962,290 497.301,295 497.301,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="531.942,325 540.603,320 540.603,310 531.942,305 523.282,310 523.282,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="575.244,310 583.904,305 583.904,295 575.244,290 566.583,295 566.583,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#3a8680" fill-opacity="1" />
+  <polygon points="505.962,340 514.622,335 514.622,325 505.962,320 497.301,325 497.301,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="497.301,325 505.962,320 505.962,310 497.301,305 488.641,310 488.641,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="679.167,220 687.827,215 687.827,205 679.167,200 670.506,205 670.506,215" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="653.186,295 661.846,290 661.846,280 653.186,275 644.526,280 644.526,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="549.263,325 557.923,320 557.923,310 549.263,305 540.603,310 540.603,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#4d938d" fill-opacity="1" />
+  <polygon points="479.981,325 488.641,320 488.641,310 479.981,305 471.321,310 471.321,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="687.827,235 696.487,230 696.487,220 687.827,215 679.167,220 679.167,230" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="540.603,280 549.263,275 549.263,265 540.603,260 531.942,265 531.942,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="583.904,265 592.564,260 592.564,250 583.904,245 575.244,250 575.244,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="566.583,265 575.244,260 575.244,250 566.583,245 557.923,250 557.923,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="618.545,325 627.205,320 627.205,310 618.545,305 609.885,310 609.885,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#4d938d" fill-opacity="1" />
+  <polygon points="635.865,325 644.526,320 644.526,310 635.865,305 627.205,310 627.205,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="661.846,280 670.506,275 670.506,265 661.846,260 653.186,265 653.186,275" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="627.205,310 635.865,305 635.865,295 627.205,290 618.545,295 618.545,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#3a8680" fill-opacity="1" />
+  <polygon points="644.526,310 653.186,305 653.186,295 644.526,290 635.865,295 635.865,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="705.147,325 713.808,320 713.808,310 705.147,305 696.487,310 696.487,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="557.923,340 566.583,335 566.583,325 557.923,320 549.263,325 549.263,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="661.846,310 670.506,305 670.506,295 661.846,290 653.186,295 653.186,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="601.224,355 609.885,350 609.885,340 601.224,335 592.564,340 592.564,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="653.186,325 661.846,320 661.846,310 653.186,305 644.526,310 644.526,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="566.583,355 575.244,350 575.244,340 566.583,335 557.923,340 557.923,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="705.147,295 713.808,290 713.808,280 705.147,275 696.487,280 696.487,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="575.244,340 583.904,335 583.904,325 575.244,320 566.583,325 566.583,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="609.885,370 618.545,365 618.545,355 609.885,350 601.224,355 601.224,365" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="479.981,355 488.641,350 488.641,340 479.981,335 471.321,340 471.321,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="670.506,325 679.167,320 679.167,310 670.506,305 661.846,310 661.846,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="549.263,355 557.923,350 557.923,340 549.263,335 540.603,340 540.603,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="679.167,310 687.827,305 687.827,295 679.167,290 670.506,295 670.506,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="540.603,340 549.263,335 549.263,325 540.603,320 531.942,325 531.942,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="609.885,340 618.545,335 618.545,325 609.885,320 601.224,325 601.224,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#74afa9" fill-opacity="1" />
+  <polygon points="635.865,295 644.526,290 644.526,280 635.865,275 627.205,280 627.205,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#87bcb6" fill-opacity="1" />
+  <polygon points="722.468,265 731.128,260 731.128,250 722.468,245 713.808,250 713.808,260" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="696.487,310 705.147,305 705.147,295 696.487,290 687.827,295 687.827,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="514.622,355 523.282,350 523.282,340 514.622,335 505.962,340 505.962,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="505.962,370 514.622,365 514.622,355 505.962,350 497.301,355 497.301,365" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="635.865,355 644.526,350 644.526,340 635.865,335 627.205,340 627.205,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="575.244,370 583.904,365 583.904,355 575.244,350 566.583,355 566.583,365" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="601.224,325 609.885,320 609.885,310 601.224,305 592.564,310 592.564,320" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="531.942,355 540.603,350 540.603,340 531.942,335 523.282,340 523.282,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="713.808,310 722.468,305 722.468,295 713.808,290 705.147,295 705.147,305" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="670.506,295 679.167,290 679.167,280 670.506,275 661.846,280 661.846,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="687.827,295 696.487,290 696.487,280 687.827,275 679.167,280 679.167,290" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="497.301,355 505.962,350 505.962,340 497.301,335 488.641,340 488.641,350" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+  <polygon points="592.564,340 601.224,335 601.224,325 592.564,320 583.904,325 583.904,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="627.205,340 635.865,335 635.865,325 627.205,320 618.545,325 618.545,335" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#9acac4" fill-opacity="1" />
+  <polygon points="557.923,370 566.583,365 566.583,355 557.923,350 549.263,355 549.263,365" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" fill="#aed7d1" fill-opacity="1" />
+</svg>

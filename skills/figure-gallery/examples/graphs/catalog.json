@@ -1,0 +1,669 @@
+[
+  {
+    "id": "graph-matching",
+    "title": "巡检人员与站点的最短匹配",
+    "kind": "二分匹配图",
+    "tags": [
+      "assignment",
+      "bipartite",
+      "指派",
+      "优化"
+    ],
+    "description": "把所有候选代价与最优配对放在一起，各行和各列各选一次。",
+    "image": "figures/graph-matching.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "matching"
+  },
+  {
+    "id": "graph-correlation",
+    "title": "五项指标的相关结构",
+    "kind": "相关网络",
+    "tags": [
+      "correlation",
+      "matrix",
+      "signed",
+      "相关矩阵",
+      "负相关"
+    ],
+    "description": "左图仅保留强相关，右图保留完整系数，换数据时检查对称性与阈值。",
+    "image": "figures/graph-correlation.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "correlation"
+  },
+  {
+    "id": "graph-budget",
+    "title": "三类经费的分配去向",
+    "kind": "预算桑基图",
+    "tags": [
+      "sankey",
+      "budget",
+      "flow",
+      "资金分配"
+    ],
+    "description": "用于核对多来源经费的去向。每条带的宽度按实际金额计算。",
+    "image": "figures/graph-budget.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "budget"
+  },
+  {
+    "id": "graph-itinerary",
+    "title": "往返路线的行驶与停留",
+    "kind": "行程时空图",
+    "tags": [
+      "itinerary",
+      "time",
+      "space",
+      "轨迹",
+      "排程"
+    ],
+    "description": "一轴时间、一轴站点，分清停留段和移动段。站点顺序不代表地理距离。",
+    "image": "figures/graph-itinerary.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "itinerary"
+  },
+  {
+    "id": "graph-communities",
+    "title": "同一网络的社群划分对照",
+    "kind": "社群对照图",
+    "tags": [
+      "partition",
+      "community",
+      "clustering",
+      "模块",
+      "分组"
+    ],
+    "description": "固定节点位置和边，只改社群分配，观察哪些连接跨越新边界。",
+    "image": "figures/graph-communities.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "communities"
+  },
+  {
+    "id": "graph-crossflow",
+    "title": "服务渠道与处理结果",
+    "kind": "桑基图与交叉表",
+    "tags": [
+      "flow",
+      "cross",
+      "tab",
+      "sankey",
+      "频次",
+      "流向"
+    ],
+    "description": "左侧看来源与去向，右表保留每个单元的数量以便核算。",
+    "image": "figures/graph-crossflow.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "crossflow"
+  },
+  {
+    "id": "graph-dendrogram",
+    "title": "观测值的全链接层次聚类",
+    "kind": "层次聚类树",
+    "tags": [
+      "hierarchical",
+      "clustering",
+      "dendrogram",
+      "分群",
+      "距离"
+    ],
+    "description": "按簇间最大距离合并，横轴使用计算出的距离，可改阈值观察分组。",
+    "image": "figures/graph-dendrogram.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "dendrogram"
+  },
+  {
+    "id": "graph-directed",
+    "title": "分区间的定向出行量",
+    "kind": "有向弦图与矩阵",
+    "tags": [
+      "directed",
+      "chord",
+      "origin",
+      "destination",
+      "OD",
+      "迁移"
+    ],
+    "description": "方向由起点色和终点尖端表示，右侧矩阵保留双向流量。",
+    "image": "figures/graph-directed.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "directed"
+  },
+  {
+    "id": "graph-energy",
+    "title": "能量转换与损耗",
+    "kind": "能量桑基图",
+    "tags": [
+      "energy",
+      "balance",
+      "sankey",
+      "损耗",
+      "守恒"
+    ],
+    "description": "单一输入分解为有效输出和损耗。所有分支必须使用同一能量单位。",
+    "image": "figures/graph-energy.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "energy"
+  },
+  {
+    "id": "graph-chord",
+    "title": "节点之间的双边交换",
+    "kind": "无向弦图",
+    "tags": [
+      "undirected",
+      "chord",
+      "trade",
+      "exchange",
+      "交换",
+      "联系强度"
+    ],
+    "description": "双边总量按无向边只计一次，附上交换量最大的五对对象。",
+    "image": "figures/graph-chord.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "chord"
+  },
+  {
+    "id": "graph-causal",
+    "title": "库存补货的平衡回路",
+    "kind": "因果回路图",
+    "tags": [
+      "causal",
+      "loop",
+      "system",
+      "dynamics",
+      "反馈",
+      "极性"
+    ],
+    "description": "围绕闭环给每条因果边标注局部方向，由负边个数判别反馈类型。",
+    "image": "figures/graph-causal.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "causal"
+  },
+  {
+    "id": "graph-food",
+    "title": "湿地营养级与摄食通量",
+    "kind": "食物网",
+    "tags": [
+      "food",
+      "web",
+      "ecosystem",
+      "species",
+      "营养级",
+      "生态"
+    ],
+    "description": "按营养级排布物种，从资源指向消费者，箭头粗细展示摄食通量。",
+    "image": "figures/graph-food.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "food"
+  },
+  {
+    "id": "graph-temporal",
+    "title": "三个时点的协作变化",
+    "kind": "时序网络",
+    "tags": [
+      "temporal",
+      "graph",
+      "dynamic",
+      "snapshots",
+      "关系演变"
+    ],
+    "description": "时间切片共用位置布局，用独特色和加粗边突出上一期未出现的协作。",
+    "image": "figures/graph-temporal.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "temporal"
+  },
+  {
+    "id": "graph-organization",
+    "title": "项目汇报关系与跨组协作",
+    "kind": "组织树与横向协作",
+    "tags": [
+      "hierarchy",
+      "organization",
+      "tree",
+      "横向协作",
+      "层级"
+    ],
+    "description": "实线按层级表达上下级关系，跨部门协作使用虚线并避开主干。",
+    "image": "figures/graph-organization.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "organization"
+  },
+  {
+    "id": "graph-multilayer",
+    "title": "通信与运输网络之间的依赖",
+    "kind": "多层网络",
+    "tags": [
+      "multilayer",
+      "interdependent",
+      "infrastructure",
+      "依赖",
+      "跨层"
+    ],
+    "description": "分平面表示不同类型连接。跨平面虚线只对应明确的依赖关系。",
+    "image": "figures/graph-multilayer.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "multilayer"
+  },
+  {
+    "id": "graph-ego",
+    "title": "核心节点的一跳与两跳邻域",
+    "kind": "自我中心网络",
+    "tags": [
+      "ego",
+      "network",
+      "hop",
+      "centrality",
+      "邻接",
+      "半径"
+    ],
+    "description": "以核心节点为圆心，层数表示最短跳数，外圈允许多个直接联系人共同引入。",
+    "image": "figures/graph-ego.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "ego"
+  },
+  {
+    "id": "graph-stages",
+    "title": "申请筛查的阶段留存与构成",
+    "kind": "分阶段状态图",
+    "tags": [
+      "funnel",
+      "retention",
+      "composition",
+      "漏斗",
+      "数量"
+    ],
+    "description": "每个阶段的堆叠条均从零开始，同时展示剩余总量与内部构成。",
+    "image": "figures/graph-stages.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "stages"
+  },
+  {
+    "id": "graph-petri",
+    "title": "资源同步的标识变化",
+    "kind": "Petri网",
+    "tags": [
+      "petri",
+      "net",
+      "token",
+      "concurrency",
+      "并发",
+      "变迁"
+    ],
+    "description": "库所内的令牌表达当前资源，比较一次变迁前后的数量。",
+    "image": "figures/graph-petri.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "petri"
+  },
+  {
+    "id": "graph-decisions",
+    "title": "不确定需求下的方案收益",
+    "kind": "决策树",
+    "tags": [
+      "decision",
+      "tree",
+      "expected",
+      "utility",
+      "概率",
+      "期望收益"
+    ],
+    "description": "分支展示条件概率和收益，折算每个方案的期望值后比较。",
+    "image": "figures/graph-decisions.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "decisions"
+  },
+  {
+    "id": "graph-queues",
+    "title": "服务分流与各通道负载",
+    "kind": "排队网络",
+    "tags": [
+      "queue",
+      "network",
+      "traffic",
+      "capacity",
+      "utilization",
+      "到达率"
+    ],
+    "description": "从到达率和分流比例推算各通道利用率，保留服务能力作为分母。",
+    "image": "figures/graph-queues.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "queues"
+  },
+  {
+    "id": "graph-removal",
+    "title": "移除桥接点后的连通性",
+    "kind": "删点连通性对照图",
+    "tags": [
+      "removal",
+      "connectivity",
+      "resilience",
+      "脆弱性",
+      "连通分量"
+    ],
+    "description": "节点位置固定，删除指定对象及关联边后重新计算连通分量。",
+    "image": "figures/graph-removal.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "removal"
+  },
+  {
+    "id": "graph-citations",
+    "title": "按年份排列的引用关系",
+    "kind": "引用网络",
+    "tags": [
+      "citation",
+      "DAG",
+      "timeline",
+      "论文",
+      "年份"
+    ],
+    "description": "有向边从引用者指向较早文献，共用年份轴，突出关注的文献及引文。",
+    "image": "figures/graph-citations.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "citations"
+  },
+  {
+    "id": "graph-shortest",
+    "title": "断路前后的最短路径",
+    "kind": "最短路对照图",
+    "tags": [
+      "shortest",
+      "path",
+      "road",
+      "closure",
+      "detour",
+      "道路",
+      "绕行"
+    ],
+    "description": "同一网络关闭一条边后重新求解，标出各段代价及总耗时。",
+    "image": "figures/graph-shortest.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "shortest"
+  },
+  {
+    "id": "graph-spanning",
+    "title": "候选管线与最短连通骨架",
+    "kind": "生成树对照图",
+    "tags": [
+      "minimum",
+      "spanning",
+      "tree",
+      "Kruskal",
+      "network",
+      "连接成本"
+    ],
+    "description": "根据边长排序，跳过会构成环路的候选边，比较保留网络与全部选线。",
+    "image": "figures/graph-spanning.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "spanning"
+  },
+  {
+    "id": "graph-stock",
+    "title": "进出库数量与库存轨迹",
+    "kind": "存量流量图",
+    "tags": [
+      "stock",
+      "inventory",
+      "flow",
+      "dynamics",
+      "累积",
+      "余额"
+    ],
+    "description": "用期初存量加每日流入减每日流出逐日递推，顶部汇总与底部轨迹可互相核对。",
+    "image": "figures/graph-stock.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "stock"
+  },
+  {
+    "id": "graph-transition",
+    "title": "多状态系统的一步转移",
+    "kind": "状态转移图",
+    "tags": [
+      "Markov",
+      "chain",
+      "probability",
+      "matrix",
+      "马尔可夫",
+      "转移矩阵"
+    ],
+    "description": "节点间双向弧线分开展示，矩阵给出完整概率及自保持概率，每行和为一。",
+    "image": "figures/graph-transition.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "transition"
+  },
+  {
+    "id": "graph-algorithm",
+    "title": "迭代优化的继续与停止",
+    "kind": "算法步骤图",
+    "tags": [
+      "algorithm",
+      "workflow",
+      "convergence",
+      "迭代",
+      "收敛"
+    ],
+    "description": "把更新路径和停止条件分别画清，读者可以从条件判断追溯到下一步。",
+    "image": "figures/graph-algorithm.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "algorithm"
+  },
+  {
+    "id": "graph-calibration",
+    "title": "标定反馈和验证误差",
+    "kind": "标定反馈流程图",
+    "tags": [
+      "calibration",
+      "validation",
+      "loop",
+      "反馈",
+      "验证误差"
+    ],
+    "description": "左侧交代标定如何回到初始参数，右侧保留每轮独立验证误差。",
+    "image": "figures/graph-calibration.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "calibration"
+  },
+  {
+    "id": "graph-feedback",
+    "title": "增强回路与平衡回路",
+    "kind": "反馈回路对照图",
+    "tags": [
+      "feedback",
+      "polarity",
+      "system",
+      "dynamics",
+      "正负反馈"
+    ],
+    "description": "以两变量闭环对照同向放大和反向调节，箭头旁直接写明极性。",
+    "image": "figures/graph-feedback.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "feedback"
+  },
+  {
+    "id": "graph-branch",
+    "title": "质检分流的优先级规则",
+    "kind": "分支决策树",
+    "tags": [
+      "classification",
+      "decision",
+      "threshold",
+      "规则",
+      "阈值"
+    ],
+    "description": "先判定高优先级条件，再拆分剩余情形，每条路径都应有唯一终点。",
+    "image": "figures/graph-branch.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "branch"
+  },
+  {
+    "id": "graph-merge",
+    "title": "分批组装的合并顺序",
+    "kind": "合并树",
+    "tags": [
+      "merge",
+      "tree",
+      "hierarchy",
+      "assembly",
+      "层级",
+      "工序"
+    ],
+    "description": "每个合并节点对应两个输入，水平位置表示工序次序，独立支路在汇合前分开。",
+    "image": "figures/graph-merge.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "merge"
+  },
+  {
+    "id": "graph-layers",
+    "title": "数据到决策的分层结构",
+    "kind": "分层模型图",
+    "tags": [
+      "architecture",
+      "layers",
+      "model",
+      "stack",
+      "分层",
+      "架构"
+    ],
+    "description": "层内横排并列模块，层间箭头按信息方向连接，避免把并列项误读成先后步骤。",
+    "image": "figures/graph-layers.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "layers"
+  },
+  {
+    "id": "graph-questions",
+    "title": "各模型对研究问题的支持",
+    "kind": "模型与分问对应图",
+    "tags": [
+      "incidence",
+      "matrix",
+      "mapping",
+      "questions",
+      "覆盖",
+      "共用"
+    ],
+    "description": "用实心和空心记号区分主要模型与补充分析，旁边统计每个模型服务的问题数。",
+    "image": "figures/graph-questions.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "questions"
+  },
+  {
+    "id": "graph-neighbors",
+    "title": "三种网格邻域的并排对照",
+    "kind": "邻域情形图",
+    "tags": [
+      "neighborhood",
+      "cellular",
+      "automaton",
+      "kernel",
+      "邻域",
+      "网格"
+    ],
+    "description": "固定网格中心和比例，改变邻居偏移表，避免将示例邻居与距离半径混淆。",
+    "image": "figures/graph-neighbors.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "neighbors"
+  },
+  {
+    "id": "graph-parallel",
+    "title": "相同任务的顺序与并行排程",
+    "kind": "并行时序图",
+    "tags": [
+      "Gantt",
+      "parallel",
+      "scheduling",
+      "makespan",
+      "工期甘特图"
+    ],
+    "description": "两版排程共享零点和比例，读取每条任务的开工与完工位置，核对总工期。",
+    "image": "figures/graph-parallel.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "parallel"
+  },
+  {
+    "id": "graph-objectives",
+    "title": "从成因链到干预目标",
+    "kind": "问题树与目标树",
+    "tags": [
+      "problem",
+      "tree",
+      "objectives",
+      "intervention",
+      "干预",
+      "因果"
+    ],
+    "description": "左右各列对齐同一层次的问题与措施，箭头明确指出原因推演与行动分解的方向。",
+    "image": "figures/graph-objectives.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "objectives"
+  },
+  {
+    "id": "graph-machine",
+    "title": "设备运行的状态和触发事件",
+    "kind": "状态机图",
+    "tags": [
+      "finite",
+      "state",
+      "machine",
+      "events",
+      "guard",
+      "状态机",
+      "控制"
+    ],
+    "description": "前向箭头标注触发事件，反向箭头表示取消或复位，自循环表达状态保持。",
+    "image": "figures/graph-machine.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "machine"
+  },
+  {
+    "id": "graph-records",
+    "title": "由事件记录构建共现网络",
+    "kind": "记录到网络的转换图",
+    "tags": [
+      "event",
+      "log",
+      "weighted",
+      "network",
+      "共现",
+      "频次",
+      "转换"
+    ],
+    "description": "逐条记录按无序端点对聚合。同一对出现多次时，增加边权并保留原始事件表。",
+    "image": "figures/graph-records.svg",
+    "source": "draw.py",
+    "data": "data.json",
+    "function": "records"
+  }
+]
