@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Irregular inspection dates</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Irregular inspection dates</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Each marker represents one visit. Spacing follows elapsed time.</text>
+  <text x="75.0" y="432" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="186.17" y="432" font-size="16" text-anchor="middle" fill="#475f72">10</text>
+  <text x="297.33" y="432" font-size="16" text-anchor="middle" fill="#475f72">20</text>
+  <text x="408.5" y="432" font-size="16" text-anchor="middle" fill="#475f72">30</text>
+  <text x="519.67" y="432" font-size="16" text-anchor="middle" fill="#475f72">40</text>
+  <text x="630.83" y="432" font-size="16" text-anchor="middle" fill="#475f72">50</text>
+  <text x="742.0" y="432" font-size="16" text-anchor="middle" fill="#475f72">60</text>
+  <line x1="75" y1="407.0" x2="742" y2="407.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="413.0" font-size="16" text-anchor="end" fill="#475f72">16</text>
+  <line x1="75" y1="364.17" x2="742" y2="364.17" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="370.17" font-size="16" text-anchor="end" fill="#475f72">18</text>
+  <line x1="75" y1="321.33" x2="742" y2="321.33" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="327.33" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="75" y1="278.5" x2="742" y2="278.5" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="284.5" font-size="16" text-anchor="end" fill="#475f72">22</text>
+  <line x1="75" y1="235.67" x2="742" y2="235.67" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="241.67" font-size="16" text-anchor="end" fill="#475f72">24</text>
+  <line x1="75" y1="192.83" x2="742" y2="192.83" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="198.83" font-size="16" text-anchor="end" fill="#475f72">26</text>
+  <line x1="75" y1="150.0" x2="742" y2="150.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="156.0" font-size="16" text-anchor="end" fill="#475f72">28</text>
+  <text x="408.5" y="463" font-size="18" text-anchor="middle" fill="#152f43">Days since deployment</text>
+  <text x="75" y="126" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Temperature (°C)</text>
+  <rect x="352.92" y="150" width="155.63" height="257" fill="#f8ecdc" opacity="0.85" />
+  <text x="430.73" y="276" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">14 days</text>
+  <text x="430.73" y="301" font-size="17" text-anchor="middle" fill="#bc530f">between visits</text>
+  <line x1="75.0" y1="407.0" x2="75.0" y2="321.33" stroke="#83baba" stroke-width="2" />
+  <circle cx="75.0" cy="321.33" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="97.23" y1="407.0" x2="97.23" y2="278.5" stroke="#83baba" stroke-width="2" />
+  <circle cx="97.23" cy="278.5" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="119.47" y1="407.0" x2="119.47" y2="342.75" stroke="#83baba" stroke-width="2" />
+  <circle cx="119.47" cy="342.75" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="152.82" y1="407.0" x2="152.82" y2="278.5" stroke="#83baba" stroke-width="2" />
+  <circle cx="152.82" cy="278.5" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="175.05" y1="407.0" x2="175.05" y2="257.08" stroke="#83baba" stroke-width="2" />
+  <circle cx="175.05" cy="257.08" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="241.75" y1="407.0" x2="241.75" y2="192.83" stroke="#83baba" stroke-width="2" />
+  <circle cx="241.75" cy="192.83" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="275.1" y1="407.0" x2="275.1" y2="214.25" stroke="#83baba" stroke-width="2" />
+  <circle cx="275.1" cy="214.25" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="330.68" y1="407.0" x2="330.68" y2="235.67" stroke="#83baba" stroke-width="2" />
+  <circle cx="330.68" cy="235.67" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="352.92" y1="407.0" x2="352.92" y2="214.25" stroke="#83baba" stroke-width="2" />
+  <circle cx="352.92" cy="214.25" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="508.55" y1="407.0" x2="508.55" y2="257.08" stroke="#83baba" stroke-width="2" />
+  <circle cx="508.55" cy="257.08" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="541.9" y1="407.0" x2="541.9" y2="299.92" stroke="#83baba" stroke-width="2" />
+  <circle cx="541.9" cy="299.92" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="564.13" y1="407.0" x2="564.13" y2="278.5" stroke="#83baba" stroke-width="2" />
+  <circle cx="564.13" cy="278.5" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="619.72" y1="407.0" x2="619.72" y2="321.33" stroke="#83baba" stroke-width="2" />
+  <circle cx="619.72" cy="321.33" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="675.3" y1="407.0" x2="675.3" y2="364.17" stroke="#83baba" stroke-width="2" />
+  <circle cx="675.3" cy="364.17" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="697.53" y1="407.0" x2="697.53" y2="342.75" stroke="#83baba" stroke-width="2" />
+  <circle cx="697.53" cy="342.75" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="742.0" y1="407.0" x2="742.0" y2="299.92" stroke="#83baba" stroke-width="2" />
+  <circle cx="742.0" cy="299.92" r="6" fill="#007675" stroke="white" stroke-width="1.6" />
+</svg>

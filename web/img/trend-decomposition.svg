@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>What changes the operating budget?</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">What changes the operating budget?</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Orange steps add to cost. Teal steps reduce it.</text>
+  <text x="74" y="125" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Annual cost (thousand USD)</text>
+  <line x1="73" y1="403.0" x2="750" y2="403.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="61" y="409.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="73" y1="350.6" x2="750" y2="350.6" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="61" y="356.6" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="73" y1="298.2" x2="750" y2="298.2" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="61" y="304.2" font-size="16" text-anchor="end" fill="#475f72">40</text>
+  <line x1="73" y1="245.8" x2="750" y2="245.8" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="61" y="251.8" font-size="16" text-anchor="end" fill="#475f72">60</text>
+  <line x1="73" y1="193.4" x2="750" y2="193.4" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="61" y="199.4" font-size="16" text-anchor="end" fill="#475f72">80</text>
+  <line x1="73" y1="141.0" x2="750" y2="141.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="61" y="147.0" font-size="16" text-anchor="end" fill="#475f72">100</text>
+  <rect x="90" y="188.16" width="62" height="214.84" fill="#235899" />
+  <text x="121" y="178.16" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">82</text>
+  <text x="121" y="434" font-size="16" text-anchor="middle" fill="#152f43">Plan A</text>
+  <line x1="152" y1="188.16" x2="186" y2="188.16" stroke="#475f72" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="186" y="188.16" width="62" height="47.16" fill="#007675" />
+  <text x="217" y="178.16" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">-18</text>
+  <text x="217" y="434" font-size="16" text-anchor="middle" fill="#152f43">Fuel</text>
+  <line x1="248" y1="235.32" x2="282" y2="235.32" stroke="#475f72" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="282" y="235.32" width="62" height="23.58" fill="#007675" />
+  <text x="313" y="225.32" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">-9</text>
+  <text x="313" y="434" font-size="16" text-anchor="middle" fill="#152f43">Labor</text>
+  <line x1="344" y1="258.9" x2="378" y2="258.9" stroke="#475f72" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="378" y="224.84" width="62" height="34.06" fill="#bc530f" />
+  <text x="409" y="214.84" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">+13</text>
+  <text x="409" y="434" font-size="16" text-anchor="middle" fill="#152f43">Storage</text>
+  <line x1="440" y1="224.84" x2="474" y2="224.84" stroke="#475f72" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="474" y="224.84" width="62" height="28.82" fill="#007675" />
+  <text x="505" y="214.84" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">-11</text>
+  <text x="505" y="434" font-size="16" text-anchor="middle" fill="#152f43">Service</text>
+  <line x1="536" y1="253.66" x2="570" y2="253.66" stroke="#475f72" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="570" y="240.56" width="62" height="13.1" fill="#bc530f" />
+  <text x="601" y="230.56" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">+5</text>
+  <text x="601" y="434" font-size="16" text-anchor="middle" fill="#152f43">Insurance</text>
+  <line x1="632" y1="240.56" x2="666" y2="240.56" stroke="#475f72" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="666" y="240.56" width="62" height="162.44" fill="#235899" />
+  <text x="697" y="230.56" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">62</text>
+  <text x="697" y="434" font-size="16" text-anchor="middle" fill="#152f43">Plan B</text>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Time to first equipment failure</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Time to first equipment failure</text>
+  <text x="75.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="186.17" y="430" font-size="16" text-anchor="middle" fill="#475f72">4</text>
+  <text x="297.33" y="430" font-size="16" text-anchor="middle" fill="#475f72">8</text>
+  <text x="408.5" y="430" font-size="16" text-anchor="middle" fill="#475f72">12</text>
+  <text x="519.67" y="430" font-size="16" text-anchor="middle" fill="#475f72">16</text>
+  <text x="630.83" y="430" font-size="16" text-anchor="middle" fill="#475f72">20</text>
+  <text x="742.0" y="430" font-size="16" text-anchor="middle" fill="#475f72">24</text>
+  <line x1="75" y1="405.0" x2="742" y2="405.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="65" y="411.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="75" y1="354.0" x2="742" y2="354.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="360.0" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="75" y1="303.0" x2="742" y2="303.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="309.0" font-size="16" text-anchor="end" fill="#475f72">40</text>
+  <line x1="75" y1="252.0" x2="742" y2="252.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="258.0" font-size="16" text-anchor="end" fill="#475f72">60</text>
+  <line x1="75" y1="201.0" x2="742" y2="201.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="207.0" font-size="16" text-anchor="end" fill="#475f72">80</text>
+  <line x1="75" y1="150.0" x2="742" y2="150.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="65" y="156.0" font-size="16" text-anchor="end" fill="#475f72">100</text>
+  <text x="408.5" y="461" font-size="18" text-anchor="middle" fill="#152f43">Service (months)</text>
+  <text x="75" y="126" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Survival (%)</text>
+  <line x1="554" y1="68" x2="554" y2="84" stroke="#152f43" stroke-width="2" />
+  <text x="568" y="82" font-size="17" text-anchor="start" fill="#152f43">Censored</text>
+  <line x1="75" y1="76" x2="105" y2="76" stroke="#007675" stroke-width="3.5" />
+  <text x="114" y="82" font-size="17" text-anchor="start" fill="#152f43">Fleet A (n = 18)</text>
+  <line x1="269.54" y1="213.83" x2="269.54" y2="227.83" stroke="#007675" stroke-width="2" />
+  <line x1="352.92" y1="229.18" x2="352.92" y2="243.18" stroke="#007675" stroke-width="2" />
+  <line x1="436.29" y1="246.06" x2="436.29" y2="260.06" stroke="#007675" stroke-width="2" />
+  <line x1="575.25" y1="265.05" x2="575.25" y2="279.05" stroke="#007675" stroke-width="2" />
+  <line x1="630.83" y1="287.21" x2="630.83" y2="301.21" stroke="#007675" stroke-width="2" />
+  <line x1="742.0" y1="370.3" x2="742.0" y2="384.3" stroke="#007675" stroke-width="2" />
+  <polyline points="75.00,150.00 130.58,150.00 130.58,164.17 158.38,164.17 158.38,178.33 213.96,178.33 213.96,206.67 241.75,206.67 241.75,220.83 269.54,220.83 269.54,220.83 297.33,220.83 297.33,236.18 352.92,236.18 352.92,236.18 408.50,236.18 408.50,253.06 436.29,253.06 436.29,253.06 519.67,253.06 519.67,272.05 575.25,272.05 575.25,272.05 603.04,272.05 603.04,294.21 630.83,294.21 630.83,294.21 658.62,294.21 658.62,321.91 686.42,321.91 686.42,349.61 714.21,349.61 714.21,377.30 742.00,377.30 742.00,377.30" fill="none" stroke="#007675" stroke-width="3.5" stroke-linejoin="round" />
+  <line x1="296" y1="76" x2="326" y2="76" stroke="#bc530f" stroke-width="3.5" />
+  <text x="335" y="82" font-size="17" text-anchor="start" fill="#152f43">Fleet B (n = 16)</text>
+  <line x1="213.96" y1="158.94" x2="213.96" y2="172.94" stroke="#bc530f" stroke-width="2" />
+  <line x1="352.92" y1="193.09" x2="352.92" y2="207.09" stroke="#bc530f" stroke-width="2" />
+  <line x1="491.88" y1="230.35" x2="491.88" y2="244.35" stroke="#bc530f" stroke-width="2" />
+  <line x1="547.46" y1="251.3" x2="547.46" y2="265.3" stroke="#bc530f" stroke-width="2" />
+  <line x1="630.83" y1="275.75" x2="630.83" y2="289.75" stroke="#bc530f" stroke-width="2" />
+  <line x1="686.42" y1="306.31" x2="686.42" y2="320.31" stroke="#bc530f" stroke-width="2" />
+  <line x1="714.21" y1="306.31" x2="714.21" y2="320.31" stroke="#bc530f" stroke-width="2" />
+  <line x1="742.0" y1="306.31" x2="742.0" y2="320.31" stroke="#bc530f" stroke-width="2" />
+  <polyline points="75.00,150.00 186.17,150.00 186.17,165.94 213.96,165.94 213.96,165.94 269.54,165.94 269.54,183.01 297.33,183.01 297.33,200.09 352.92,200.09 352.92,200.09 380.71,200.09 380.71,218.72 436.29,218.72 436.29,237.35 491.88,237.35 491.88,237.35 519.67,237.35 519.67,258.30 547.46,258.30 547.46,258.30 603.04,258.30 603.04,282.75 630.83,282.75 630.83,282.75 658.62,282.75 658.62,313.31 686.42,313.31 686.42,313.31 714.21,313.31 714.21,313.31 742.00,313.31 742.00,313.31" fill="none" stroke="#bc530f" stroke-width="3.5" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A controller with three states</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A controller with three states</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Every transition has a named event. A filled dot marks entry into the initial state.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Blue boxes are states. The dashed self-loop keeps the current state.</text>
+<rect x="72.00" y="227.00" width="146.00" height="54.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="145.00" y="259.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Idle</text>
+<rect x="322.00" y="227.00" width="146.00" height="54.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="395.00" y="259.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Ready</text>
+<path d="M218.00,254.00L319.00,254.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M312.00,249.20L322.00,254.00L312.00,258.80Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="270.00" y="240.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">Load</text>
+<rect x="572.00" y="227.00" width="146.00" height="54.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="645.00" y="259.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Running</text>
+<path d="M468.00,254.00L569.00,254.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M562.00,249.20L572.00,254.00L562.00,258.80Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="520.00" y="240.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">Start</text>
+<circle cx="40.00" cy="254.00" r="7" fill="#173247" stroke="none" stroke-width="1"/>
+<path d="M47.00,254.00L69.00,254.00" stroke="#173247" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M62.00,249.20L72.00,254.00L62.00,258.80Z" stroke="none" stroke-width="0.00" fill="#173247" opacity="1.000" stroke-linejoin="round"/>
+<path d="M395.00,227.00L395.00,141.00L145.00,141.00L145.00,227.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M149.80,217.00L145.00,227.00L140.20,217.00Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<text x="270.00" y="129.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="400">Cancel</text>
+<path d="M645.00,281.00L645.00,380.00L145.00,380.00L145.00,281.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M140.20,291.00L145.00,281.00L149.80,291.00Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="395.00" y="404.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="400">Finish</text>
+<path d="M645.00,227.00L645.00,157.00L745.00,157.00L745.00,254.00L718.00,254.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M728.00,258.80L718.00,254.00L728.00,249.20Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="695.00" y="139.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Tick</text>
+</svg>

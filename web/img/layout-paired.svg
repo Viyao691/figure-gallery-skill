@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Paired change in yield</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Paired change in yield</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">After treatment minus before treatment in percentage points</text>
+  <line x1="147" y1="140" x2="147" y2="416" stroke="#d8e3e8" stroke-width="1.5" />
+  <text x="147" y="443" font-size="18" text-anchor="middle" fill="#475f72">-8</text>
+  <line x1="239" y1="140" x2="239" y2="416" stroke="#d8e3e8" stroke-width="1.5" />
+  <text x="239" y="443" font-size="18" text-anchor="middle" fill="#475f72">-4</text>
+  <line x1="331" y1="140" x2="331" y2="416" stroke="#152f43" stroke-width="1.5" stroke-dasharray="5 4" />
+  <text x="331" y="443" font-size="18" text-anchor="middle" fill="#475f72">0</text>
+  <line x1="423" y1="140" x2="423" y2="416" stroke="#d8e3e8" stroke-width="1.5" />
+  <text x="423" y="443" font-size="18" text-anchor="middle" fill="#475f72">4</text>
+  <line x1="515" y1="140" x2="515" y2="416" stroke="#d8e3e8" stroke-width="1.5" />
+  <text x="515" y="443" font-size="18" text-anchor="middle" fill="#475f72">8</text>
+  <text x="331" y="476" font-size="18" text-anchor="middle" fill="#152f43">Difference (pp)</text>
+  <text x="588" y="125" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Mean</text>
+  <text x="694" y="125" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">95% CI</text>
+  <text x="108" y="174" font-size="19" text-anchor="end" fill="#152f43">Line A</text>
+  <line x1="372.4" y1="167" x2="482.8" y2="167" stroke="#007675" stroke-width="4" />
+  <circle cx="427.6" cy="167" r="8" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <text x="588" y="173" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">4.2</text>
+  <text x="694" y="173" font-size="18" text-anchor="middle" fill="#152f43">[1.8, 6.6]</text>
+  <text x="108" y="229" font-size="19" text-anchor="end" fill="#152f43">Line B</text>
+  <line x1="356.3" y1="222" x2="439.1" y2="222" stroke="#007675" stroke-width="4" />
+  <circle cx="397.7" cy="222" r="8" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <text x="588" y="228" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">2.9</text>
+  <text x="694" y="228" font-size="18" text-anchor="middle" fill="#152f43">[1.1, 4.7]</text>
+  <text x="108" y="284" font-size="19" text-anchor="end" fill="#152f43">Line C</text>
+  <line x1="303.4" y1="277" x2="436.8" y2="277" stroke="#007675" stroke-width="4" />
+  <circle cx="370.1" cy="277" r="8" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <text x="588" y="283" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">1.7</text>
+  <text x="694" y="283" font-size="18" text-anchor="middle" fill="#152f43">[-1.2, 4.6]</text>
+  <text x="108" y="339" font-size="19" text-anchor="end" fill="#152f43">Line D</text>
+  <line x1="273.5" y1="332" x2="351.7" y2="332" stroke="#007675" stroke-width="4" />
+  <circle cx="312.6" cy="332" r="8" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <text x="588" y="338" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">-0.8</text>
+  <text x="694" y="338" font-size="18" text-anchor="middle" fill="#152f43">[-2.5, 0.9]</text>
+  <text x="108" y="394" font-size="19" text-anchor="end" fill="#152f43">Line E</text>
+  <line x1="204.5" y1="387" x2="287.3" y2="387" stroke="#007675" stroke-width="4" />
+  <circle cx="245.9" cy="387" r="8" fill="#152f43" stroke="white" stroke-width="1.6" />
+  <text x="588" y="393" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">-3.7</text>
+  <text x="694" y="393" font-size="18" text-anchor="middle" fill="#152f43">[-5.5, -1.9]</text>
+</svg>

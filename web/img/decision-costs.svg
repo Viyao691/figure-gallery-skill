@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Cost of committing to a single tariff</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Cost of committing to a single tariff</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The flexible policy chooses the cheapest tariff at each demand level.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The shaded gap is the cost avoided by switching. Switching itself carries no fee.</text>
+<text x="88.00" y="129.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Cost ($)</text>
+<text x="88.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="182.20" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">20</text>
+<text x="276.40" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">40</text>
+<text x="370.60" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">60</text>
+<text x="464.80" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">80</text>
+<text x="559.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">100</text>
+<path d="M88.00,383.00L559.00,383.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="76.00" y="388.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">0</text>
+<path d="M88.00,337.20L559.00,337.20" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="76.00" y="342.20" text-anchor="end" fill="#496375" font-size="14" font-weight="400">100</text>
+<path d="M88.00,291.40L559.00,291.40" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="76.00" y="296.40" text-anchor="end" fill="#496375" font-size="14" font-weight="400">200</text>
+<path d="M88.00,245.60L559.00,245.60" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="76.00" y="250.60" text-anchor="end" fill="#496375" font-size="14" font-weight="400">300</text>
+<path d="M88.00,199.80L559.00,199.80" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="76.00" y="204.80" text-anchor="end" fill="#496375" font-size="14" font-weight="400">400</text>
+<path d="M88.00,154.00L559.00,154.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="76.00" y="159.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">500</text>
+<path d="M88.00,154.00L88.00,383.00L559.00,383.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="323.50" y="436.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Demand (units)</text>
+<path d="M88.00,332.62L182.20,297.81L249.91,272.79L276.40,263.00L295.56,255.92L349.67,235.93L370.60,228.20L464.80,193.39L559.00,158.58L559.00,213.54L464.80,223.62L370.60,233.69L349.67,235.93L295.56,255.92L276.40,263.00L249.91,272.79L182.20,318.88L88.00,383.00Z" stroke="none" stroke-width="1.00" fill="#d9efea" opacity="1.000" stroke-linejoin="round"/>
+<path d="M88.00,383.00L182.20,318.88L249.91,272.79L276.40,263.00L295.56,255.92L349.67,235.93L370.60,233.69L464.80,223.62L559.00,213.54" stroke="#087b74" stroke-width="3.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M88.00,332.62L182.20,297.81L249.91,272.79L276.40,263.00L295.56,255.92L349.67,235.93L370.60,228.20L464.80,193.39L559.00,158.58" stroke="#bd512d" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M590.00,190.00L623.00,190.00" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="635.00" y="195.00" text-anchor="start" fill="#bd512d" font-size="16" font-weight="700">Fixed tariff</text>
+<path d="M590.00,242.00L623.00,242.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="635.00" y="247.00" text-anchor="start" fill="#087b74" font-size="16" font-weight="700">Reoptimized</text>
+<text x="591.00" y="309.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Peak saving</text>
+<text x="591.00" y="347.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">$120</text>
+</svg>

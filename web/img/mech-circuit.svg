@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Charging an ideal RC circuit</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Charging an ideal RC circuit</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">A voltage step is applied at zero time to an initially discharged capacitor.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The marker indicates the voltage one time constant after the step.</text>
+<path d="M79.00,266.00L79.00,198.00L145.00,198.00" stroke="#173247" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M145.00,198.00L151.00,209.00L162.00,187.00L173.00,209.00L184.00,187.00L195.00,209.00L206.00,187.00L217.00,209.00L228.00,187.00L235.00,198.00" stroke="#bd512d" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M235.00,198.00L300.00,198.00L300.00,263.00" stroke="#173247" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M300.00,281.00L300.00,353.00L79.00,353.00L79.00,279.00" stroke="#173247" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M55.00,266.00L103.00,266.00" stroke="#173247" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M68.00,279.00L90.00,279.00" stroke="#173247" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M271.00,263.00L329.00,263.00" stroke="#087b74" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M271.00,281.00L329.00,281.00" stroke="#087b74" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="189.00" y="160.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">R = 100 kΩ</text>
+<text x="183.00" y="288.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">C = 10 μF</text>
+<text x="46.00" y="279.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">4 V</text>
+<text x="194.00" y="404.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">Time constant   1 s</text>
+<text x="417.00" y="132.00" text-anchor="start" fill="#496375" font-size="15" font-weight="700">Capacitor voltage (V)</text>
+<path d="M417.00,385.00L744.00,385.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="405.00" y="390.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="417.00" y="409.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<path d="M417.00,326.50L744.00,326.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="405.00" y="331.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">1</text>
+<text x="498.75" y="409.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">1</text>
+<path d="M417.00,268.00L744.00,268.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="405.00" y="273.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">2</text>
+<text x="580.50" y="409.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">2</text>
+<path d="M417.00,209.50L744.00,209.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="405.00" y="214.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">3</text>
+<text x="662.25" y="409.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">3</text>
+<path d="M417.00,151.00L744.00,151.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="405.00" y="156.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">4</text>
+<text x="744.00" y="409.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">4</text>
+<text x="580.50" y="437.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Time (s)</text>
+<path d="M417.00,151.00L417.00,385.00L744.00,385.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M417.00,385.00L419.73,377.33L422.45,369.91L425.18,362.73L427.90,355.79L430.62,349.08L433.35,342.58L436.07,336.30L438.80,330.23L441.52,324.35L444.25,318.67L446.98,313.17L449.70,307.85L452.43,302.71L455.15,297.74L457.88,292.93L460.60,288.28L463.32,283.77L466.05,279.42L468.77,275.21L471.50,271.14L474.23,267.20L476.95,263.39L479.68,259.71L482.40,256.14L485.12,252.70L487.85,249.36L490.57,246.14L493.30,243.02L496.02,240.00L498.75,237.08L501.48,234.26L504.20,231.53L506.93,228.89L509.65,226.34L512.38,223.87L515.10,221.48L517.83,219.17L520.55,216.93L523.27,214.77L526.00,212.68L528.73,210.66L531.45,208.70L534.17,206.81L536.90,204.98L539.62,203.21L542.35,201.50L545.08,199.85L547.80,198.24L550.52,196.69L553.25,195.20L555.98,193.75L558.70,192.35L561.42,190.99L564.15,189.68L566.88,188.41L569.60,187.19L572.33,186.00L575.05,184.85L577.77,183.74L580.50,182.67L583.23,181.63L585.95,180.63L588.67,179.65L591.40,178.72L594.12,177.81L596.85,176.93L599.58,176.08L602.30,175.26L605.02,174.46L607.75,173.69L610.48,172.95L613.20,172.23L615.92,171.53L618.65,170.86L621.38,170.21L624.10,169.58L626.83,168.97L629.55,168.38L632.27,167.81L635.00,167.26L637.73,166.73L640.45,166.21L643.17,165.71L645.90,165.23L648.62,164.76L651.35,164.31L654.08,163.88L656.80,163.45L659.52,163.05L662.25,162.65L664.98,162.27L667.70,161.90L670.42,161.54L673.15,161.20L675.88,160.86L678.60,160.54L681.33,160.23L684.05,159.92L686.77,159.63L689.50,159.35L692.23,159.07L694.95,158.81L697.67,158.55L700.40,158.31L703.12,158.07L705.85,157.83L708.58,157.61L711.30,157.39L714.02,157.18L716.75,156.98L719.48,156.79L722.20,156.60L724.92,156.41L727.65,156.23L730.38,156.06L733.10,155.90L735.83,155.74L738.55,155.58L741.28,155.43L744.00,155.29" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M498.75,385.00L498.75,237.08L417.00,237.08" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="498.75" cy="237.08" r="6" fill="#bd512d" stroke="none" stroke-width="1"/>
+<text x="512.75" y="263.08" text-anchor="start" fill="#bd512d" font-size="15" font-weight="700">63.2%</text>
+</svg>

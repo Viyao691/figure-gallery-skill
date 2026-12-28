@@ -1,2 +1,6 @@
 * text=auto eol=lf
 *.png binary
+
+# Preserve original example bytes when building web downloads.
+web/src/mcm/** -text
+web/img/M*.svg -text

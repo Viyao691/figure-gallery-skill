@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>A three-layer planning system</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">A three-layer planning system</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Independent inputs feed a modelling layer that supports a common decision.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Boxes in one row are parallel components. Arrows represent transfers between layers.</text>
+<text x="138.00" y="158.00" text-anchor="end" fill="#173247" font-size="17" font-weight="700">Evidence</text>
+<rect x="172.00" y="114.00" width="573.00" height="76.00" rx="7" fill="#f0f5f7" stroke="none"/>
+<rect x="186.00" y="130.00" width="172.67" height="44.00" rx="5" fill="#ffffff" stroke="#087b74"/>
+<text x="272.33" y="157.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Sensors</text>
+<rect x="372.67" y="130.00" width="172.67" height="44.00" rx="5" fill="#ffffff" stroke="#087b74"/>
+<text x="459.00" y="157.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Surveys</text>
+<rect x="559.33" y="130.00" width="172.67" height="44.00" rx="5" fill="#ffffff" stroke="#087b74"/>
+<text x="645.67" y="157.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Logs</text>
+<text x="138.00" y="273.00" text-anchor="end" fill="#173247" font-size="17" font-weight="700">Models</text>
+<rect x="172.00" y="229.00" width="573.00" height="76.00" rx="7" fill="#f0f5f7" stroke="none"/>
+<rect x="186.00" y="245.00" width="266.00" height="44.00" rx="5" fill="#ffffff" stroke="#345d99"/>
+<text x="319.00" y="272.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Demand forecast</text>
+<rect x="466.00" y="245.00" width="266.00" height="44.00" rx="5" fill="#ffffff" stroke="#345d99"/>
+<text x="599.00" y="272.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Risk model</text>
+<path d="M456.00,190.00L456.00,226.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M460.80,219.00L456.00,229.00L451.20,219.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="138.00" y="388.00" text-anchor="end" fill="#173247" font-size="17" font-weight="700">Decisions</text>
+<rect x="172.00" y="344.00" width="573.00" height="76.00" rx="7" fill="#f0f5f7" stroke="none"/>
+<rect x="186.00" y="360.00" width="546.00" height="44.00" rx="5" fill="#ffffff" stroke="#bd512d"/>
+<text x="459.00" y="387.44" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Allocate resources</text>
+<path d="M456.00,305.00L456.00,341.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M460.80,334.00L456.00,344.00L451.20,334.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+</svg>

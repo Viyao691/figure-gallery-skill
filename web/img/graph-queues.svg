@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Demand across parallel service channels</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Demand across parallel service channels</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each channel receives a fixed share of arrivals. Load equals arrival rate divided by capacity.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Orange flags utilization of at least 80 percent. The chart does not estimate waiting time.</text>
+<rect x="49.50" y="247.00" width="115.00" height="52.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="107.00" y="278.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">90 / h</text>
+<path d="M165.00,273.00L210.00,273.00L210.00,161.00L288.00,161.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M278.00,156.20L288.00,161.00L278.00,165.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="249.00" y="150.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">40%</text>
+<rect x="289.00" y="138.00" width="134.00" height="46.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="356.00" y="166.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Returns</text>
+<rect x="452.00" y="151.00" width="166.00" height="20.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="452.00" y="151.00" width="119.52" height="20.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="628.00" y="167.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">72%</text>
+<text x="538.00" y="194.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Capacity 50 / h</text>
+<path d="M165.00,273.00L210.00,273.00L210.00,273.00L288.00,273.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M278.00,268.20L288.00,273.00L278.00,277.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="249.00" y="262.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">40%</text>
+<rect x="289.00" y="250.00" width="134.00" height="46.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="356.00" y="278.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Pickup</text>
+<rect x="452.00" y="263.00" width="166.00" height="20.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="452.00" y="263.00" width="149.40" height="20.00" rx="0" fill="#bd512d" stroke="none"/>
+<text x="628.00" y="279.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">90%</text>
+<text x="538.00" y="306.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Capacity 40 / h</text>
+<path d="M165.00,273.00L210.00,273.00L210.00,385.00L288.00,385.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M278.00,380.20L288.00,385.00L278.00,389.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="249.00" y="374.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">20%</text>
+<rect x="289.00" y="362.00" width="134.00" height="46.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="356.00" y="390.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Repairs</text>
+<rect x="452.00" y="375.00" width="166.00" height="20.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="452.00" y="375.00" width="99.60" height="20.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="628.00" y="391.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">60%</text>
+<text x="538.00" y="418.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">Capacity 30 / h</text>
+<text x="531.00" y="114.00" text-anchor="middle" fill="#173247" font-size="17" font-weight="700">Utilization</text>
+</svg>

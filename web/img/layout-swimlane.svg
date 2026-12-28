@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Review and revision</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Review and revision</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Columns show workflow order and rows identify the responsible team</text>
+  <rect x="29" y="135" width="738" height="98" fill="#edf5f4" />
+  <text x="46" y="190" font-size="18" text-anchor="start" fill="#007675" font-weight="bold">Analysis</text>
+  <rect x="29" y="241" width="738" height="98" fill="#eef3f8" />
+  <text x="46" y="296" font-size="18" text-anchor="start" fill="#235899" font-weight="bold">Modeling</text>
+  <rect x="29" y="347" width="738" height="98" fill="#fcf5ed" />
+  <text x="46" y="402" font-size="18" text-anchor="start" fill="#bc530f" font-weight="bold">Review</text>
+  <text x="215" y="121" font-size="17" text-anchor="middle" fill="#475f72">Step 1</text>
+  <text x="337" y="121" font-size="17" text-anchor="middle" fill="#475f72">Step 2</text>
+  <line x1="215" y1="184" x2="215" y2="290" stroke="#475f72" stroke-width="2" />
+  <line x1="215" y1="290" x2="274.0" y2="290.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="271.14,295.11 282.00,290.00 271.14,284.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="459" y="121" font-size="17" text-anchor="middle" fill="#475f72">Step 3</text>
+  <line x1="337" y1="290" x2="337" y2="396" stroke="#475f72" stroke-width="2" />
+  <line x1="337" y1="396" x2="396.0" y2="396.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="393.14,401.11 404.00,396.00 393.14,390.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="581" y="121" font-size="17" text-anchor="middle" fill="#475f72">Step 4</text>
+  <line x1="459" y1="396" x2="459" y2="290" stroke="#475f72" stroke-width="2" />
+  <line x1="459" y1="290" x2="518.0" y2="290.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="515.14,295.11 526.00,290.00 515.14,284.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <text x="703" y="121" font-size="17" text-anchor="middle" fill="#475f72">Step 5</text>
+  <line x1="581" y1="290" x2="581" y2="396" stroke="#475f72" stroke-width="2" />
+  <line x1="581" y1="396" x2="640.0" y2="396.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="637.14,401.11 648.00,396.00 637.14,390.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <rect x="161.0" y="150" width="108" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="215" y="190" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Intake</text>
+  <rect x="283.0" y="256" width="108" height="68" fill="white" stroke="#235899" stroke-width="2" rx="6" />
+  <text x="337" y="296" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">Model</text>
+  <rect x="405.0" y="362" width="108" height="68" fill="white" stroke="#bc530f" stroke-width="2" rx="6" />
+  <text x="459" y="402" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">Check</text>
+  <rect x="527.0" y="256" width="108" height="68" fill="white" stroke="#235899" stroke-width="2" rx="6" />
+  <text x="581" y="296" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">Revise</text>
+  <rect x="649.0" y="362" width="108" height="68" fill="white" stroke="#bc530f" stroke-width="2" rx="6" />
+  <text x="703" y="402" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">Approve</text>
+</svg>

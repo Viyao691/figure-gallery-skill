@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Planning a vehicle fleet</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Planning a vehicle fleet</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Subquestions lead to measurable targets</text>
+  <rect x="41.5" y="240" width="159" height="68" fill="white" stroke="#152f43" stroke-width="2" rx="6" />
+  <text x="121" y="280" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Fleet plan</text>
+  <line x1="201" y1="274" x2="239" y2="274" stroke="#152f43" stroke-width="2" />
+  <line x1="239" y1="156" x2="239" y2="392" stroke="#152f43" stroke-width="2" />
+  <line x1="239" y1="156" x2="281" y2="156" stroke="#152f43" stroke-width="2" />
+  <rect x="281.0" y="122" width="210" height="68" fill="white" stroke="#235899" stroke-width="2" rx="6" />
+  <text x="386" y="162" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">How many trips?</text>
+  <line x1="492" y1="156" x2="537.0" y2="156.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="534.14,161.11 545.00,156.00 534.14,150.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <rect x="549.5" y="122" width="205" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="652" y="152" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Daily demand</text>
+  <text x="652" y="176" font-size="16" text-anchor="middle" fill="#475f72">trips / day</text>
+  <line x1="239" y1="274" x2="281" y2="274" stroke="#152f43" stroke-width="2" />
+  <rect x="281.0" y="240" width="210" height="68" fill="white" stroke="#235899" stroke-width="2" rx="6" />
+  <text x="386" y="280" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">Which routes?</text>
+  <line x1="492" y1="274" x2="537.0" y2="274.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="534.14,279.11 545.00,274.00 534.14,268.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <rect x="549.5" y="240" width="205" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="652" y="270" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Travel time</text>
+  <text x="652" y="294" font-size="16" text-anchor="middle" fill="#475f72">minutes / trip</text>
+  <line x1="239" y1="392" x2="281" y2="392" stroke="#152f43" stroke-width="2" />
+  <rect x="281.0" y="358" width="210" height="68" fill="white" stroke="#235899" stroke-width="2" rx="6" />
+  <text x="386" y="398" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">What reserve?</text>
+  <line x1="492" y1="392" x2="537.0" y2="392.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="534.14,397.11 545.00,392.00 534.14,386.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <rect x="549.5" y="358" width="205" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="652" y="388" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Spare capacity</text>
+  <text x="652" y="412" font-size="16" text-anchor="middle" fill="#475f72">vehicles</text>
+</svg>

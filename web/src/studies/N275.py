@@ -1,0 +1,300 @@
+"""N275 · 两类电池的内部机理对照
+独立示例 · A 风格接近。使用模拟数据，仅用于看画法。
+Reference: https://www.nature.com/articles/s41467-026-74015-x/figures/1
+
+python N275.py --write-example demo.json
+python N275.py --data demo.json --out result --format svg pdf png
+"""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from matplotlib import colors, patches, rc_context
+from matplotlib.figure import Figure
+from matplotlib.image import imread
+from matplotlib.lines import Line2D
+from matplotlib.path import Path as Shape
+from matplotlib.ticker import MaxNLocator
+
+INK, GRID, PAPER = "#243344", "#d6dee4", "#ffffff"
+STYLE = {"font.family": ["DejaVu Sans", "Microsoft YaHei"] if sys.platform == "win32" else ["DejaVu Sans"],
+         "font.size": 7.5, "axes.linewidth": .65, "axes.edgecolor": INK,
+         "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
+         "xtick.major.width": .55, "ytick.major.width": .55,
+         "xtick.major.size": 2.4, "ytick.major.size": 2.4,
+         "svg.fonttype": "none", "pdf.fonttype": 42, "ps.fonttype": 42,
+         "lines.solid_capstyle": "round", "legend.frameon": False}
+
+
+INK = "#181b1e"
+GRID = "#dfe1e4"
+STYLE.update({"font.family": ["Arial","DejaVu Sans","Microsoft YaHei"] if sys.platform=="win32" else ["DejaVu Sans"], "text.color":INK,"axes.labelcolor":INK,"xtick.color":INK,"ytick.color":INK,"axes.edgecolor":INK,"axes.linewidth":.73,"hatch.linewidth":.36,"savefig.facecolor":"white"})
+ID = 'N275'
+SEED = 275
+PALETTE = ['#CAEEFB', '#FFFF99', '#8ED973', '#F2AA84']
+SIZE = (11.97, 6.931)
+PANELS = [
+    ('a', 'electrode', (0.013, 0.391, 0.51, 0.57)),
+    ('b', 'potentialBar', (0.012, 0.05, 0.455, 0.299)),
+    ('c', 'electrode', (0.544, 0.391, 0.448, 0.57)),
+    ('d', 'potentialBar', (0.539, 0.05, 0.455, 0.299)),
+]
+MARKS = [[0.007, 0.997, 'a'], [0.006, 0.389, 'b'], [0.534, 0.997, 'c'], [0.533, 0.389, 'd']]
+DESIGN = {'letter': 12}
+
+
+def blend(a, b=PAPER, t=.5):
+    return (1 - t) * np.array(colors.to_rgb(a)) + t * np.array(colors.to_rgb(b))
+
+
+def small(ax):
+    return ax.get_position().width * ax.figure.get_figwidth() < 2.35
+
+
+def schematic(ax):
+    ax.set(xlim=(0, 1), ylim=(0, 1))
+    ax.set_axis_off()
+
+
+def normalise(value):
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.generic):
+        return value.item()
+    raise TypeError(type(value).__name__)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--write-example", type=Path, help="写出可编辑的 JSON 示例后退出")
+    parser.add_argument("--data", type=Path, help="按示例结构替换数据，确认全部换好后将 _demo 设为 false")
+    parser.add_argument("--out", type=Path, default=Path("figures"), help="输出目录")
+    parser.add_argument("--format", choices=("svg", "pdf", "png"), nargs="+", default=["svg", "pdf"])
+    args = parser.parse_args()
+    if args.write_example:
+        with args.write_example.open("x", encoding="utf-8") as handle:
+            json.dump(make_example(), handle, ensure_ascii=False, default=normalise, indent=2)
+        return
+    spec = json.loads(args.data.read_text("utf-8-sig")) if args.data else make_example()
+    root = args.data.parent if args.data else Path(".")
+    args.out.mkdir(parents=True, exist_ok=True)
+    stem = ID + ("_demo" if spec.get("_demo", False) else "")
+    with rc_context(STYLE):
+        fig = render(spec, root)
+        for extension in args.format:
+            target = args.out / (stem + "." + extension)
+            meta = {"Creator": None, "Date": None} if extension == "svg" else (
+                {"Creator": None, "Producer": None, "CreationDate": None} if extension == "pdf" else {"Software": None})
+            fig.savefig(target, dpi=300, metadata=meta)
+            print(target)
+
+
+def plate_rect(ax,box,label="",fc=PAPER,ec=INK,fs=8.23,lw=.71,r=.0,tc=INK,bold=False,z=2,rotation=0,pattern="-"):
+    x,y,w,h=box
+    style=dict(fc=fc,ec=ec,lw=lw,zorder=z,ls=pattern)
+    if r<0:a=patches.Ellipse((x+w/2,y+h/2),w,h,**style)
+    elif r==0:a=patches.Rectangle((x,y),w,h,**style)
+    else:a=patches.FancyBboxPatch((x,y),w,h,boxstyle=f"round,pad=0,rounding_size={r}",**style)
+    ax.add_patch(a)
+    if label:
+        ax.text(x+.5*w,y+.5*h,label,fontsize=fs,color=tc,ha="center",va="center",rotation=rotation,
+                weight="bold" if bold else "normal",zorder=z+.4,linespacing=1.16)
+    return a
+
+
+def wire(ax,pts,c=INK,lw=.851,head=6.53,ls="-",z=3,bend=0,alpha=1):
+    v=np.asarray(pts,float)
+    if len(v)>2 or not head:
+        ax.plot(*(v[:-1] if head else v).T,color=c,lw=lw,ls=ls,zorder=z,alpha=alpha)
+    if head:
+        ax.add_patch(patches.FancyArrowPatch(v[-2],v[-1],connectionstyle=f"arc3,rad={bend}",arrowstyle="-|>",
+                    mutation_scale=head,shrinkA=.0,shrinkB=.413,color=c,lw=lw,zorder=z,ls=ls,alpha=alpha))
+
+
+def sheet_note(ax,x,y,s,fs=8.41,c=INK,b=False,ha="center",va="center",rot=0,ital=False,z=4,**kw):
+    return ax.text(x,y,s,fontsize=fs,color=c,ha=ha,va=va,rotation=rot,style="italic" if ital else "normal",
+                  weight="bold" if b else "normal",zorder=z,**kw)
+
+
+def drawing_board(ax,w,h):
+    """制图坐标以左下为原点。矢量图元共享等比例坐标，字号另用点指定。"""
+    schematic(ax)
+    ax.set(xlim=(0,w),ylim=(0,h))
+    ax.set_aspect("equal",adjustable="box")
+
+
+def shape_fill(ax,v,fc,ec="none",lw=.58,z=2,alpha=1,ls="-"):
+    a=patches.Polygon(v,closed=True,fc=fc,ec=ec,lw=lw,zorder=z,alpha=alpha,linestyle=ls,joinstyle="round")
+    ax.add_patch(a)
+    return a
+
+
+def light_orb(ax,x,y,r,c,ry=None,edge=None,z=3,steps=5):
+    if ry is None:ry=r
+    for j in range(steps):
+        q=j/steps
+        ax.add_patch(patches.Ellipse((x-.229*r*q,y+.314*ry*q),2*r*(1-.813*q),2*ry*(1-.813*q),
+                    ec=(edge if edge is not None else blend(c,INK,.31)) if j==0 else "none",lw=.354,fc=blend(c,PAPER,.835*q**1.74),
+                    zorder=z+.012*j))
+
+
+def sample_twinChamber(rng):
+    d = {}
+    for j in range(2):
+        d['ac'[j]] = dict(title=['Conventional cell', 'Concentration cell'][j], labels=['Charge', 'Discharge', 'Anode', 'Cathode', 'Membrane', 'V'], legend=['Cations', 'Solvents', 'Ligands', 'Anions'], marks=['M⁺', 'M²⁺'], layers=4, arms=4)
+        d['bd'[j]] = dict(potential=[-1.6, -0.91, 0.69, 1.26] if not j else [-1.1, 0, 0.91], labels=['A', 'B', 'C', 'D'][:4 - j], unit='V', spans=[[0, 3], [1, 2]] if not j else [[0, 2], [0, 1], [1, 2]], title='Potential difference')
+    return d
+
+
+def draw_electrode(ax,d,i):
+    drawing_board(ax,384 if i==0 else 330,244)
+    tones=["#e370dd","#06a4d9","#ffcc10","#8b39a4"];g="#dbf3d0";t=d["labels"]
+    plate_rect(ax,[91,222,151,20],d["title"],"#c0def0" if i==0 else "#f4d8c8",INK,9.56,r=2,bold=True)
+    wire(ax,[(32,134),(32,199),(290,199),(290,134)],"black",1.373,0,z=1.61)
+    plate_rect(ax,[146,185,29,29],t[5],PAPER,INK,11.684,1.34,-1,bold=True)
+    for j,(x,u,c) in enumerate([(130,62,INK),(191,258,"#ef1618")]):
+        wire(ax,[(x,189),(u,189)],c,.927,7.388)
+        sheet_note(ax,(x+u)/2,176,t[j],9.653,c,b=True)
+    for x,c in [(30,"#d4efc9"),(145,"#a7e58f" if i else "#d4efc9")]:
+        w=115 if x==30 else 141
+        plate_rect(ax,[x,33,w,102],fc=c,ec="none")
+        shape_fill(ax,[(x,135),(x+23,158),(x+w+23,158),(x+w,135)],blend(c,PAPER,.28))
+    for j,x in enumerate([11,274]):
+        shape_fill(ax,[(x,23),(x,142),(x+33,172),(x+33,55)],"#adadad",z=1.61+1.2*j)
+        shape_fill(ax,[(x-5,23),(x-5,142),(x,142),(x,23)],"#d5d5d5",z=1.62+1.2*j)
+        sheet_note(ax,x+11,150,"−" if not j else "+",11.23,b=True)
+        sheet_note(ax,54+181*j,12,t[2+j],10.55,b=True)
+    if i:
+        plate_rect(ax,[126,33,40,102],fc="#bee3f5",ec="none")
+        shape_fill(ax,[(126,135),(149,158),(189,158),(166,135)],"#c8e5f1")
+        sheet_note(ax,151,134,t[4],9.826,b=True,rot=47)
+        for x in (12,257):
+            plate_rect(ax,[x,34,15,83],fc="#f9ad80",ec="none",z=3.188)
+            shape_fill(ax,[(x,117),(x+23,139),(x+38,139),(x+15,117)],"#f9caab",z=3.19)
+    else:
+        for j,y in enumerate(np.linspace(47,119,d["layers"])):
+            for n in range(17):
+                light_orb(ax,31+3.42*n,y+2.365*(n%2),2.371,"#222323",steps=3)
+            shape_fill(ax,[(217,y-6),(267,y-6),(262,y+9),(212,y+9)],"#5547cc")
+            for v in range(3):
+                light_orb(ax,229+v*13,y-9,3.33,tones[0],steps=3)
+                light_orb(ax,58+v*13,y-10,3.334,tones[0],steps=3)
+        for j,c in enumerate(tones):
+            light_orb(ax,323,105-21*j,4.051,c,ry=4 if not j else 2.261)
+            sheet_note(ax,331,105-21*j,d["legend"][j],8.42,ha="left")
+    for j,x in enumerate([85,204] if i else [151]):
+        for y in (52,109):
+            light_orb(ax,x,y,4.73,tones[0])
+            for k,v in enumerate(np.linspace(0,360,d["arms"],endpoint=False)+45):
+                a=np.deg2rad(v)
+                ax.add_patch(patches.Ellipse((x+12*np.cos(a),y+12*np.sin(a)),12,5,angle=v,
+                             fc=tones[1 if not i or j and k%2 else 3 if j else 2],ec=PAPER,lw=.36,zorder=3.099))
+        sheet_note(ax,x,80,d["marks"][bool(i)],10.13,"#bf1a38" if i else "#174095",b=True)
+    for x in ([32,234] if i else [98,182]):
+        for y,c,t in [(116,INK,-1),(57,"#d42624",1)]:
+            wire(ax,[(x+13-13*t,y),(x+13+13*t,y)],c,.965,6.59,bend=.391)
+
+
+def draw_potentialBar(ax,d,i):
+    drawing_board(ax,326,128)
+    plate_rect(ax,[1,1,324,126],fc="#c5effc" if i==1 else "#ffffa2",ec="none",r=19)
+    p=vector(d["potential"],minimum=2)
+    if np.ptp(p)<=0:raise ValueError("至少填写两个不同的端值")
+    x=44+231*(p-p.min())/np.ptp(p);col=["#0e2fee",INK]+([INK] if i==1 else [])+["#ec1011"]
+    wire(ax,[(30,56),(305,56)],INK,1.32,8.19)
+    for j,v in enumerate(x):
+        wire(ax,[(v,51),(v,61)],col[j],1.65,0)
+        sheet_note(ax,v,30,f"{d['labels'][j]}\n{p[j]:g} {d['unit']}",8.618,col[j])
+    for j,(a,b) in enumerate(d["spans"]):
+        y=96 if not j else 71
+        c=INK if not j or i==1 else col[0 if j==1 else -1]
+        ax.add_patch(patches.FancyArrowPatch((x[a],y),(x[b],y),arrowstyle="<->",mutation_scale=8,ls=":",lw=1.113,color=c,zorder=3))
+        name=(d["title"]+"   " if not j else "")+f"{p[b]-p[a]:.2f} {d['unit']}"
+        sheet_note(ax,(x[a]+x[b])*.5,y+11,name,9.123,c)
+
+
+def page_sample():
+    """生成固定随机种子的可编辑演示值。"""
+    doc = EXAMPLE(np.random.default_rng(SEED))
+    doc["_demo"] = True
+    return doc
+
+
+def page_check(spec):
+    if not isinstance(spec,dict):
+        raise ValueError("需要按面板组织的 JSON 输入")
+    if type(spec.get("_demo")) is not bool:
+        raise ValueError("_demo 需为布尔值")
+    for key,kind,rect in PANELS:
+        if not isinstance(spec.get(key),dict):
+            raise ValueError("缺少面板 "+key)
+    json.dumps(spec,default=normalise,allow_nan=False)
+
+
+def page_paint(ax,data,index=0):
+    """在指定轴内画一个组件。面板定位和字母标注由调用方设置。"""
+    key,kind,rect=PANELS[index]
+    with rc_context(STYLE):
+        fs=data.get('font',DESIGN.get('font',7.7))
+        if getattr(ax,"name","rectilinear")=="rectilinear":
+            ax.spines[["top","right"]].set_visible(False)
+            ax.xaxis.set_major_locator(MaxNLocator(5))
+            ax.yaxis.set_major_locator(MaxNLocator(5))
+        ax.tick_params(labelsize=fs,pad=2)
+        ax.set_axisbelow(True)
+        DRAW[kind](ax,data,index)
+        return ax
+
+
+def page_data(spec,index,root=Path(".")):
+    """读取本面板和它引用的同页字段。演示标记与素材目录统一取自整页。"""
+    key,kind,rect=PANELS[index]
+    d=dict(spec[key])
+    d.update(_demo=spec.get("_demo",False),_root=root)
+    return d
+
+
+def page_render(spec,root=Path(".")):
+    """只按给出的数据绘制。相对素材路径以输入文件所在目录为准。"""
+    page_check(spec)
+    demo=spec["_demo"]
+    with rc_context(STYLE):
+        fig=Figure(figsize=SIZE,facecolor=PAPER)
+        for i,(key,kind,rect) in enumerate(PANELS):
+            d=page_data(spec,i,root)
+            ax=fig.add_axes(rect,projection=DESIGN.get("proj",{}).get(kind))
+            page_paint(ax,d,i)
+            if MARKS[i]:
+                x,y,*label=MARKS[i]
+                default=label[0] if label else key.upper() if ID.startswith("S") else key
+                fig.text(x,y,d.get("panel_label",default),fontsize=d.get("letter_size",DESIGN.get('letter',10)),
+                         va="top",weight="bold",color=DESIGN.get('letter_color',INK))
+        if DESIGN.get("same_y"):
+            limits=np.array([ax.get_ylim() for ax in fig.axes]);lo,hi=limits.min(),limits.max()
+            for a in fig.axes:a.set_ylim(lo,hi)
+        if demo:
+            fig.text(.99,.036/SIZE[1],ID+"   /   "+"DEMO DATA",
+                     ha="right",va="bottom",color="#596b77",fontsize=DESIGN.get("foot",6.2))
+        return fig
+
+
+def vector(values,label='数据',minimum=1):
+    arr=np.asarray(values,float)
+    if arr.ndim!=1 or len(arr)<minimum or not np.isfinite(arr).all():
+        raise ValueError(label+" 应是一维有限数值，长度至少为 "+str(minimum))
+    return arr
+
+
+DRAW = {
+    'electrode': draw_electrode,
+    'potentialBar': draw_potentialBar,
+}
+EXAMPLE = sample_twinChamber
+make_example = page_sample
+render = page_render
+
+
+if __name__ == "__main__":
+    main()

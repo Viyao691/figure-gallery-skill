@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Model comparison workflow</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Model comparison workflow</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Two models share the same validation target and scoring rule</text>
+  <line x1="167" y1="244" x2="238.03" y2="203.93" stroke="#475f72" stroke-width="2" />
+  <polyline points="238.06,209.79 245.00,200.00 233.03,200.88" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="167" y1="312" x2="238.03" y2="352.07" stroke="#475f72" stroke-width="2" />
+  <polyline points="233.03,355.12 245.00,356.00 238.06,346.21" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="361" y1="198" x2="433.99" y2="238.14" stroke="#475f72" stroke-width="2" />
+  <polyline points="429.02,241.25 441.00,242.00 433.95,232.29" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="361" y1="358" x2="433.99" y2="317.86" stroke="#475f72" stroke-width="2" />
+  <polyline points="433.95,323.71 441.00,314.00 429.02,314.75" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="575" y1="278" x2="607.0" y2="278.0" stroke="#475f72" stroke-width="2" />
+  <polyline points="604.14,283.11 615.00,278.00 604.14,272.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <rect x="39.0" y="244" width="146" height="68" fill="white" stroke="#152f43" stroke-width="2" rx="6" />
+  <text x="112" y="274" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Daily records</text>
+  <text x="112" y="298" font-size="16" text-anchor="middle" fill="#475f72">Align units</text>
+  <rect x="233.0" y="130" width="146" height="68" fill="white" stroke="#235899" stroke-width="2" rx="6" />
+  <text x="306" y="160" font-size="18" text-anchor="middle" fill="#235899" font-weight="bold">Baseline</text>
+  <text x="306" y="184" font-size="16" text-anchor="middle" fill="#475f72">Weekly mean</text>
+  <rect x="233.0" y="358" width="146" height="68" fill="white" stroke="#007675" stroke-width="2" rx="6" />
+  <text x="306" y="388" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Candidate</text>
+  <text x="306" y="412" font-size="16" text-anchor="middle" fill="#475f72">Linear trend</text>
+  <rect x="429.0" y="244" width="146" height="68" fill="white" stroke="#152f43" stroke-width="2" rx="6" />
+  <text x="502" y="274" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Compare</text>
+  <text x="502" y="298" font-size="16" text-anchor="middle" fill="#475f72">Validation MAE</text>
+  <rect x="617.0" y="244" width="146" height="68" fill="white" stroke="#bc530f" stroke-width="2" rx="6" />
+  <text x="690" y="274" font-size="18" text-anchor="middle" fill="#bc530f" font-weight="bold">Held-out test</text>
+  <text x="690" y="298" font-size="16" text-anchor="middle" fill="#475f72">Final MAE</text>
+</svg>

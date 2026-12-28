@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Communications and transport</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Communications and transport</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The same four hubs form two networks with different connections.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Dashed arrows mark transport hubs that rely on a communications link.</text>
+<path d="M189.00,353.00L404.00,289.00L677.00,324.00L465.00,394.00Z" stroke="none" stroke-width="0.00" fill="#d9efea" opacity="1.000" stroke-linejoin="round"/>
+<text x="43.00" y="311.00" text-anchor="start" fill="#173247" font-size="17" font-weight="700">Roads</text>
+<path d="M189.00,353.00L404.00,289.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M189.00,353.00L465.00,394.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M404.00,289.00L677.00,324.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M677.00,324.00L465.00,394.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M143.00,190.00L358.00,126.00L631.00,161.00L419.00,231.00Z" stroke="none" stroke-width="0.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<text x="43.00" y="148.00" text-anchor="start" fill="#173247" font-size="17" font-weight="700">Radio</text>
+<path d="M143.00,190.00L358.00,126.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M358.00,126.00L631.00,161.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M631.00,161.00L419.00,231.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M358.00,126.00L419.00,231.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M148.43,209.25L182.75,330.86" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M185.47,322.82L183.57,333.75L176.23,325.43Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<path d="M636.43,180.25L670.75,301.86" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M673.47,293.82L671.57,304.75L664.23,296.43Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<path d="M424.43,250.25L458.75,371.86" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M461.47,363.82L459.57,374.75L452.23,366.43Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="143.00" cy="190.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="143.00" y="195.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="358.00" cy="126.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="358.00" y="131.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="631.00" cy="161.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="631.00" y="166.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="419.00" cy="231.00" r="18" fill="#345d99" stroke="#ffffff" stroke-width="2"/>
+<text x="419.00" y="236.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+<circle cx="189.00" cy="353.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="189.00" y="358.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">A</text>
+<circle cx="404.00" cy="289.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="404.00" y="294.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">B</text>
+<circle cx="677.00" cy="324.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="677.00" y="329.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">C</text>
+<circle cx="465.00" cy="394.00" r="18" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="465.00" y="399.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">D</text>
+</svg>

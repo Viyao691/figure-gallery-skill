@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Sunlit slopes and terrain shadows</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Sunlit slopes and terrain shadows</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Light enters from the left along a uniformly sampled elevation profile.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Blue wedges extend from obstructing slopes until the light meets the ground again.</text>
+<path d="M56.00,389.00L56.00,365.11L99.00,346.00L142.00,260.00L185.00,214.61L228.00,250.44L271.00,343.61L314.00,326.89L357.00,295.83L400.00,303.00L443.00,276.72L486.00,236.11L529.00,319.72L572.00,350.78L615.00,360.33L658.00,317.33L701.00,293.44L744.00,357.94L744.00,389.00Z" stroke="none" stroke-width="1.00" fill="#d9efea" opacity="1.000" stroke-linejoin="round"/>
+<path d="M56.00,365.11L99.00,346.00" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M99.00,346.00L142.00,260.00" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M142.00,260.00L185.00,214.61" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M185.00,214.61L185.00,214.61L228.00,231.12L228.00,250.44Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M185.00,214.61L228.00,231.12" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M185.00,214.61L228.00,250.44" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M228.00,250.44L228.00,231.12L271.00,247.62L271.00,343.61Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M228.00,231.12L271.00,247.62" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M228.00,250.44L271.00,343.61" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M271.00,343.61L271.00,247.62L314.00,264.13L314.00,326.89Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M271.00,247.62L314.00,264.13" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M271.00,343.61L314.00,326.89" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M314.00,326.89L314.00,264.13L357.00,280.64L357.00,295.83Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M314.00,264.13L357.00,280.64" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M314.00,326.89L357.00,295.83" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M357.00,295.83L357.00,280.64L400.00,297.14L400.00,303.00Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M357.00,280.64L400.00,297.14" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M357.00,295.83L400.00,303.00" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M400.00,303.00L400.00,297.14L405.89,299.40L405.89,299.40Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M400.00,297.14L405.89,299.40" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M400.00,303.00L405.89,299.40" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M405.89,299.40L443.00,276.72" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M443.00,276.72L486.00,236.11" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M486.00,236.11L486.00,236.11L529.00,252.62L529.00,319.72Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M486.00,236.11L529.00,252.62" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M486.00,236.11L529.00,319.72" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M529.00,319.72L529.00,252.62L572.00,269.12L572.00,350.78Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M529.00,252.62L572.00,269.12" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M529.00,319.72L572.00,350.78" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M572.00,350.78L572.00,269.12L615.00,285.63L615.00,360.33Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M572.00,269.12L615.00,285.63" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M572.00,350.78L615.00,360.33" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M615.00,360.33L615.00,285.63L658.00,302.14L658.00,317.33Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M615.00,285.63L658.00,302.14" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M615.00,360.33L658.00,317.33" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M658.00,317.33L658.00,302.14L674.18,308.35L674.18,308.35Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M658.00,302.14L674.18,308.35" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M658.00,317.33L674.18,308.35" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M674.18,308.35L701.00,293.44" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M701.00,293.44L701.00,293.44L744.00,309.95L744.00,357.94Z" stroke="none" stroke-width="1.00" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<path d="M701.00,293.44L744.00,309.95" stroke="#345d99" stroke-width="1.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M701.00,293.44L744.00,357.94" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="110.00" cy="144.00" r="21" fill="#e7b452" stroke="none" stroke-width="1"/>
+<text x="153.00" y="148.00" text-anchor="start" fill="#b48022" font-size="16" font-weight="700">Sun altitude    21°</text>
+<path d="M478.00,144.00L502.00,144.00" stroke="#087b74" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="512.00" y="149.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Sunlit</text>
+<path d="M613.00,144.00L637.00,144.00" stroke="#345d99" stroke-width="5.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="647.00" y="149.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Shaded</text>
+<path d="M56.00,389.00L744.00,389.00" stroke="#173247" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="56.00" y="414.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">0 m</text>
+<text x="228.00" y="414.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">72 m</text>
+<text x="400.00" y="414.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">144 m</text>
+<text x="572.00" y="414.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">216 m</text>
+<text x="744.00" y="414.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">288 m</text>
+</svg>

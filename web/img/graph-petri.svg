@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Synchronizing two resources</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Synchronizing two resources</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">A transition consumes one job and one permit to create one active task.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Circles are places, dots are tokens, and the blue bar is the transition.</text>
+<text x="210.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Before firing</text>
+<circle cx="119.00" cy="208.00" r="39" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="134.00" cy="208.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<circle cx="111.50" cy="220.99" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<circle cx="111.50" cy="195.01" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="119.00" y="272.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Jobs</text>
+<path d="M158.00,208.00L210.00,208.00L210.00,241.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M214.80,231.00L210.00,241.00L205.20,231.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="119.00" cy="354.00" r="39" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="134.00" cy="354.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<circle cx="104.00" cy="354.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="119.00" y="418.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Permits</text>
+<path d="M158.00,354.00L210.00,354.00L210.00,319.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M205.20,329.00L210.00,319.00L214.80,329.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="318.00" cy="280.00" r="39" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="318.00" cy="280.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="318.00" y="344.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Active</text>
+<rect x="203.00" y="242.00" width="14.00" height="76.00" rx="0" fill="#345d99" stroke="none"/>
+<path d="M217.00,280.00L276.00,280.00" stroke="#345d99" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M269.00,275.20L279.00,280.00L269.00,284.80Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<text x="225.00" y="339.00" text-anchor="start" fill="#345d99" font-size="15" font-weight="700">Start</text>
+<text x="590.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">After firing</text>
+<circle cx="499.00" cy="208.00" r="39" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="514.00" cy="208.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<circle cx="484.00" cy="208.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="499.00" y="272.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Jobs</text>
+<path d="M538.00,208.00L590.00,208.00L590.00,241.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M594.80,231.00L590.00,241.00L585.20,231.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="499.00" cy="354.00" r="39" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="499.00" cy="354.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="499.00" y="418.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Permits</text>
+<path d="M538.00,354.00L590.00,354.00L590.00,319.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M585.20,329.00L590.00,319.00L594.80,329.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="698.00" cy="280.00" r="39" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="713.00" cy="280.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<circle cx="683.00" cy="280.00" r="6" fill="#173247" stroke="none" stroke-width="1"/>
+<text x="698.00" y="344.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Active</text>
+<rect x="583.00" y="242.00" width="14.00" height="76.00" rx="0" fill="#345d99" stroke="none"/>
+<path d="M597.00,280.00L656.00,280.00" stroke="#345d99" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M649.00,275.20L659.00,280.00L649.00,284.80Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<text x="605.00" y="339.00" text-anchor="start" fill="#345d99" font-size="15" font-weight="700">Start</text>
+</svg>

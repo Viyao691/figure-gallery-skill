@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Layered dependency graph</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Layered dependency graph</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Input order within each stage</text>
+  <text x="116" y="122" font-size="17" text-anchor="middle" fill="#475f72">Stage 1</text>
+  <text x="396" y="122" font-size="17" text-anchor="middle" fill="#475f72">Stage 2</text>
+  <text x="676" y="122" font-size="17" text-anchor="middle" fill="#475f72">Stage 3</text>
+  <line x1="134.48" y1="186.83" x2="371.6" y2="402.78" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="366.05,404.64 377.52,408.17 372.93,397.08" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="137.37" y1="267.97" x2="367.79" y2="407.87" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="362.70,410.76 374.63,412.03 368.00,402.02" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="139.92" y1="262.26" x2="364.42" y2="330.41" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="360.20,334.48 372.08,332.74 363.17,324.69" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="137.37" y1="327.03" x2="367.79" y2="187.13" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="368.00,192.98 374.63,182.97 362.70,184.24" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="137.37" y1="412.03" x2="367.79" y2="272.13" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="368.00,277.98 374.63,267.97 362.70,269.24" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="419.92" y1="417.74" x2="644.42" y2="349.59" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="643.17,355.31 652.08,347.26 640.20,345.52" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="419.92" y1="332.74" x2="644.42" y2="264.59" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="643.17,270.31 652.08,262.26 640.20,260.52" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="419.92" y1="177.26" x2="644.42" y2="245.41" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="640.20,249.48 652.08,247.74 643.17,239.69" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="414.48" y1="186.83" x2="651.6" y2="402.78" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="646.05,404.64 657.52,408.17 652.93,397.08" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="419.92" y1="247.74" x2="644.42" y2="179.59" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="643.17,185.31 652.08,177.26 640.20,175.52" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="116" cy="170" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="116" y="177" font-size="20" text-anchor="middle" fill="white" font-weight="bold">A</text>
+  <circle cx="116" cy="255" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="116" y="262" font-size="20" text-anchor="middle" fill="white" font-weight="bold">B</text>
+  <circle cx="116" cy="340" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="116" y="347" font-size="20" text-anchor="middle" fill="white" font-weight="bold">C</text>
+  <circle cx="116" cy="425" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="116" y="432" font-size="20" text-anchor="middle" fill="white" font-weight="bold">D</text>
+  <circle cx="396" cy="170" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="396" y="177" font-size="20" text-anchor="middle" fill="white" font-weight="bold">G</text>
+  <circle cx="396" cy="255" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="396" y="262" font-size="20" text-anchor="middle" fill="white" font-weight="bold">H</text>
+  <circle cx="396" cy="340" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="396" y="347" font-size="20" text-anchor="middle" fill="white" font-weight="bold">F</text>
+  <circle cx="396" cy="425" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="396" y="432" font-size="20" text-anchor="middle" fill="white" font-weight="bold">E</text>
+  <circle cx="676" cy="170" r="23" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <text x="676" y="177" font-size="20" text-anchor="middle" fill="white" font-weight="bold">L</text>
+  <circle cx="676" cy="255" r="23" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <text x="676" y="262" font-size="20" text-anchor="middle" fill="white" font-weight="bold">J</text>
+  <circle cx="676" cy="340" r="23" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <text x="676" y="347" font-size="20" text-anchor="middle" fill="white" font-weight="bold">I</text>
+  <circle cx="676" cy="425" r="23" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <text x="676" y="432" font-size="20" text-anchor="middle" fill="white" font-weight="bold">K</text>
+</svg>

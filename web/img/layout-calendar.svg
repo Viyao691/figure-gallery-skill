@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>April 2025 rainfall</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">April 2025 rainfall</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Daily rainfall totals in millimeters</text>
+  <text x="77" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Mon</text>
+  <text x="153" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Tue</text>
+  <text x="229" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Wed</text>
+  <text x="305" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Thu</text>
+  <text x="381" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Fri</text>
+  <text x="457" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Sat</text>
+  <text x="533" y="130" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Sun</text>
+  <rect x="117" y="146.0" width="72" height="60.8" fill="#eef1f3" />
+  <text x="127" y="168.0" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">1</text>
+  <rect x="193" y="146.0" width="72" height="60.8" fill="#cde6e4" />
+  <text x="203" y="168.0" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">2</text>
+  <rect x="269" y="146.0" width="72" height="60.8" fill="#86c5c2" />
+  <text x="279" y="168.0" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">3</text>
+  <rect x="345" y="146.0" width="72" height="60.8" fill="#eef1f3" />
+  <text x="355" y="168.0" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">4</text>
+  <rect x="421" y="146.0" width="72" height="60.8" fill="#86c5c2" />
+  <text x="431" y="168.0" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">5</text>
+  <rect x="497" y="146.0" width="72" height="60.8" fill="#318b92" />
+  <text x="507" y="168.0" font-size="17" text-anchor="start" fill="white" font-weight="bold">6</text>
+  <rect x="41" y="210.8" width="72" height="60.8" fill="#eef1f3" />
+  <text x="51" y="232.8" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">7</text>
+  <rect x="117" y="210.8" width="72" height="60.8" fill="#eef1f3" />
+  <text x="127" y="232.8" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">8</text>
+  <rect x="193" y="210.8" width="72" height="60.8" fill="#eef1f3" />
+  <text x="203" y="232.8" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">9</text>
+  <rect x="269" y="210.8" width="72" height="60.8" fill="#86c5c2" />
+  <text x="279" y="232.8" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">10</text>
+  <rect x="345" y="210.8" width="72" height="60.8" fill="#154768" />
+  <text x="355" y="232.8" font-size="17" text-anchor="start" fill="white" font-weight="bold">11</text>
+  <rect x="421" y="210.8" width="72" height="60.8" fill="#318b92" />
+  <text x="431" y="232.8" font-size="17" text-anchor="start" fill="white" font-weight="bold">12</text>
+  <rect x="497" y="210.8" width="72" height="60.8" fill="#cde6e4" />
+  <text x="507" y="232.8" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">13</text>
+  <rect x="41" y="275.6" width="72" height="60.8" fill="#cde6e4" />
+  <text x="51" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">14</text>
+  <rect x="117" y="275.6" width="72" height="60.8" fill="#eef1f3" />
+  <text x="127" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">15</text>
+  <rect x="193" y="275.6" width="72" height="60.8" fill="#cde6e4" />
+  <text x="203" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">16</text>
+  <rect x="269" y="275.6" width="72" height="60.8" fill="#eef1f3" />
+  <text x="279" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">17</text>
+  <rect x="345" y="275.6" width="72" height="60.8" fill="#eef1f3" />
+  <text x="355" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">18</text>
+  <rect x="421" y="275.6" width="72" height="60.8" fill="#eef1f3" />
+  <text x="431" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">19</text>
+  <rect x="497" y="275.6" width="72" height="60.8" fill="#cde6e4" />
+  <text x="507" y="297.6" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">20</text>
+  <rect x="41" y="340.4" width="72" height="60.8" fill="#86c5c2" />
+  <text x="51" y="362.4" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">21</text>
+  <rect x="117" y="340.4" width="72" height="60.8" fill="#154768" />
+  <text x="127" y="362.4" font-size="17" text-anchor="start" fill="white" font-weight="bold">22</text>
+  <rect x="193" y="340.4" width="72" height="60.8" fill="#154768" />
+  <text x="203" y="362.4" font-size="17" text-anchor="start" fill="white" font-weight="bold">23</text>
+  <rect x="269" y="340.4" width="72" height="60.8" fill="#318b92" />
+  <text x="279" y="362.4" font-size="17" text-anchor="start" fill="white" font-weight="bold">24</text>
+  <rect x="345" y="340.4" width="72" height="60.8" fill="#eef1f3" />
+  <text x="355" y="362.4" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">25</text>
+  <rect x="421" y="340.4" width="72" height="60.8" fill="#cde6e4" />
+  <text x="431" y="362.4" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">26</text>
+  <rect x="497" y="340.4" width="72" height="60.8" fill="#86c5c2" />
+  <text x="507" y="362.4" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">27</text>
+  <rect x="41" y="405.2" width="72" height="60.8" fill="#86c5c2" />
+  <text x="51" y="427.2" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">28</text>
+  <rect x="117" y="405.2" width="72" height="60.8" fill="#318b92" />
+  <text x="127" y="427.2" font-size="17" text-anchor="start" fill="white" font-weight="bold">29</text>
+  <rect x="193" y="405.2" width="72" height="60.8" fill="#cde6e4" />
+  <text x="203" y="427.2" font-size="17" text-anchor="start" fill="#152f43" font-weight="bold">30</text>
+  <text x="611" y="169" font-size="19" text-anchor="start" fill="#152f43" font-weight="bold">Rain (mm)</text>
+  <rect x="611" y="191" width="31" height="27" fill="#eef1f3" />
+  <text x="655" y="211" font-size="18" text-anchor="start" fill="#152f43">0</text>
+  <rect x="611" y="234" width="31" height="27" fill="#cde6e4" />
+  <text x="655" y="254" font-size="18" text-anchor="start" fill="#152f43">1–4</text>
+  <rect x="611" y="277" width="31" height="27" fill="#86c5c2" />
+  <text x="655" y="297" font-size="18" text-anchor="start" fill="#152f43">5–9</text>
+  <rect x="611" y="320" width="31" height="27" fill="#318b92" />
+  <text x="655" y="340" font-size="18" text-anchor="start" fill="#152f43">10–19</text>
+  <rect x="611" y="363" width="31" height="27" fill="#154768" />
+  <text x="655" y="383" font-size="18" text-anchor="start" fill="#152f43">≥20</text>
+</svg>

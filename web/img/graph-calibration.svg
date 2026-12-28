@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Calibrating a response model</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Calibrating a response model</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The loop updates one parameter set per round. Error is measured in milliseconds.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The dashed line marks a fixed target. Validation cases are held out during fitting.</text>
+<text x="191.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">A    Update loop</text>
+<text x="574.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">B    Validation error</text>
+<rect x="77.50" y="166.00" width="193.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="174.00" y="193.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Choose parameters</text>
+<rect x="77.50" y="261.00" width="193.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="174.00" y="288.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Fit to training set</text>
+<path d="M174.00,210.00L174.00,258.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M178.80,251.00L174.00,261.00L169.20,251.00Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<rect x="77.50" y="356.00" width="193.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="174.00" y="383.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Validate</text>
+<path d="M174.00,305.00L174.00,353.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M178.80,346.00L174.00,356.00L169.20,346.00Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M271.00,378.00L319.00,378.00L319.00,188.00L271.00,188.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M281.00,192.80L271.00,188.00L281.00,183.20Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="431.00" cy="175.00" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="431.00" y="163.00" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">18</text>
+<text x="431.00" y="416.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">R1</text>
+<path d="M431.00,175.00L489.80,244.67" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="489.80" cy="244.67" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="489.80" y="232.67" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">12</text>
+<text x="489.80" y="416.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">R2</text>
+<path d="M489.80,244.67L548.60,279.50" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="548.60" cy="279.50" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="548.60" y="267.50" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">9</text>
+<text x="548.60" y="416.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">R3</text>
+<path d="M548.60,279.50L607.40,267.89" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="607.40" cy="267.89" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="607.40" y="255.89" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">10</text>
+<text x="607.40" y="416.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">R4</text>
+<path d="M607.40,267.89L666.20,314.33" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="666.20" cy="314.33" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="666.20" y="335.33" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">6</text>
+<text x="666.20" y="416.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">R5</text>
+<path d="M666.20,314.33L725.00,337.56" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="725.00" cy="337.56" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="725.00" y="358.56" text-anchor="middle" fill="#087b74" font-size="15" font-weight="400">4</text>
+<text x="725.00" y="416.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">R6</text>
+<path d="M396.00,302.72L751.00,302.72" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="410.00" y="292.72" text-anchor="start" fill="#bd512d" font-size="15" font-weight="400">Target</text>
+</svg>

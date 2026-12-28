@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Which rays pass through an aperture?</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Which rays pass through an aperture?</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">A point source emits rays at a range of angles toward a vertical screen.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The amber band shows the full transmission cone for a thin aperture.</text>
+<path d="M108.00,271.00L698.00,180.69L698.00,361.31Z" stroke="none" stroke-width="1.00" fill="#faeac4" opacity="1.000" stroke-linejoin="round"/>
+<path d="M108.00,271.00L698.00,271.00" stroke="#496375" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M108.00,271.00L399.18,165.02" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M390.96,162.90L402.00,163.99L394.24,171.92Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="402.00" cy="163.99" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<path d="M108.00,271.00L399.10,193.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M391.10,190.17L402.00,192.22L393.58,199.45Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="402.00" cy="192.22" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<path d="M108.00,271.00L399.06,214.42" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M391.27,211.05L402.00,213.85L393.10,220.47Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="402.00" cy="213.85" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<path d="M108.00,271.00L695.03,188.50" stroke="#b48022" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M687.43,184.72L698.00,188.08L688.77,194.23Z" stroke="none" stroke-width="0.00" fill="#b48022" opacity="1.000" stroke-linejoin="round"/>
+<path d="M108.00,271.00L695.01,229.95" stroke="#b48022" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M687.69,225.65L698.00,229.74L688.36,235.23Z" stroke="none" stroke-width="0.00" fill="#b48022" opacity="1.000" stroke-linejoin="round"/>
+<path d="M108.00,271.00L695.00,271.00" stroke="#b48022" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M688.00,266.20L698.00,271.00L688.00,275.80Z" stroke="none" stroke-width="0.00" fill="#b48022" opacity="1.000" stroke-linejoin="round"/>
+<path d="M108.00,271.00L695.01,312.05" stroke="#b48022" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M688.36,306.77L698.00,312.26L687.69,316.35Z" stroke="none" stroke-width="0.00" fill="#b48022" opacity="1.000" stroke-linejoin="round"/>
+<path d="M108.00,271.00L695.03,353.50" stroke="#b48022" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M688.77,347.77L698.00,353.92L687.43,357.28Z" stroke="none" stroke-width="0.00" fill="#b48022" opacity="1.000" stroke-linejoin="round"/>
+<path d="M108.00,271.00L399.06,327.58" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M393.10,321.53L402.00,328.15L391.27,330.95Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="402.00" cy="328.15" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<path d="M108.00,271.00L399.10,349.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M393.58,342.55L402.00,349.78L391.10,351.83Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="402.00" cy="349.78" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<path d="M108.00,271.00L399.18,376.98" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M394.24,370.08L402.00,378.01L390.96,379.10Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="402.00" cy="378.01" r="4" fill="#bd512d" stroke="none" stroke-width="1"/>
+<rect x="402.00" y="146.00" width="13.00" height="80.00" rx="0" fill="#173247" stroke="none"/>
+<rect x="402.00" y="316.00" width="13.00" height="78.00" rx="0" fill="#173247" stroke="none"/>
+<rect x="698.00" y="129.00" width="8.00" height="276.00" rx="0" fill="#cfdee5" stroke="none"/>
+<path d="M698.00,180.69L698.00,361.31" stroke="#b48022" stroke-width="6.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="108.00" cy="271.00" r="15" fill="#f4c162" stroke="#b48022" stroke-width="2"/>
+<text x="108.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Point source</text>
+<text x="402.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Aperture</text>
+<text x="698.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Screen</text>
+<text x="242.00" y="386.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Blocked</text>
+<text x="576.00" y="410.00" text-anchor="middle" fill="#b48022" font-size="16" font-weight="700">Transmitted</text>
+</svg>

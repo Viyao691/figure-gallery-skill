@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Which models support each question?</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Which models support each question?</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Columns represent research questions. Bar length counts questions using the model.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Filled circles indicate a primary model. Open circles indicate a supporting role.</text>
+<text x="279.00" y="137.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Q1</text>
+<text x="375.00" y="137.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Q2</text>
+<text x="471.00" y="137.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Q3</text>
+<text x="567.00" y="137.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Q4</text>
+<text x="207.00" y="193.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Demand regression</text>
+<path d="M226.00,187.00L619.00,187.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="279.00" cy="187.00" r="14" fill="#087b74" stroke="#087b74" stroke-width="2"/>
+<circle cx="375.00" cy="187.00" r="9" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="567.00" cy="187.00" r="9" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<rect x="648.00" y="178.00" width="66.00" height="18.00" rx="0" fill="#345d99" stroke="none"/>
+<text x="207.00" y="258.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Route optimization</text>
+<path d="M226.00,252.00L619.00,252.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="375.00" cy="252.00" r="14" fill="#087b74" stroke="#087b74" stroke-width="2"/>
+<circle cx="471.00" cy="252.00" r="9" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<rect x="648.00" y="243.00" width="44.00" height="18.00" rx="0" fill="#345d99" stroke="none"/>
+<text x="207.00" y="323.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Stress tests</text>
+<path d="M226.00,317.00L619.00,317.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="279.00" cy="317.00" r="9" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="471.00" cy="317.00" r="14" fill="#087b74" stroke="#087b74" stroke-width="2"/>
+<circle cx="567.00" cy="317.00" r="9" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<rect x="648.00" y="308.00" width="66.00" height="18.00" rx="0" fill="#345d99" stroke="none"/>
+<text x="207.00" y="388.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">Cost analysis</text>
+<path d="M226.00,382.00L619.00,382.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="375.00" cy="382.00" r="9" fill="#ffffff" stroke="#087b74" stroke-width="2"/>
+<circle cx="567.00" cy="382.00" r="14" fill="#087b74" stroke="#087b74" stroke-width="2"/>
+<rect x="648.00" y="373.00" width="44.00" height="18.00" rx="0" fill="#345d99" stroke="none"/>
+<text x="686.00" y="137.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Use count</text>
+</svg>

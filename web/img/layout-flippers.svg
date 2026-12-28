@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Flipper length distributions</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Flipper length distributions</text>
+  <line x1="96.0" y1="414" x2="96.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="96.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">160</text>
+  <line x1="205.83" y1="414" x2="205.83" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="205.83" y="445" font-size="18" text-anchor="middle" fill="#475f72">170</text>
+  <line x1="315.67" y1="414" x2="315.67" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="315.67" y="445" font-size="18" text-anchor="middle" fill="#475f72">180</text>
+  <line x1="425.5" y1="414" x2="425.5" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="425.5" y="445" font-size="18" text-anchor="middle" fill="#475f72">190</text>
+  <line x1="535.33" y1="414" x2="535.33" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="535.33" y="445" font-size="18" text-anchor="middle" fill="#475f72">200</text>
+  <line x1="645.17" y1="414" x2="645.17" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="645.17" y="445" font-size="18" text-anchor="middle" fill="#475f72">210</text>
+  <line x1="755.0" y1="414" x2="755.0" y2="421" stroke="#475f72" stroke-width="1.3" />
+  <text x="755.0" y="445" font-size="18" text-anchor="middle" fill="#475f72">220</text>
+  <line x1="96" y1="414" x2="755" y2="414" stroke="#475f72" stroke-width="1.3" />
+  <text x="425.5" y="480" font-size="20" text-anchor="middle" fill="#152f43">Flipper length (mm)</text>
+  <text x="80" y="420.0" font-size="18" text-anchor="end" fill="#475f72">0</text>
+  <line x1="96" y1="353.0" x2="755" y2="353.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="359.0" font-size="18" text-anchor="end" fill="#475f72">2</text>
+  <line x1="96" y1="292.0" x2="755" y2="292.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="298.0" font-size="18" text-anchor="end" fill="#475f72">4</text>
+  <line x1="96" y1="231.0" x2="755" y2="231.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="237.0" font-size="18" text-anchor="end" fill="#475f72">6</text>
+  <line x1="96" y1="170.0" x2="755" y2="170.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="176.0" font-size="18" text-anchor="end" fill="#475f72">8</text>
+  <line x1="96" y1="109.0" x2="755" y2="109.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="80" y="115.0" font-size="18" text-anchor="end" fill="#475f72">10</text>
+  <text x="34" y="261" font-size="20" text-anchor="middle" fill="#152f43" transform="rotate(-90 34 261)">Count</text>
+  <line x1="122" y1="75" x2="152" y2="75" stroke="#235899" stroke-width="3.5" />
+  <text x="161" y="81" font-size="17" text-anchor="start" fill="#152f43">Group A  (n = 20)</text>
+  <rect x="102.0" y="383.5" width="47" height="30.5" fill="#235899" />
+  <rect x="211.83" y="322.5" width="47" height="91.5" fill="#235899" />
+  <rect x="321.67" y="109.0" width="47" height="305.0" fill="#235899" />
+  <rect x="431.5" y="292.0" width="47" height="122.0" fill="#235899" />
+  <rect x="541.33" y="353.0" width="47" height="61.0" fill="#235899" />
+  <rect x="651.17" y="414.0" width="47" height="0.0" fill="#235899" />
+  <line x1="424" y1="75" x2="454" y2="75" stroke="#bc530f" stroke-width="3.5" />
+  <text x="463" y="81" font-size="17" text-anchor="start" fill="#152f43">Group B  (n = 20)</text>
+  <rect x="152.0" y="414.0" width="47" height="0.0" fill="#bc530f" />
+  <rect x="261.83" y="383.5" width="47" height="30.5" fill="#bc530f" />
+  <rect x="371.67" y="322.5" width="47" height="91.5" fill="#bc530f" />
+  <rect x="481.5" y="109.0" width="47" height="305.0" fill="#bc530f" />
+  <rect x="591.33" y="261.5" width="47" height="152.5" fill="#bc530f" />
+  <rect x="701.17" y="383.5" width="47" height="30.5" fill="#bc530f" />
+</svg>

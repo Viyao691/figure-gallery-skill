@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Success rates and sampling uncertainty</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Success rates and sampling uncertainty</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Independent binomial samples across 12 districts</text>
+  <text x="201" y="139" font-size="21" text-anchor="middle" fill="#152f43" font-weight="bold">Success (%)</text>
+  <polyline points="44.00,357.00 98.00,387.00 122.00,327.00 32.00,315.00 44.00,357.00" fill="#aed9d9" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="98.00,387.00 188.00,375.00 212.00,309.00 122.00,327.00 98.00,387.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="188.00,375.00 290.00,393.00 284.00,327.00 212.00,309.00 188.00,375.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="290.00,393.00 344.00,369.00 362.00,303.00 284.00,327.00 290.00,393.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="32.00,315.00 122.00,327.00 110.00,243.00 50.00,225.00 32.00,315.00" fill="#e4f2f3" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="122.00,327.00 212.00,309.00 182.00,225.00 110.00,243.00 122.00,327.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="212.00,309.00 284.00,327.00 272.00,261.00 182.00,225.00 212.00,309.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="284.00,327.00 362.00,303.00 374.00,237.00 272.00,261.00 284.00,327.00" fill="#124062" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="50.00,225.00 110.00,243.00 128.00,171.00 80.00,183.00 50.00,225.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="110.00,243.00 182.00,225.00 206.00,189.00 128.00,171.00 110.00,243.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="182.00,225.00 272.00,261.00 272.00,165.00 206.00,189.00 182.00,225.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="272.00,261.00 374.00,237.00 344.00,195.00 272.00,165.00 272.00,261.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <text x="74.0" y="352.5" font-size="16" text-anchor="middle" fill="#152f43">26.7</text>
+  <text x="155.0" y="355.5" font-size="16" text-anchor="middle" fill="#152f43">40.0</text>
+  <text x="243.5" y="357.0" font-size="16" text-anchor="middle" fill="white">70.0</text>
+  <text x="320.0" y="354.0" font-size="16" text-anchor="middle" fill="white">61.5</text>
+  <text x="78.5" y="283.5" font-size="16" text-anchor="middle" fill="#152f43">15.0</text>
+  <text x="156.5" y="282.0" font-size="16" text-anchor="middle" fill="#152f43">51.9</text>
+  <text x="237.5" y="286.5" font-size="16" text-anchor="middle" fill="white">71.8</text>
+  <text x="323.0" y="288.0" font-size="16" text-anchor="middle" fill="white">84.8</text>
+  <text x="92.0" y="211.5" font-size="16" text-anchor="middle" fill="white">63.0</text>
+  <text x="156.5" y="213.0" font-size="16" text-anchor="middle" fill="#152f43">55.0</text>
+  <text x="233.0" y="216.0" font-size="16" text-anchor="middle" fill="white">63.8</text>
+  <text x="315.5" y="220.5" font-size="16" text-anchor="middle" fill="white">63.6</text>
+  <rect x="52" y="429" width="60" height="16" fill="#e4f2f3" />
+  <text x="52" y="468" font-size="16" text-anchor="middle" fill="#152f43">0</text>
+  <rect x="112" y="429" width="60" height="16" fill="#aed9d9" />
+  <text x="112" y="468" font-size="16" text-anchor="middle" fill="#152f43">20</text>
+  <rect x="172" y="429" width="60" height="16" fill="#64b7b6" />
+  <text x="172" y="468" font-size="16" text-anchor="middle" fill="#152f43">40</text>
+  <rect x="232" y="429" width="60" height="16" fill="#267c8a" />
+  <text x="232" y="468" font-size="16" text-anchor="middle" fill="#152f43">60</text>
+  <rect x="292" y="429" width="60" height="16" fill="#124062" />
+  <text x="292" y="468" font-size="16" text-anchor="middle" fill="#152f43">80</text>
+  <text x="352" y="468" font-size="16" text-anchor="middle" fill="#152f43">100</text>
+  <text x="591" y="139" font-size="21" text-anchor="middle" fill="#152f43" font-weight="bold">Standard error (pp)</text>
+  <polyline points="434.00,357.00 488.00,387.00 512.00,327.00 422.00,315.00 434.00,357.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="488.00,387.00 578.00,375.00 602.00,309.00 512.00,327.00 488.00,387.00" fill="#267c8a" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="578.00,375.00 680.00,393.00 674.00,327.00 602.00,309.00 578.00,375.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="680.00,393.00 734.00,369.00 752.00,303.00 674.00,327.00 680.00,393.00" fill="#aed9d9" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="422.00,315.00 512.00,327.00 500.00,243.00 440.00,225.00 422.00,315.00" fill="#aed9d9" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="512.00,327.00 602.00,309.00 572.00,225.00 500.00,243.00 512.00,327.00" fill="#aed9d9" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="602.00,309.00 674.00,327.00 662.00,261.00 572.00,225.00 602.00,309.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="674.00,327.00 752.00,303.00 764.00,237.00 662.00,261.00 674.00,327.00" fill="#e4f2f3" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="440.00,225.00 500.00,243.00 518.00,171.00 470.00,183.00 440.00,225.00" fill="#aed9d9" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="500.00,243.00 572.00,225.00 596.00,189.00 518.00,171.00 500.00,243.00" fill="#aed9d9" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="572.00,225.00 662.00,261.00 662.00,165.00 596.00,189.00 572.00,225.00" fill="#64b7b6" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="662.00,261.00 764.00,237.00 734.00,195.00 662.00,165.00 662.00,261.00" fill="#124062" stroke="white" stroke-width="2" stroke-linejoin="round" />
+  <text x="464.0" y="352.5" font-size="16" text-anchor="middle" fill="#152f43">4.7</text>
+  <text x="545.0" y="355.5" font-size="16" text-anchor="middle" fill="white">6.3</text>
+  <text x="633.5" y="357.0" font-size="16" text-anchor="middle" fill="#152f43">4.2</text>
+  <text x="710.0" y="354.0" font-size="16" text-anchor="middle" fill="#152f43">2.4</text>
+  <text x="468.5" y="283.5" font-size="16" text-anchor="middle" fill="#152f43">4.0</text>
+  <text x="546.5" y="282.0" font-size="16" text-anchor="middle" fill="#152f43">3.0</text>
+  <text x="627.5" y="286.5" font-size="16" text-anchor="middle" fill="#152f43">4.3</text>
+  <text x="713.0" y="288.0" font-size="16" text-anchor="middle" fill="#152f43">1.6</text>
+  <text x="482.0" y="211.5" font-size="16" text-anchor="middle" fill="#152f43">3.2</text>
+  <text x="546.5" y="213.0" font-size="16" text-anchor="middle" fill="#152f43">2.4</text>
+  <text x="623.0" y="216.0" font-size="16" text-anchor="middle" fill="#152f43">5.0</text>
+  <text x="705.5" y="220.5" font-size="16" text-anchor="middle" fill="white">10.3</text>
+  <rect x="442" y="429" width="60" height="16" fill="#e4f2f3" />
+  <text x="442" y="468" font-size="16" text-anchor="middle" fill="#152f43">0</text>
+  <rect x="502" y="429" width="60" height="16" fill="#aed9d9" />
+  <text x="502" y="468" font-size="16" text-anchor="middle" fill="#152f43">2</text>
+  <rect x="562" y="429" width="60" height="16" fill="#64b7b6" />
+  <text x="562" y="468" font-size="16" text-anchor="middle" fill="#152f43">4</text>
+  <rect x="622" y="429" width="60" height="16" fill="#267c8a" />
+  <text x="622" y="468" font-size="16" text-anchor="middle" fill="#152f43">6</text>
+  <rect x="682" y="429" width="60" height="16" fill="#124062" />
+  <text x="682" y="468" font-size="16" text-anchor="middle" fill="#152f43">8</text>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Passenger views of city transit</title>
+  <desc>The zero line bisects neutral responses. Each row totals 100%. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Passenger views of city transit</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">The zero line bisects neutral responses. Each row totals 100%.</text>
+  <circle cx="52" cy="103" r="6" fill="#be530f" fill-opacity="1" />
+  <text x="65" y="108" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Strongly disagree</text>
+  <circle cx="201" cy="103" r="6" fill="#f2b760" fill-opacity="1" />
+  <text x="214" y="108" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Disagree</text>
+  <circle cx="350" cy="103" r="6" fill="#cdd9e2" fill-opacity="1" />
+  <text x="363" y="108" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Neutral</text>
+  <circle cx="499" cy="103" r="6" fill="#91d6ca" fill-opacity="1" />
+  <text x="512" y="108" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Agree</text>
+  <circle cx="648" cy="103" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="661" y="108" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Strongly agree</text>
+  <line x1="140" y1="137" x2="140" y2="415" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="140" y="436" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">-80</text>
+  <line x1="276" y1="137" x2="276" y2="415" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="276" y="436" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">-40</text>
+  <line x1="412" y1="137" x2="412" y2="415" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="412" y="436" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="548" y1="137" x2="548" y2="415" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="548" y="436" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">40</text>
+  <line x1="684" y1="137" x2="684" y2="415" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="684" y="436" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">80</text>
+  <line x1="752" y1="137" x2="752" y2="415" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="752" y="436" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">100</text>
+  <line x1="140" y1="415" x2="752" y2="415" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="446" y="462" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Response share (%)</text>
+  <text x="124" y="168" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Safety</text>
+  <rect x="347.4" y="147" width="13.6" height="32" fill="#be530f" />
+  <rect x="361" y="147" width="27.2" height="32" fill="#f2b760" />
+  <text x="374.6" y="168" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">8</text>
+  <rect x="388.2" y="147" width="47.6" height="32" fill="#cdd9e2" />
+  <rect x="435.8" y="147" width="153" height="32" fill="#91d6ca" />
+  <text x="512.3" y="168" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">45</text>
+  <rect x="588.8" y="147" width="98.6" height="32" fill="#00766e" />
+  <text x="638.1" y="168" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">29</text>
+  <text x="124" y="223" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Comfort</text>
+  <rect x="316.8" y="202" width="17" height="32" fill="#be530f" />
+  <rect x="333.8" y="202" width="47.6" height="32" fill="#f2b760" />
+  <text x="357.6" y="223" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">14</text>
+  <rect x="381.4" y="202" width="61.2" height="32" fill="#cdd9e2" />
+  <rect x="442.6" y="202" width="132.6" height="32" fill="#91d6ca" />
+  <text x="508.9" y="223" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">39</text>
+  <rect x="575.2" y="202" width="81.6" height="32" fill="#00766e" />
+  <text x="616" y="223" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">24</text>
+  <text x="124" y="278" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Reliability</text>
+  <rect x="269.2" y="257" width="51" height="32" fill="#be530f" />
+  <text x="294.7" y="278" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">15</text>
+  <rect x="320.2" y="257" width="57.8" height="32" fill="#f2b760" />
+  <text x="349.1" y="278" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">17</text>
+  <rect x="378" y="257" width="68" height="32" fill="#cdd9e2" />
+  <rect x="446" y="257" width="115.6" height="32" fill="#91d6ca" />
+  <text x="503.8" y="278" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">34</text>
+  <rect x="561.6" y="257" width="47.6" height="32" fill="#00766e" />
+  <text x="585.4" y="278" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">14</text>
+  <text x="124" y="333" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Access</text>
+  <rect x="216.5" y="312" width="44.2" height="32" fill="#be530f" />
+  <text x="238.6" y="333" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">13</text>
+  <rect x="260.7" y="312" width="122.4" height="32" fill="#f2b760" />
+  <text x="321.9" y="333" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">36</text>
+  <rect x="383.1" y="312" width="57.8" height="32" fill="#cdd9e2" />
+  <rect x="440.9" y="312" width="78.2" height="32" fill="#91d6ca" />
+  <text x="480" y="333" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">23</text>
+  <rect x="519.1" y="312" width="37.4" height="32" fill="#00766e" />
+  <text x="537.8" y="333" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">11</text>
+  <text x="124" y="388" text-anchor="end" fill="#163149" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Price</text>
+  <rect x="185.9" y="367" width="78.2" height="32" fill="#be530f" />
+  <text x="225" y="388" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">23</text>
+  <rect x="264.1" y="367" width="122.4" height="32" fill="#f2b760" />
+  <text x="325.3" y="388" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">36</text>
+  <rect x="386.5" y="367" width="51" height="32" fill="#cdd9e2" />
+  <rect x="437.5" y="367" width="61.2" height="32" fill="#91d6ca" />
+  <text x="468.1" y="388" text-anchor="middle" fill="#163149" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">18</text>
+  <rect x="498.7" y="367" width="27.2" height="32" fill="#00766e" />
+  <text x="512.3" y="388" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">8</text>
+  <line x1="412" y1="136" x2="412" y2="415" stroke="#163149" stroke-width="1.3" stroke-dasharray="none" />
+</svg>

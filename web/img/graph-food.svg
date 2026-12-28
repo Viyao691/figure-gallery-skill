@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Feeding links in a wetland</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Feeding links in a wetland</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Arrows run from resource to consumer. Line width scales with the square root of flux.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Fluxes are synthetic feeding rates in grams per day. Only selected links are shown.</text>
+<text x="35.00" y="397.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Producers</text>
+<text x="35.00" y="276.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Grazers</text>
+<text x="35.00" y="155.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Predators</text>
+<path d="M249.50,369.00L249.50,297.00" stroke="#496375" stroke-width="5.06" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M242.21,309.18L249.50,294.00L256.79,309.18Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M288.09,369.00L411.34,295.54" stroke="#496375" stroke-width="3.58" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M402.06,295.07L413.91,294.00L407.33,303.92Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M452.50,369.00L452.50,297.00" stroke="#496375" stroke-width="4.23" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M446.40,306.70L452.50,294.00L458.60,306.70Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M655.50,369.00L655.50,297.00" stroke="#496375" stroke-width="4.80" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M648.59,308.40L655.50,294.00L662.41,308.40Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M616.91,369.00L493.66,295.54" stroke="#496375" stroke-width="2.26" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M497.22,303.24L491.09,294.00L502.13,295.00Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M259.15,248.00L289.44,175.77" stroke="#496375" stroke-width="3.20" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M282.31,180.37L290.60,173.00L291.16,184.08Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M423.56,248.00L331.54,174.87" stroke="#496375" stroke-width="4.23" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M335.34,185.67L329.19,173.00L342.92,176.13Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M481.44,248.00L573.46,174.87" stroke="#496375" stroke-width="2.77" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M564.99,175.46L575.81,173.00L570.97,182.98Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<path d="M645.85,248.00L615.56,175.77" stroke="#496375" stroke-width="3.58" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M613.80,184.89L614.40,173.00L623.30,180.91Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<rect x="186.50" y="370.00" width="126.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="249.50" y="397.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Algae</text>
+<rect x="389.50" y="370.00" width="126.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="452.50" y="397.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Reeds</text>
+<rect x="592.50" y="370.00" width="126.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="655.50" y="397.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Duckweed</text>
+<rect x="186.50" y="249.00" width="126.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="249.50" y="276.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Snails</text>
+<rect x="389.50" y="249.00" width="126.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="452.50" y="276.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Insects</text>
+<rect x="592.50" y="249.00" width="126.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="655.50" y="276.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Tadpoles</text>
+<rect x="237.25" y="128.00" width="126.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="300.25" y="155.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Fish</text>
+<rect x="541.75" y="128.00" width="126.00" height="44.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="604.75" y="155.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Herons</text>
+</svg>

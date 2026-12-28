@@ -1,0 +1,860 @@
+{
+  "mech-hysteresis": {
+    "title": "Energy loss in a compression cycle",
+    "subtitle": "The two branches trace one cycle at fixed compression increments.",
+    "note": "Shaded area gives the trapezoidal estimate of energy dissipated per cycle.",
+    "mm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "loading": [
+      0,
+      17,
+      31,
+      42,
+      51,
+      58,
+      64,
+      71,
+      80
+    ],
+    "unloading": [
+      0,
+      4,
+      8,
+      12,
+      17,
+      24,
+      36,
+      53,
+      80
+    ]
+  },
+  "mech-contact": {
+    "title": "Normal pressure across a contact strip",
+    "subtitle": "A rounded body presses against a support over a finite width.",
+    "note": "The right panel enlarges the strip. The assumed pressure follows a semiellipse.",
+    "a": 3,
+    "peak": 80
+  },
+  "mech-timing": {
+    "title": "Sampling around two stimulus pulses",
+    "subtitle": "The stimulus, sample times and analysis windows share one clock.",
+    "note": "Vertical shading marks stimulus exposure. Dots mark individual readings.",
+    "seconds": 60,
+    "pulses": [
+      [
+        5,
+        15
+      ],
+      [
+        35,
+        45
+      ]
+    ],
+    "samples": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60
+    ],
+    "windows": [
+      [
+        5,
+        22
+      ],
+      [
+        35,
+        52
+      ]
+    ]
+  },
+  "mech-circuit": {
+    "title": "Charging an ideal RC circuit",
+    "subtitle": "A voltage step is applied at zero time to an initially discharged capacitor.",
+    "note": "The marker indicates the voltage one time constant after the step.",
+    "V": 4,
+    "kOhm": 100,
+    "uF": 10
+  },
+  "mech-ecosystem": {
+    "title": "Water pathways across a wetland",
+    "subtitle": "A landscape section connects forested uplands, a channel and a marsh.",
+    "note": "Solid and dashed arrows distinguish surface runoff from subsurface flow.",
+    "trees": [
+      [
+        72,
+        277,
+        68
+      ],
+      [
+        109,
+        266,
+        91
+      ],
+      [
+        154,
+        261,
+        76
+      ],
+      [
+        201,
+        270,
+        64
+      ]
+    ],
+    "reeds": [
+      [
+        451,
+        340
+      ],
+      [
+        513,
+        328
+      ],
+      [
+        570,
+        321
+      ],
+      [
+        706,
+        328
+      ]
+    ],
+    "zones": [
+      "Upland",
+      "Channel",
+      "Marsh"
+    ],
+    "ground": "Seepage",
+    "water": "Runoff"
+  },
+  "mech-cutaway": {
+    "title": "Layers beneath a forest plot",
+    "subtitle": "A cut corner exposes the depth and order of three subsurface layers.",
+    "note": "Vertical thicknesses are proportional to depth. Horizontal distances are schematic.",
+    "layers": [
+      [
+        "Sand",
+        4
+      ],
+      [
+        "Aquifer",
+        8
+      ],
+      [
+        "Clay",
+        4
+      ]
+    ]
+  },
+  "mech-threshold": {
+    "title": "From intensity to a binary mask",
+    "subtitle": "Three overlapping spots form a synthetic test field.",
+    "note": "Orange pixels meet or exceed the cutoff. The mask retains those same pixels.",
+    "pixels": 20,
+    "spots": [
+      [
+        6,
+        6,
+        2.8,
+        0.92
+      ],
+      [
+        13,
+        11,
+        3.4,
+        0.85
+      ],
+      [
+        5,
+        14,
+        1.7,
+        0.65
+      ]
+    ],
+    "cut": 0.5,
+    "labels": [
+      "A    Input",
+      "B    Threshold",
+      "C    Output"
+    ]
+  },
+  "mech-balance": {
+    "title": "Monthly water balance for a lake",
+    "subtitle": "All volumes are converted to equivalent depths over the same lake area.",
+    "note": "Storage change equals rain and inflow less evaporation and outflow.",
+    "inputs": [
+      84,
+      16
+    ],
+    "outputs": [
+      35,
+      53
+    ],
+    "labels": [
+      "Rain",
+      "Evaporation",
+      "Inlet",
+      "Outlet"
+    ]
+  },
+  "mech-quadrats": {
+    "title": "Counting individuals in selected cells",
+    "subtitle": "Each point marks an individual. The highlighted cells form the sample.",
+    "note": "Cell coordinates are listed as column then row, starting at the upper left.",
+    "n": 6,
+    "selected": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "points": [
+      [
+        0.75,
+        0.61
+      ],
+      [
+        1.79,
+        0.38
+      ],
+      [
+        2.35,
+        0.5
+      ],
+      [
+        4.57,
+        0.4
+      ],
+      [
+        5.5,
+        0.6
+      ],
+      [
+        0.57,
+        1.62
+      ],
+      [
+        1.5699999999999998,
+        1.37
+      ],
+      [
+        2.67,
+        1.63
+      ],
+      [
+        3.46,
+        1.56
+      ],
+      [
+        5.28,
+        1.38
+      ],
+      [
+        1.33,
+        2.23
+      ],
+      [
+        2.2,
+        2.51
+      ],
+      [
+        3.77,
+        2.6
+      ],
+      [
+        4.68,
+        2.34
+      ],
+      [
+        0.56,
+        3.8
+      ],
+      [
+        2.56,
+        3.58
+      ],
+      [
+        3.33,
+        3.66
+      ],
+      [
+        4.47,
+        3.41
+      ],
+      [
+        5.65,
+        3.7199999999999998
+      ],
+      [
+        0.26,
+        4.25
+      ],
+      [
+        1.33,
+        4.58
+      ],
+      [
+        3.73,
+        4.58
+      ],
+      [
+        4.3,
+        4.6899999999999995
+      ],
+      [
+        5.67,
+        4.6
+      ],
+      [
+        0.72,
+        5.31
+      ],
+      [
+        1.46,
+        5.32
+      ],
+      [
+        2.38,
+        5.79
+      ],
+      [
+        4.6,
+        5.45
+      ],
+      [
+        5.63,
+        5.6
+      ],
+      [
+        0.29,
+        1.32
+      ],
+      [
+        0.83,
+        1.7
+      ],
+      [
+        2.43,
+        1.17
+      ],
+      [
+        4.22,
+        2.72
+      ],
+      [
+        5.25,
+        4.19
+      ],
+      [
+        3.78,
+        5.78
+      ]
+    ]
+  },
+  "mech-hull": {
+    "title": "A contour and its convex hull",
+    "subtitle": "Both panels use the same ordered set of boundary samples.",
+    "note": "Orange marks the extra region enclosed when inward bends are bridged.",
+    "outline": [
+      [
+        83,
+        252
+      ],
+      [
+        116,
+        182
+      ],
+      [
+        183,
+        155
+      ],
+      [
+        211,
+        225
+      ],
+      [
+        271,
+        193
+      ],
+      [
+        315,
+        219
+      ],
+      [
+        293,
+        278
+      ],
+      [
+        342,
+        326
+      ],
+      [
+        285,
+        384
+      ],
+      [
+        219,
+        372
+      ],
+      [
+        192,
+        316
+      ],
+      [
+        155,
+        376
+      ],
+      [
+        93,
+        348
+      ],
+      [
+        142,
+        277
+      ]
+    ]
+  },
+  "mech-choice": {
+    "title": "Choosing a move from a local grid",
+    "subtitle": "Start at S and compare scores one step away in the four cardinal directions.",
+    "note": "The ranking excludes diagonals and the starting cell. Higher scores are better.",
+    "side": 56,
+    "origin": [
+      2,
+      2
+    ],
+    "moves": [
+      "North",
+      "West",
+      "Stay",
+      "East",
+      "South"
+    ],
+    "values": [
+      [
+        1,
+        4,
+        3,
+        2,
+        4
+      ],
+      [
+        3,
+        5,
+        7,
+        3,
+        6
+      ],
+      [
+        2,
+        4,
+        1,
+        9,
+        6
+      ],
+      [
+        7,
+        2,
+        6,
+        4,
+        3
+      ],
+      [
+        5,
+        9,
+        2,
+        7,
+        3
+      ]
+    ]
+  },
+  "mech-cutoff": {
+    "title": "Which rays pass through an aperture?",
+    "subtitle": "A point source emits rays at a range of angles toward a vertical screen.",
+    "note": "The amber band shows the full transmission cone for a thin aperture.",
+    "stop_x": 402,
+    "opening": [
+      226,
+      316
+    ],
+    "angles": [
+      -20,
+      -15,
+      -11,
+      -8,
+      -4,
+      0,
+      4,
+      8,
+      11,
+      15,
+      20
+    ],
+    "labels": [
+      "Point source",
+      "Aperture",
+      "Screen"
+    ]
+  },
+  "mech-framing": {
+    "title": "An enlarged view of a particle cluster",
+    "subtitle": "The outline selects the same particles in both panels.",
+    "note": "The two scale bars represent the same physical length at different magnifications.",
+    "window": [
+      149,
+      43,
+      80,
+      80
+    ],
+    "zoom": 3,
+    "scale": 30,
+    "particles": [
+      [
+        34,
+        43,
+        16
+      ],
+      [
+        93,
+        75,
+        23
+      ],
+      [
+        176,
+        64,
+        11
+      ],
+      [
+        208,
+        67,
+        8
+      ],
+      [
+        198,
+        91,
+        10
+      ],
+      [
+        169,
+        89,
+        7
+      ],
+      [
+        288,
+        83,
+        12
+      ],
+      [
+        317,
+        122,
+        16
+      ],
+      [
+        45,
+        135,
+        9
+      ],
+      [
+        126,
+        153,
+        19
+      ],
+      [
+        179,
+        188,
+        17
+      ],
+      [
+        241,
+        169,
+        8
+      ],
+      [
+        269,
+        200,
+        14
+      ],
+      [
+        106,
+        44,
+        6
+      ]
+    ]
+  },
+  "mech-predation": {
+    "title": "Cover and pursuit in shallow water",
+    "subtitle": "Vegetated shallows border an exposed feeding area.",
+    "note": "The dashed path depicts one possible pursuit. Positions are illustrative.",
+    "reeds": [
+      [
+        79,
+        328,
+        80
+      ],
+      [
+        121,
+        323,
+        125
+      ],
+      [
+        154,
+        323,
+        111
+      ],
+      [
+        186,
+        326,
+        142
+      ],
+      [
+        235,
+        341,
+        104
+      ],
+      [
+        286,
+        357,
+        158
+      ],
+      [
+        320,
+        366,
+        91
+      ]
+    ],
+    "prey": [
+      [
+        130,
+        242,
+        25
+      ],
+      [
+        196,
+        275,
+        26
+      ],
+      [
+        257,
+        240,
+        29
+      ],
+      [
+        372,
+        313,
+        31
+      ],
+      [
+        403,
+        233,
+        30
+      ],
+      [
+        465,
+        201,
+        25
+      ],
+      [
+        492,
+        289,
+        32
+      ]
+    ],
+    "predator": [
+      656,
+      265
+    ],
+    "target": [
+      427,
+      233
+    ],
+    "zones": [
+      "Vegetated refuge",
+      "Open water"
+    ],
+    "legend": [
+      "Cover",
+      "Prey",
+      "Predator"
+    ]
+  },
+  "mech-projection": {
+    "title": "Overlap between projected shadows",
+    "subtitle": "Parallel rays project two vertical screens onto a horizontal surface.",
+    "note": "The lower strips separate the two footprints. Orange marks their intersection.",
+    "blocks": [
+      [
+        177,
+        184
+      ],
+      [
+        379,
+        130
+      ]
+    ],
+    "run": 1.65,
+    "names": [
+      "A",
+      "B"
+    ]
+  },
+  "mech-velocity": {
+    "title": "Relative motion in a shared frame",
+    "subtitle": "Velocity components are given in the east and north directions, in that order.",
+    "note": "The arrow from the tip of B to the tip of A gives the velocity of A relative to B.",
+    "vA": [
+      7,
+      3
+    ],
+    "vB": [
+      2,
+      5
+    ],
+    "px_per_unit": 43
+  },
+  "mech-terrain": {
+    "title": "Sunlit slopes and terrain shadows",
+    "subtitle": "Light enters from the left along a uniformly sampled elevation profile.",
+    "note": "Blue wedges extend from obstructing slopes until the light meets the ground again.",
+    "elevation": [
+      10,
+      18,
+      54,
+      73,
+      58,
+      19,
+      26,
+      39,
+      36,
+      47,
+      64,
+      29,
+      16,
+      12,
+      30,
+      40,
+      13
+    ],
+    "spacing": 18,
+    "altitude": 21
+  },
+  "mech-intervention": {
+    "title": "A stand before and after thinning",
+    "subtitle": "Tree positions are aligned across treatment stages.",
+    "note": "Stumps mark removed stems. Small green crowns represent subsequent recruitment.",
+    "phases": [
+      "A    Baseline",
+      "B    Thinning",
+      "C    Regrowth"
+    ],
+    "years": [
+      0,
+      1,
+      5
+    ],
+    "heights": [
+      [
+        119,
+        150,
+        97,
+        135,
+        154
+      ],
+      [
+        119,
+        0,
+        97,
+        0,
+        154
+      ],
+      [
+        144,
+        73,
+        119,
+        0,
+        171
+      ]
+    ]
+  },
+  "mech-vessel": {
+    "title": "Hydrostatic pressure at three depths",
+    "subtitle": "Each sensor depth is measured downward from the open liquid surface.",
+    "note": "Gauge pressure is the product of density, gravitational acceleration and depth.",
+    "height_m": 4,
+    "density": 1000,
+    "g": 9.81,
+    "depths_m": [
+      0.5,
+      1.75,
+      3.25
+    ]
+  },
+  "mech-profile": {
+    "title": "Cut and fill along a reference grade",
+    "subtitle": "The horizontal design level divides the observed profile into cut and fill regions.",
+    "note": "Straight segments interpolate between adjacent observations.",
+    "spacing": 5,
+    "height": [
+      8,
+      12,
+      17,
+      14,
+      8,
+      6,
+      3,
+      7,
+      9,
+      14,
+      13,
+      8,
+      5
+    ],
+    "limit": 20,
+    "reference": 10
+  },
+  "mech-apparatus": {
+    "title": "A constant flow into a receiver",
+    "subtitle": "A pump transfers liquid from a feed tank into an initially empty receiver.",
+    "note": "The dashed line marks usable capacity. Collection stops at this limit.",
+    "capacity_l": 20,
+    "liters_per_min": 1.5,
+    "minutes": 8
+  }
+}

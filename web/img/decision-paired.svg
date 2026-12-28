@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Paired scores and the margin of victory</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Paired scores and the margin of victory</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each row compares two methods on the same case. Higher scores are better.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">A case counts as a win only if its score difference strictly exceeds the required lead.</text>
+<text x="195.00" y="128.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">A    Score difference</text>
+<path d="M206.00,147.00L206.00,383.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="73.00" y="165.00" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S02</text>
+<path d="M206.00,160.00L141.00,160.00" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="141.00" cy="160.00" r="5" fill="#bd512d" stroke="none" stroke-width="1"/>
+<text x="73.00" y="188.44" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S07</text>
+<path d="M206.00,183.44L193.00,183.44" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="193.00" cy="183.44" r="5" fill="#bd512d" stroke="none" stroke-width="1"/>
+<text x="73.00" y="211.89" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S05</text>
+<path d="M206.00,206.89L206.00,206.89" stroke="#496375" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="206.00" cy="206.89" r="5" fill="#496375" stroke="none" stroke-width="1"/>
+<text x="73.00" y="235.33" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S01</text>
+<path d="M206.00,230.33L232.00,230.33" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="232.00" cy="230.33" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="73.00" y="258.78" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S06</text>
+<path d="M206.00,253.78L232.00,253.78" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="232.00" cy="253.78" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="73.00" y="282.22" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S04</text>
+<path d="M206.00,277.22L245.00,277.22" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="245.00" cy="277.22" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="73.00" y="305.67" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S10</text>
+<path d="M206.00,300.67L258.00,300.67" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="258.00" cy="300.67" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="73.00" y="329.11" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S09</text>
+<path d="M206.00,324.11L271.00,324.11" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="271.00" cy="324.11" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="73.00" y="352.56" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S08</text>
+<path d="M206.00,347.56L297.00,347.56" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="297.00" cy="347.56" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="73.00" y="376.00" text-anchor="end" fill="#173247" font-size="14" font-weight="400">S03</text>
+<path d="M206.00,371.00L323.00,371.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="323.00" cy="371.00" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="102.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">-8</text>
+<text x="154.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">-4</text>
+<text x="206.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="258.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">4</text>
+<text x="310.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">8</text>
+<text x="206.00" y="436.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Score A − score B</text>
+<text x="465.00" y="129.00" text-anchor="start" fill="#173247" font-size="16" font-weight="700">B    Win rate (%)</text>
+<text x="465.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="520.80" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">2</text>
+<text x="576.60" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">4</text>
+<text x="632.40" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">6</text>
+<text x="688.20" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">8</text>
+<text x="744.00" y="407.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">10</text>
+<path d="M465.00,383.00L744.00,383.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="453.00" y="388.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">0</text>
+<path d="M465.00,325.75L744.00,325.75" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="453.00" y="330.75" text-anchor="end" fill="#496375" font-size="14" font-weight="400">25</text>
+<path d="M465.00,268.50L744.00,268.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="453.00" y="273.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">50</text>
+<path d="M465.00,211.25L744.00,211.25" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="453.00" y="216.25" text-anchor="end" fill="#496375" font-size="14" font-weight="400">75</text>
+<path d="M465.00,154.00L744.00,154.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="453.00" y="159.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">100</text>
+<path d="M465.00,154.00L465.00,383.00L744.00,383.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="604.50" y="436.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Required lead</text>
+<path d="M465.00,222.70L520.80,222.70L520.80,268.50L548.70,268.50L548.70,291.40L576.60,291.40L576.60,314.30L604.50,314.30L604.50,337.20L660.30,337.20L660.30,360.10L716.10,360.10L716.10,383.00L744.00,383.00" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="465.00" cy="222.70" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="520.80" cy="268.50" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="548.70" cy="291.40" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="576.60" cy="314.30" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="604.50" cy="337.20" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="660.30" cy="360.10" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+<circle cx="716.10" cy="383.00" r="4.5" fill="#087b74" stroke="none" stroke-width="1"/>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "title": "Water allocation by district",
+  "_demo": true,
+  "unit": "million m³",
+  "supplies": [
+    "Lake",
+    "Aquifer"
+  ],
+  "districts": [
+    "North",
+    "Central",
+    "South"
+  ],
+  "uses": [
+    "Irrigation",
+    "Households",
+    "Industry"
+  ],
+  "supply_by_district": [
+    [
+      32,
+      18,
+      10
+    ],
+    [
+      4,
+      21,
+      15
+    ]
+  ],
+  "district_by_use": [
+    [
+      24,
+      9,
+      3
+    ],
+    [
+      18,
+      12,
+      9
+    ],
+    [
+      8,
+      10,
+      7
+    ]
+  ]
+}

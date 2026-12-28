@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Where the input energy goes</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Where the input energy goes</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Energy entering a conversion unit and its three output streams, in MWh.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The thickness of each branch is proportional to its energy content.</text>
+<text x="38.00" y="239.00" text-anchor="start" fill="#087b74" font-size="18" font-weight="700">Grid input</text>
+<text x="38.00" y="268.00" text-anchor="start" fill="#173247" font-size="17" font-weight="400">100 MWh</text>
+<rect x="145.00" y="139.00" width="12.00" height="217.00" rx="0" fill="#087b74" stroke="none"/>
+<rect x="157.00" y="139.00" width="127.00" height="217.00" rx="0" fill="#d9efea" stroke="none"/>
+<rect x="284.00" y="139.00" width="12.00" height="217.00" rx="0" fill="#173247" stroke="none"/>
+<path d="M296,139C464,139 454,139 589,139v138.88C454,277.88 464,277.88 296,277.88Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="0.600" stroke-linejoin="round"/>
+<rect x="589.00" y="139.00" width="10.00" height="138.88" rx="0" fill="#087b74" stroke="none"/>
+<text x="613.00" y="213.44" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Useful work   64</text>
+<path d="M296,277.88C464,277.88 454,306.88 589,306.88v52.08C454,358.96 464,329.96 296,329.96Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="0.600" stroke-linejoin="round"/>
+<rect x="589.00" y="306.88" width="10.00" height="52.08" rx="0" fill="#345d99" stroke="none"/>
+<text x="613.00" y="337.92" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Heat   24</text>
+<path d="M296,329.96C464,329.96 454,387.96 589,387.96v26.04C454,414.0 464,356.0 296,356.0Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="0.600" stroke-linejoin="round"/>
+<rect x="589.00" y="387.96" width="10.00" height="26.04" rx="0" fill="#bd512d" stroke="none"/>
+<text x="613.00" y="405.98" text-anchor="start" fill="#173247" font-size="16" font-weight="700">Other loss   12</text>
+<text x="221.00" y="388.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">Converter</text>
+</svg>

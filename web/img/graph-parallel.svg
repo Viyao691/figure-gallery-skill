@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Sequential and parallel schedules</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Sequential and parallel schedules</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Task durations are fixed. The second schedule allows inspection to overlap with testing.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Numbers inside bars are durations in minutes. The vertical mark is the completion time.</text>
+<text x="42.00" y="123.00" text-anchor="start" fill="#173247" font-size="17" font-weight="700">A    Sequential</text>
+<text x="734.00" y="123.00" text-anchor="end" fill="#173247" font-size="16" font-weight="700">Finish at 56 min</text>
+<text x="160.00" y="159.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">Setup</text>
+<rect x="181.00" y="141.00" width="544.00" height="25.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="181.00" y="141.00" width="136.00" height="25.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="249.00" y="159.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">14</text>
+<text x="160.00" y="193.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">Testing</text>
+<rect x="181.00" y="175.00" width="544.00" height="25.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="317.00" y="175.00" width="242.86" height="25.00" rx="0" fill="#345d99" stroke="none"/>
+<text x="438.43" y="193.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">25</text>
+<text x="160.00" y="227.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">Inspection</text>
+<rect x="181.00" y="209.00" width="544.00" height="25.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="559.86" y="209.00" width="165.14" height="25.00" rx="0" fill="#bd512d" stroke="none"/>
+<text x="642.43" y="227.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">17</text>
+<path d="M725.00,133.00L725.00,241.00" stroke="#173247" stroke-width="1.60" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="42.00" y="290.00" text-anchor="start" fill="#173247" font-size="17" font-weight="700">B    Parallel</text>
+<text x="734.00" y="290.00" text-anchor="end" fill="#173247" font-size="16" font-weight="700">Finish at 39 min</text>
+<text x="160.00" y="326.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">Setup</text>
+<rect x="181.00" y="308.00" width="544.00" height="25.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="181.00" y="308.00" width="136.00" height="25.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="249.00" y="326.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">14</text>
+<text x="160.00" y="360.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">Testing</text>
+<rect x="181.00" y="342.00" width="544.00" height="25.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="317.00" y="342.00" width="242.86" height="25.00" rx="0" fill="#345d99" stroke="none"/>
+<text x="438.43" y="360.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">25</text>
+<text x="160.00" y="394.00" text-anchor="end" fill="#496375" font-size="15" font-weight="400">Inspection</text>
+<rect x="181.00" y="376.00" width="544.00" height="25.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<rect x="317.00" y="376.00" width="165.14" height="25.00" rx="0" fill="#bd512d" stroke="none"/>
+<text x="399.57" y="394.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">17</text>
+<path d="M559.86,300.00L559.86,408.00" stroke="#173247" stroke-width="1.60" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+</svg>

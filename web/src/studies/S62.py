@@ -1,0 +1,462 @@
+"""S62 · 分组行为指标与空间成像对照
+独立示例 · B 部分接近。使用模拟数据，仅用于看画法。
+Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7618107/figure/F4/
+
+python S62.py --write-example demo.json
+python S62.py --data demo.json --out result --format svg pdf png
+"""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from matplotlib import colors, patches, rc_context
+from matplotlib.figure import Figure
+from matplotlib.image import imread
+from matplotlib.lines import Line2D
+from matplotlib.path import Path as Shape
+from matplotlib.ticker import MaxNLocator
+
+INK, GRID, PAPER = "#243344", "#d6dee4", "#ffffff"
+STYLE = {"font.family": ["DejaVu Sans", "Microsoft YaHei"] if sys.platform == "win32" else ["DejaVu Sans"],
+         "font.size": 7.5, "axes.linewidth": .65, "axes.edgecolor": INK,
+         "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
+         "xtick.major.width": .55, "ytick.major.width": .55,
+         "xtick.major.size": 2.4, "ytick.major.size": 2.4,
+         "svg.fonttype": "none", "pdf.fonttype": 42, "ps.fonttype": 42,
+         "lines.solid_capstyle": "round", "legend.frameon": False}
+
+
+INK = "#181b1e"
+GRID = "#dfe1e4"
+STYLE.update({"font.family": ["Arial","DejaVu Sans","Microsoft YaHei"] if sys.platform=="win32" else ["DejaVu Sans"], "text.color":INK,"axes.labelcolor":INK,"xtick.color":INK,"ytick.color":INK,"axes.edgecolor":INK,"axes.linewidth":.73,"hatch.linewidth":.36,"savefig.facecolor":"white"})
+ID = 'S62'
+SEED = 1062
+PALETTE = ['#0000FE', '#00FF00', '#C4DCF8', '#FF74BD']
+SIZE = (8.417, 10.443)
+PANELS = [
+    ('a', 'splitFields', (0.012, 0.029, 0.975, 0.963)),
+]
+MARKS = [[]]
+DESIGN = {}
+
+
+def color(i):
+    return PALETTE[i % len(PALETTE)]
+
+
+def blend(a, b=PAPER, t=.5):
+    return (1 - t) * np.array(colors.to_rgb(a)) + t * np.array(colors.to_rgb(b))
+
+
+def scale(diverging=False, dark=False):
+    stops = [INK, color(1), color(0), "#ffd677", PAPER] if dark else (
+        [color(0), "#f6f7f6", color(1)] if diverging else ["#f6f8f9", blend(color(0)), color(0), blend(color(0), INK, .65)])
+    return colors.LinearSegmentedColormap.from_list("local", stops)
+
+
+def names(n, stem=""):
+    return [stem + (chr(65 + i) if i < 26 else str(i + 1)) for i in range(n)]
+
+
+def small(ax):
+    return ax.get_position().width * ax.figure.get_figwidth() < 2.35
+
+
+def schematic(ax):
+    ax.set(xlim=(0, 1), ylim=(0, 1))
+    ax.set_axis_off()
+
+
+def normalise(value):
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.generic):
+        return value.item()
+    raise TypeError(type(value).__name__)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--write-example", type=Path, help="写出可编辑的 JSON 示例后退出")
+    parser.add_argument("--data", type=Path, help="按示例结构替换数据，确认全部换好后将 _demo 设为 false")
+    parser.add_argument("--out", type=Path, default=Path("figures"), help="输出目录")
+    parser.add_argument("--format", choices=("svg", "pdf", "png"), nargs="+", default=["svg", "pdf"])
+    args = parser.parse_args()
+    if args.write_example:
+        with args.write_example.open("x", encoding="utf-8") as handle:
+            json.dump(make_example(), handle, ensure_ascii=False, default=normalise, indent=2)
+        return
+    spec = json.loads(args.data.read_text("utf-8-sig")) if args.data else make_example()
+    root = args.data.parent if args.data else Path(".")
+    args.out.mkdir(parents=True, exist_ok=True)
+    stem = ID + ("_demo" if spec.get("_demo", False) else "")
+    with rc_context(STYLE):
+        fig = render(spec, root)
+        for extension in args.format:
+            target = args.out / (stem + "." + extension)
+            meta = {"Creator": None, "Date": None} if extension == "svg" else (
+                {"Creator": None, "Producer": None, "CreationDate": None} if extension == "pdf" else {"Software": None})
+            fig.savefig(target, dpi=300, metadata=meta)
+            print(target)
+
+
+def plate_rect(ax,box,label="",fc=PAPER,ec=INK,fs=8.23,lw=.71,r=.0,tc=INK,bold=False,z=2,rotation=0,pattern="-"):
+    x,y,w,h=box
+    style=dict(fc=fc,ec=ec,lw=lw,zorder=z,ls=pattern)
+    if r<0:a=patches.Ellipse((x+w/2,y+h/2),w,h,**style)
+    elif r==0:a=patches.Rectangle((x,y),w,h,**style)
+    else:a=patches.FancyBboxPatch((x,y),w,h,boxstyle=f"round,pad=0,rounding_size={r}",**style)
+    ax.add_patch(a)
+    if label:
+        ax.text(x+.5*w,y+.5*h,label,fontsize=fs,color=tc,ha="center",va="center",rotation=rotation,
+                weight="bold" if bold else "normal",zorder=z+.4,linespacing=1.16)
+    return a
+
+
+def wire(ax,pts,c=INK,lw=.851,head=6.53,ls="-",z=3,bend=0,alpha=1):
+    v=np.asarray(pts,float)
+    if len(v)>2 or not head:
+        ax.plot(*(v[:-1] if head else v).T,color=c,lw=lw,ls=ls,zorder=z,alpha=alpha)
+    if head:
+        ax.add_patch(patches.FancyArrowPatch(v[-2],v[-1],connectionstyle=f"arc3,rad={bend}",arrowstyle="-|>",
+                    mutation_scale=head,shrinkA=.0,shrinkB=.413,color=c,lw=lw,zorder=z,ls=ls,alpha=alpha))
+
+
+def sheet_note(ax,x,y,s,fs=8.41,c=INK,b=False,ha="center",va="center",rot=0,ital=False,z=4,**kw):
+    return ax.text(x,y,s,fontsize=fs,color=c,ha=ha,va=va,rotation=rot,style="italic" if ital else "normal",
+                  weight="bold" if b else "normal",zorder=z,**kw)
+
+
+def drawing_board(ax,w,h):
+    """制图坐标以左下为原点。矢量图元共享等比例坐标，字号另用点指定。"""
+    schematic(ax)
+    ax.set(xlim=(0,w),ylim=(0,h))
+    ax.set_aspect("equal",adjustable="box")
+
+
+def shape_fill(ax,v,fc,ec="none",lw=.58,z=2,alpha=1,ls="-"):
+    a=patches.Polygon(v,closed=True,fc=fc,ec=ec,lw=lw,zorder=z,alpha=alpha,linestyle=ls,joinstyle="round")
+    ax.add_patch(a)
+    return a
+
+
+def light_orb(ax,x,y,r,c,ry=None,edge=None,z=3,steps=5):
+    if ry is None:ry=r
+    for j in range(steps):
+        q=j/steps
+        ax.add_patch(patches.Ellipse((x-.229*r*q,y+.314*ry*q),2*r*(1-.813*q),2*ry*(1-.813*q),
+                    ec=(edge if edge is not None else blend(c,INK,.31)) if j==0 else "none",lw=.354,fc=blend(c,PAPER,.835*q**1.74),
+                    zorder=z+.012*j))
+
+
+def synthetic_categories(rng,centers,spread=1.8,n=9,groups=None,ylabel="Score",tones=None,view="mean"):
+    """每列一组原始样本，误差条默认为均值标准误。"""
+    return dict(names=groups or names(len(centers)),samples=[rng.normal(mu,spread,n) for mu in centers],
+               ylabel=ylabel,tones=tones or ["#9ba7af","#c94355"],view=view,error="sem")
+
+
+def individual_values(ax,d,fs=7.32):
+    """以同一批样本生成中心值、误差和点。配对按行对应；没有配对关系时不要连线。"""
+    seq=[vector(v,"逐组观测",2) for v in d["samples"]];n=len(seq)
+    if len(d["names"])!=n or not n:raise ValueError("需逐组提供名称和观测")
+    if "range" in d:
+        lo,hi=d["range"]
+        if any(a.min()<lo or a.max()>hi for a in seq):raise ValueError("观测超出声明范围，请核对单位和数据")
+    if d.get("paired") and len(set(map(len,seq)))!=1:raise ValueError("配对要求同序、等长的观测")
+    tones=d["tones"];view=d.get("view","mean");err=d.get("error","sem")
+    if err not in ("sem","sd","none"):raise ValueError("误差条请选 sem、sd 或 none")
+    if view not in ("mean","box","points","line","violin"):raise ValueError("未知组图形式")
+    t=np.arange(n)
+    if d.get("paired"):
+        ax.plot(t,np.array(seq),lw=.614,alpha=.638,c="#6b6c72",zorder=2.11)
+    for j,v in enumerate(seq):
+        tone=tones[j%len(tones)]
+        mean=np.mean(v);sd=np.std(v,ddof=1)
+        e=(sd/np.sqrt(len(v)) if err=="sem" else sd) if err!="none" else 0
+        if view=="box":
+            ax.boxplot(v,positions=[j],widths=.54,showfliers=False,patch_artist=True,manage_ticks=False,
+                       boxprops=dict(facecolor=blend(tone,PAPER,.635),edgecolor=INK,linewidth=.676),
+                       medianprops=dict(c=INK,lw=.899),whiskerprops=dict(lw=.763),capprops=dict(lw=.714))
+        if view=="violin" and np.ptp(v)>1e-11:
+            h=ax.violinplot([v],[j],widths=.767,showextrema=False)
+            h["bodies"][0].set(fc=blend(tone,PAPER,.362),ec=INK,lw=.671,alpha=.696)
+        if view=="mean":
+            ax.bar(j,mean,.58,fc=blend(tone,PAPER,d.get("fade",.341)),ec=INK,lw=.721,zorder=1.632)
+        if view!="box":
+            ax.errorbar(j,mean,yerr=e if e else None,fmt="_",ms=fs*1.67,elinewidth=.719,c=INK,lw=.761,mew=.772,capsize=1.961,zorder=3.912)
+        if d.get("points",True):
+            sizes=d.get("size",max(2.616,fs**2*.164/(1+len(v)/73)))
+            offset=(((np.arange(len(v))*.61803399+.57)%1)-.5)*(.127 if d.get("paired") else .369)
+            if len(v)<24:
+                ax.scatter(j+offset,v,fc=tone if d.get("solid") else PAPER,ec=INK if not d.get("solid") else tone,
+                           lw=.529,s=sizes*1.299,marker="os^D"[j%4],zorder=3.267)
+            else:
+                ax.scatter(j+offset,v,c=tone,lw=0,s=sizes,zorder=3.267,alpha=.784)
+    if view=="line":ax.plot(t,[np.mean(v) for v in seq],c=tones[0],lw=.987,zorder=2.236)
+    if d.get("zero") or min(min(s) for s in seq)<0<max(max(s) for s in seq):
+        ax.axhline(0,c=INK,lw=.477,zorder=1.78)
+    rotation=d.get("rotation",0)
+    ax.set_xticks(t,d["names"],rotation=rotation,ha="right" if rotation else "center",fontsize=fs*.945)
+    ax.set_xlim(-.638,n-.362);ax.tick_params(pad=1.344,length=2.516,labelsize=fs*.94)
+    ax.yaxis.set_major_locator(MaxNLocator(d.get("ticks",4)))
+    ax.margins(y=.144);axis_names(ax,d,fs)
+    for entry in d.get("brackets",[]):
+        low,high,h,label=entry
+        if not str(label).strip():continue
+        p=ax.get_xaxis_transform()
+        ax.plot([low,low,high,high],[h-.025,h,h,h-.025],c=INK,lw=.573,transform=p,clip_on=False)
+        ax.text((low+high)/2,h+.025,label,ha="center",va="bottom",fontsize=fs,transform=p)
+
+
+def individual_panel(ax,box,d,fs=7.32):
+    q=board_axis(ax,box,fs,False)
+    individual_values(q,d,fs)
+    return q
+
+
+def projection_demo(ax,box,seed,tones,side=0):
+    """彩色抽象形状用于图版预览，不能解读为解剖结构或定量影像。"""
+    x,y,w,h=box;rng=np.random.default_rng(seed)
+    t=np.linspace(0,2*np.pi,144)
+    u=np.cos(t)*.43+.047*np.cos(4*t)
+    if side%4 in [1,2]:
+        u+=.18*np.sin(2*t)*np.sin(t/2)**4
+    v=.368*np.sin(t)-.094*np.sin(2*t)+.046*np.cos(4*t)
+    if side%4>1:u=-u
+    p=np.c_[x+w*(.5+u),y+h*(.518+v)]
+    f=shape_fill(ax,p,tones[0],tones[-1],.643,z=1.623)
+    for j in range(31):
+        a=(j+.5)/31
+        s=np.linspace(0,1,55)
+        q=x+w*(a+.081*np.sin(s*5.481+5*a)+.023*np.cos(s*11.62))
+        b=y+h*(s+.081*np.sin(31*s+7*a))
+        c=blend(tones[0],tones[1],rng.uniform(.13,.992))
+        art,=ax.plot(q,b,c=c,lw=rng.uniform(.84,2.159),zorder=1.756)
+        art.set_clip_path(f)
+    if side%4 in (1,2):plate_rect(ax,[x+.324*w,y+.267*h,.36*w,.311*h],fc=PAPER,ec=tones[1],r=-1,lw=.591,z=2.024)
+
+
+def board_axis(ax,box,fs=6.75,frame=False,ticks=4):
+    left,bottom,width,height=box
+    u,v=ax.get_xlim();x,y=ax.get_ylim()
+    b=subpanel(ax,[(left-u)/(v-u),(bottom-x)/(y-x),width/(v-u),height/(y-x)],fs,frame,ticks)
+    b.set_zorder(5);return b
+
+
+def tinted_poly(ax,v,c1,c2,horiz=False,edge="none",lw=.46,z=1.04,steps=61):
+    """以矢量色带沿坐标方向填充自定义轮廓，保留可编辑的外缘。"""
+    from matplotlib.collections import PolyCollection
+    p=np.array(v);mask=shape_fill(ax,p,c1,edge,lw,z)
+    low=p.min(axis=0);high=p.max(axis=0);scale=high-low
+    xx=np.linspace(.0,1.,steps+1)
+    out=np.array([[[0,s],[1,s],[1,t+.013],[0,t+.013]] for s,t in zip(xx,xx[1:])])
+    if horiz:out=out[:,:,::-1]
+    f=PolyCollection(out*scale+low,fc=[blend(c1,c2,t) for t in xx[:-1]],ec="none",lw=0,zorder=z+.011)
+    f.set_clip_path(mask);ax.add_collection(f)
+    if edge!="none":shape_fill(ax,p,"none",edge,lw,z+.02)
+    return mask
+
+
+def asset_slot(name,required=True,fit="contain"):
+    """路径和来源记录随 JSON 走。演示图只提供矢量图层示例。"""
+    return dict(role=name,image="",source="",required=required,fit=fit)
+
+
+def local_asset(asset,root):
+    """从输入表同目录或其子目录读取位图，不跟随指向外部的链接。"""
+    value=asset.get("image","")
+    if not isinstance(value,str) or not value.strip():
+        raise ValueError("请提供当前项目素材 "+str(asset.get("role","")))
+    p=Path(value)
+    base=Path(root).resolve()
+    if p.is_absolute() or p.drive or ".." in p.parts or ":" in value:
+        raise ValueError("请把素材放在输入 JSON 旁，用相对路径引用")
+    path=(base/p).resolve()
+    if not path.is_relative_to(base) or path.suffix.lower() not in {".png",".jpg",".jpeg",".tif",".tiff",".bmp"}:
+        raise ValueError("请使用本地 PNG、JPEG、BMP 或 TIFF 文件")
+    arr=imread(path)
+    if arr.ndim not in (2,3) or min(arr.shape[:2])<1:raise ValueError("无法读取图片像素 "+value)
+    return arr
+
+
+def place_asset(ax,d,asset,box,mask=None,z=2.6):
+    """实拍图等比例显示，可选择保留完整图幅或裁至版心。返回每像素宽度和实际位置。"""
+    if not asset.get("image"):
+        if asset.get("required",True) and not d.get("_demo"):
+            raise ValueError("正式出图需提供本题素材 "+str(asset.get("role","")))
+        return None
+    if not d.get("_demo") and not str(asset.get("source") or "").strip():
+        raise ValueError("请在 source 记录素材的取得方式或来源 "+str(asset.get("role","")))
+    arr=local_asset(asset,d.get("_root","."))
+    ph,pw=arr.shape[:2];x,y,w,h=box
+    if asset.get("fit","contain") not in ("contain","cover"):raise ValueError("fit 请用 contain 或 cover")
+    a=(max if asset.get("fit")=="cover" else min)(w/pw,h/ph)
+    x0=x+(w-a*pw)/2;y0=y+(h-a*ph)/2
+    p=ax.imshow(arr,extent=(x0,x0+pw*a,y0,y0+ph*a),origin="upper",interpolation="none",
+                cmap="gray",aspect=ax.get_aspect(),zorder=z)
+    if mask is None:mask=patches.Rectangle((x,y),w,h,transform=ax.transData)
+    p.set_clip_path(mask)
+    if asset.get("scale_pixels") is not None:
+        length=float(asset["scale_pixels"])*a
+        if not 0<length<=.87*min(w,pw*a) or not asset.get("scale_label"):
+            raise ValueError("请核对标尺像素宽度、原图尺寸与实际标注")
+        x1=max(x,x0)+.057*min(w,pw*a);y1=max(y,y0)+.067*min(h,ph*a)
+        c=asset.get("scale_color",PAPER)
+        wire(ax,[(x1,y1),(x1+length,y1)],c,2.162,0,z=z+.044)
+        sheet_note(ax,x1,y1+.036*min(h,ph*a),asset["scale_label"],asset.get("scale_font",7.02),c,
+                   ha="left",va="bottom",z=z+.075)
+    return dict(scale=a,extent=(x0,y0,pw*a,ph*a),pixels=[pw,ph])
+
+
+def artwork(ax,d,k,box,z=2.6,r=0):
+    """必需的影像格。正式出图不绘制示教底图，仅允许载入自有素材。"""
+    asset=dict(d["assets"][k],required=True)
+    mask=None
+    if r:mask=plate_rect(ax,box,fc="none",ec="none",r=r,z=z-.01)
+    return place_asset(ax,d,asset,box,mask,z)
+
+
+def media_slots(names,fit="cover"):
+    return [asset_slot(name,True,fit) for name in names]
+
+
+def panel_stamp(ax,x,y,s,fs=10,c=INK,back=None,va="top",z=6):
+    args=dict(bbox=dict(fc=back,ec="none",pad=1.83)) if back else {}
+    sheet_note(ax,x,y,s,fs,c,True,ha="left",va=va,z=z,**args)
+
+
+def sample_splitFields(rng):
+    tests = []
+    for j, centers in enumerate([[0.68, 0.32, -0.1], [0.42], [14, -49, 20, -31]]):
+        entry = synthetic_categories(rng, centers, 0.136 if j < 2 else 13.58, 7, tones=['#c5c5c5', '#f3a134', '#e3e5e7'] if not j else ['#ed941e', '#f8c472'], groups=[['All', 'Left', 'Right'], ['I – II'], ['A', 'B', 'C', 'D']][j], ylabel='Mean score' if j < 2 else 'Change (%)')
+        entry['ylim'] = [-1.1, 1.48] if j < 2 else [-102, 102]
+        entry['zero'] = True
+        entry['size'] = 16.8
+        tests.append(entry)
+    return dict(a=dict(tests=tests, assets=media_slots(['Map ' + str(j + 1) for j in range(8)], 'contain'), heading=['Comparison of responses', 'Regional clustering'], seed=int(rng.integers(79000)), labels=['Set I', 'Set II', 'Group 1', 'Group 1', 'Group 2', 'Group 2', 'Group 3', 'Group 4'], colors=['#61bc27', '#d956ce', '#3654e6', '#5624b5', '#fdc3eb'], positions=rng.uniform(0.21, 0.79, (8, 2))))
+
+
+def draw_splitFields(ax,d,i):
+    drawing_board(ax,396,486)
+    for j,(y,h) in enumerate([(250,217),(3,222)]):
+        plate_rect(ax,[2,y,392,h],fc="none",ec="#99999d",lw=1.481,z=.513)
+        sheet_note(ax,198,y+h,d["heading"][j],13.372,bbox=dict(fc=PAPER,ec="none",pad=3.115))
+    for j,box in enumerate([[54,283,74,140],[176,283,62,140],[287,283,95,140]]):
+        panel_stamp(ax,box[0]-42,447,"ABC"[j],13.685)
+        individual_panel(ax,box,d["tests"][j],8.681)
+    for j,(a,b) in enumerate([(33,150),(168,150),(33,76),(168,76),(280,76),(33,18),(168,18),(280,18)]):
+        box=[a,b,101,49];col=d["colors"][max(j-1,0)%5]
+        if not artwork(ax,d,j,box):
+            plate_rect(ax,box,fc="#1c1a21",ec="none",z=.614)
+            projection_demo(ax,[a+6,b+1,89,46],d["seed"]+j,["#bebfc1","#818285"],j)
+            for k,u in enumerate(d["positions"][j]):
+                light_orb(ax,a+u*101,b+31,6.78,col if j<2 else "#ef8521",ry=7.342,z=3.016)
+        plate_rect(ax,box,fc="none",ec=col if j>=2 else INK,lw=1.529,z=3.189)
+        sheet_note(ax,a,b-2,d["labels"][j],7.851,ha="left",va="top",z=3.217)
+    panel_stamp(ax,11,200,"D",11.673);panel_stamp(ax,145,200,"E",11.673)
+    tinted_poly(ax,[(281,173),(381,173),(381,186),(281,186)],"#c64055","#f6ee30",horiz=True)
+    sheet_note(ax,330,164,"Low           High",7.891)
+
+
+def page_sample():
+    """生成固定随机种子的可编辑演示值。"""
+    doc = EXAMPLE(np.random.default_rng(SEED))
+    doc["_demo"] = True
+    return doc
+
+
+def page_check(spec):
+    if not isinstance(spec,dict):
+        raise ValueError("需要按面板组织的 JSON 输入")
+    if type(spec.get("_demo")) is not bool:
+        raise ValueError("_demo 需为布尔值")
+    for key,kind,rect in PANELS:
+        if not isinstance(spec.get(key),dict):
+            raise ValueError("缺少面板 "+key)
+    json.dumps(spec,default=normalise,allow_nan=False)
+
+
+def page_paint(ax,data,index=0):
+    """在指定轴内画一个组件。面板定位和字母标注由调用方设置。"""
+    key,kind,rect=PANELS[index]
+    with rc_context(STYLE):
+        fs=data.get('font',DESIGN.get('font',7.7))
+        if getattr(ax,"name","rectilinear")=="rectilinear":
+            ax.spines[["top","right"]].set_visible(False)
+            ax.xaxis.set_major_locator(MaxNLocator(5))
+            ax.yaxis.set_major_locator(MaxNLocator(5))
+        ax.tick_params(labelsize=fs,pad=2)
+        ax.set_axisbelow(True)
+        DRAW[kind](ax,data,index)
+        return ax
+
+
+def page_data(spec,index,root=Path(".")):
+    """读取本面板和它引用的同页字段。演示标记与素材目录统一取自整页。"""
+    key,kind,rect=PANELS[index]
+    d=dict(spec[key])
+    d.update(_demo=spec.get("_demo",False),_root=root)
+    return d
+
+
+def page_render(spec,root=Path(".")):
+    """只按给出的数据绘制。相对素材路径以输入文件所在目录为准。"""
+    page_check(spec)
+    demo=spec["_demo"]
+    with rc_context(STYLE):
+        fig=Figure(figsize=SIZE,facecolor=PAPER)
+        for i,(key,kind,rect) in enumerate(PANELS):
+            d=page_data(spec,i,root)
+            ax=fig.add_axes(rect,projection=DESIGN.get("proj",{}).get(kind))
+            page_paint(ax,d,i)
+            if MARKS[i]:
+                x,y,*label=MARKS[i]
+                default=label[0] if label else key.upper() if ID.startswith("S") else key
+                fig.text(x,y,d.get("panel_label",default),fontsize=d.get("letter_size",DESIGN.get('letter',10)),
+                         va="top",weight="bold",color=DESIGN.get('letter_color',INK))
+        if DESIGN.get("same_y"):
+            limits=np.array([ax.get_ylim() for ax in fig.axes]);lo,hi=limits.min(),limits.max()
+            for a in fig.axes:a.set_ylim(lo,hi)
+        if demo:
+            fig.text(.99,.036/SIZE[1],ID+"   /   "+"DEMO DATA",
+                     ha="right",va="bottom",color="#596b77",fontsize=DESIGN.get("foot",6.2))
+        return fig
+
+
+def vector(values,label='数据',minimum=1):
+    arr=np.asarray(values,float)
+    if arr.ndim!=1 or len(arr)<minimum or not np.isfinite(arr).all():
+        raise ValueError(label+" 应是一维有限数值，长度至少为 "+str(minimum))
+    return arr
+
+
+def axis_names(ax,d,fs=8.3):
+    if d.get('xlabel'):ax.set_xlabel(d['xlabel'],fontsize=fs,labelpad=2.7)
+    if d.get('ylabel'):ax.set_ylabel(d['ylabel'],fontsize=fs,labelpad=2.7)
+    if d.get('title'):ax.set_title(d['title'],fontsize=d.get('title_size',fs),pad=d.get('pad',4),weight=d.get('weight','normal'))
+    if 'xlim' in d:ax.set_xlim(*d['xlim'])
+    if 'ylim' in d:ax.set_ylim(*d['ylim'])
+
+
+def subpanel(ax,box,fs=6.8,frame=False,ticks=4):
+    a=ax.inset_axes(box)
+    if not frame:a.spines[["top","right"]].set_visible(False)
+    a.xaxis.set_major_locator(MaxNLocator(ticks))
+    a.yaxis.set_major_locator(MaxNLocator(ticks))
+    a.tick_params(length=1.95,width=.55,pad=1.53,labelsize=fs)
+    a.spines[:].set_linewidth(.621)
+    return a
+
+
+DRAW = {
+    'splitFields': draw_splitFields,
+}
+EXAMPLE = sample_splitFields
+make_example = page_sample
+render = page_render
+
+
+if __name__ == "__main__":
+    main()

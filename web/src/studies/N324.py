@@ -1,0 +1,378 @@
+"""N324 · 章鱼触腕与分布式感知
+独立示例 · B 部分接近。使用模拟数据，仅用于看画法。
+Reference: https://www.nature.com/articles/s42256-026-01230-y/figures/1
+
+python N324.py --write-example demo.json
+python N324.py --data demo.json --out result --format svg pdf png
+"""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from matplotlib import colors, patches, rc_context
+from matplotlib.figure import Figure
+from matplotlib.image import imread
+from matplotlib.lines import Line2D
+from matplotlib.path import Path as Shape
+from matplotlib.ticker import MaxNLocator
+
+INK, GRID, PAPER = "#243344", "#d6dee4", "#ffffff"
+STYLE = {"font.family": ["DejaVu Sans", "Microsoft YaHei"] if sys.platform == "win32" else ["DejaVu Sans"],
+         "font.size": 7.5, "axes.linewidth": .65, "axes.edgecolor": INK,
+         "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
+         "xtick.major.width": .55, "ytick.major.width": .55,
+         "xtick.major.size": 2.4, "ytick.major.size": 2.4,
+         "svg.fonttype": "none", "pdf.fonttype": 42, "ps.fonttype": 42,
+         "lines.solid_capstyle": "round", "legend.frameon": False}
+
+
+INK = "#181b1e"
+GRID = "#dfe1e4"
+STYLE.update({"font.family": ["Arial","DejaVu Sans","Microsoft YaHei"] if sys.platform=="win32" else ["DejaVu Sans"], "text.color":INK,"axes.labelcolor":INK,"xtick.color":INK,"ytick.color":INK,"axes.edgecolor":INK,"axes.linewidth":.73,"hatch.linewidth":.36,"savefig.facecolor":"white"})
+ID = 'N324'
+SEED = 324
+PALETTE = ['#486999', '#A52936', '#FF4649', '#96C8FB']
+SIZE = (12.05, 8.814)
+PANELS = [
+    ('a', 'bendingStudy', (0.006, 0.03, 0.989, 0.961)),
+]
+MARKS = [[]]
+DESIGN = {}
+
+
+def color(i):
+    return PALETTE[i % len(PALETTE)]
+
+
+def blend(a, b=PAPER, t=.5):
+    return (1 - t) * np.array(colors.to_rgb(a)) + t * np.array(colors.to_rgb(b))
+
+
+def scale(diverging=False, dark=False):
+    stops = [INK, color(1), color(0), "#ffd677", PAPER] if dark else (
+        [color(0), "#f6f7f6", color(1)] if diverging else ["#f6f8f9", blend(color(0)), color(0), blend(color(0), INK, .65)])
+    return colors.LinearSegmentedColormap.from_list("local", stops)
+
+
+def names(n, stem=""):
+    return [stem + (chr(65 + i) if i < 26 else str(i + 1)) for i in range(n)]
+
+
+def small(ax):
+    return ax.get_position().width * ax.figure.get_figwidth() < 2.35
+
+
+def schematic(ax):
+    ax.set(xlim=(0, 1), ylim=(0, 1))
+    ax.set_axis_off()
+
+
+def normalise(value):
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.generic):
+        return value.item()
+    raise TypeError(type(value).__name__)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--write-example", type=Path, help="写出可编辑的 JSON 示例后退出")
+    parser.add_argument("--data", type=Path, help="按示例结构替换数据，确认全部换好后将 _demo 设为 false")
+    parser.add_argument("--out", type=Path, default=Path("figures"), help="输出目录")
+    parser.add_argument("--format", choices=("svg", "pdf", "png"), nargs="+", default=["svg", "pdf"])
+    args = parser.parse_args()
+    if args.write_example:
+        with args.write_example.open("x", encoding="utf-8") as handle:
+            json.dump(make_example(), handle, ensure_ascii=False, default=normalise, indent=2)
+        return
+    spec = json.loads(args.data.read_text("utf-8-sig")) if args.data else make_example()
+    root = args.data.parent if args.data else Path(".")
+    args.out.mkdir(parents=True, exist_ok=True)
+    stem = ID + ("_demo" if spec.get("_demo", False) else "")
+    with rc_context(STYLE):
+        fig = render(spec, root)
+        for extension in args.format:
+            target = args.out / (stem + "." + extension)
+            meta = {"Creator": None, "Date": None} if extension == "svg" else (
+                {"Creator": None, "Producer": None, "CreationDate": None} if extension == "pdf" else {"Software": None})
+            fig.savefig(target, dpi=300, metadata=meta)
+            print(target)
+
+
+def plate_rect(ax,box,label="",fc=PAPER,ec=INK,fs=8.23,lw=.71,r=.0,tc=INK,bold=False,z=2,rotation=0,pattern="-"):
+    x,y,w,h=box
+    style=dict(fc=fc,ec=ec,lw=lw,zorder=z,ls=pattern)
+    if r<0:a=patches.Ellipse((x+w/2,y+h/2),w,h,**style)
+    elif r==0:a=patches.Rectangle((x,y),w,h,**style)
+    else:a=patches.FancyBboxPatch((x,y),w,h,boxstyle=f"round,pad=0,rounding_size={r}",**style)
+    ax.add_patch(a)
+    if label:
+        ax.text(x+.5*w,y+.5*h,label,fontsize=fs,color=tc,ha="center",va="center",rotation=rotation,
+                weight="bold" if bold else "normal",zorder=z+.4,linespacing=1.16)
+    return a
+
+
+def wire(ax,pts,c=INK,lw=.851,head=6.53,ls="-",z=3,bend=0,alpha=1):
+    v=np.asarray(pts,float)
+    if len(v)>2 or not head:
+        ax.plot(*(v[:-1] if head else v).T,color=c,lw=lw,ls=ls,zorder=z,alpha=alpha)
+    if head:
+        ax.add_patch(patches.FancyArrowPatch(v[-2],v[-1],connectionstyle=f"arc3,rad={bend}",arrowstyle="-|>",
+                    mutation_scale=head,shrinkA=.0,shrinkB=.413,color=c,lw=lw,zorder=z,ls=ls,alpha=alpha))
+
+
+def sheet_note(ax,x,y,s,fs=8.41,c=INK,b=False,ha="center",va="center",rot=0,ital=False,z=4,**kw):
+    return ax.text(x,y,s,fontsize=fs,color=c,ha=ha,va=va,rotation=rot,style="italic" if ital else "normal",
+                  weight="bold" if b else "normal",zorder=z,**kw)
+
+
+def drawing_board(ax,w,h):
+    """制图坐标以左下为原点。矢量图元共享等比例坐标，字号另用点指定。"""
+    schematic(ax)
+    ax.set(xlim=(0,w),ylim=(0,h))
+    ax.set_aspect("equal",adjustable="box")
+
+
+def shape_fill(ax,v,fc,ec="none",lw=.58,z=2,alpha=1,ls="-"):
+    a=patches.Polygon(v,closed=True,fc=fc,ec=ec,lw=lw,zorder=z,alpha=alpha,linestyle=ls,joinstyle="round")
+    ax.add_patch(a)
+    return a
+
+
+def light_orb(ax,x,y,r,c,ry=None,edge=None,z=3,steps=5):
+    if ry is None:ry=r
+    for j in range(steps):
+        q=j/steps
+        ax.add_patch(patches.Ellipse((x-.229*r*q,y+.314*ry*q),2*r*(1-.813*q),2*ry*(1-.813*q),
+                    ec=(edge if edge is not None else blend(c,INK,.31)) if j==0 else "none",lw=.354,fc=blend(c,PAPER,.835*q**1.74),
+                    zorder=z+.012*j))
+
+
+def sinuous_line(ax,p,widths,c,c2,edge,z,spots=False):
+    from matplotlib.collections import PolyCollection
+    points=np.asarray(p,float)
+    n=np.gradient(points,axis=0)[:,::-1]*[-1,1];n=n/np.maximum(1.e-6,np.linalg.norm(n,axis=1)[:,None])
+    t=np.linspace(0,1,len(n))
+    for j in range(6):
+        v=.51*n*np.array(widths)[:,None]*(1-.154*j)
+        a=points-v;b=points+v
+        fc=blend(c,c2,.15*j)
+        shape_fill(ax,np.r_[a,b[::-1]],fc,edge if not j else "none",.471,z+j*.0151)
+    if spots:
+        u=points+n*np.asarray(widths)[:,None]*.276
+        ax.scatter(*u[::6].T,s=(np.array(widths)[::6]*.173)**2,c="#eabda8",ec=edge,lw=.374,zorder=z+.13)
+
+
+def sample_bendingStudy(rng):
+    return dict(a=dict(assets=media_slots(['Ribbed actuator'], 'contain'), curvature=[23, 66, 102, 137, 163, 218, 256, 312], samples=[32, 19, 12, 9], seed=int(rng.integers(70000)), captions=['Bending', 'Twist', 'Curvature', 'Cross section', 'Sensor carrier', 'Cable', 'Small view']))
+
+
+def draw_bendingStudy(ax,d,i):
+    drawing_board(ax,646,457)
+    tinted_poly(ax,[[1,177],[645,177],[645,452],[1,452]],"#1c455b","#416cb8",z=.514)
+    rng=np.random.default_rng(d["seed"])
+    ax.scatter(rng.uniform(1,645,2181),rng.uniform(178,451,2181),c=PAPER,lw=0,s=rng.uniform(.1,4.96,2181),alpha=.133,zorder=.655)
+    c=np.array([309,327])
+    for k,turn in enumerate(d["curvature"]):
+        theta=np.deg2rad(turn);u=np.array([np.cos(theta),np.sin(theta)])
+        t=np.linspace(0,1,179);v=u[::-1]*[1,-1]
+        length=95+30*abs(u[0])
+        phase=(1 if k%2 else -1)
+        p=c+(t*length)[:,None]*u+np.sin(7.33*t)[:,None]*phase*v*(6+17*t[:,None])
+        p[-73:]+=np.c_[np.cos(np.linspace(0,6.25,73))-1,np.sin(np.linspace(0,6.25,73))]*np.linspace(0,20,73)[:,None]
+        sinuous_line(ax,p,np.linspace(26,2,len(t)),"#78233c","#df7978",INK,1.06+k*.144,True)
+    light_orb(ax,*c,27,"#a14359",ry=40,edge=INK,z=2.468)
+    for s in [-1,1]:light_orb(ax,c[0]+s*18,c[1]+9,4.854,"#f8d092",z=2.69)
+    for x0,turn in [(47,1.1),(490,.11),(558,-.6)]:
+        t=np.linspace(0,1,127)
+        p=np.c_[x0+29*np.sin(6*t)*turn+31*t,427-129*t**1.39]
+        sinuous_line(ax,p,np.linspace(19,3,len(t)),"#e5272b","#ff7770","#904046",2.461)
+        plate_rect(ax,[x0-15,422,31,15],fc="#dfdfda",ec=PAPER,r=2,z=2.85)
+    plate_rect(ax,[4,143,166,166],r=-1,lw=.883,z=3.017)
+    t=np.linspace(0,1,211)
+    sinuous_line(ax,np.c_[24+133*t,222+29*np.cos(6.41*t+.33)],19-12*t,"#802037","#da817f",INK,3.18,True)
+    for j,(x,y) in enumerate([(160,422),(433,237),(599,419)]):sheet_note(ax,x,y,d["captions"][j],8.666,PAPER,z=4.972)
+    for j,(x,y) in enumerate([(4,451),(5,150),(201,165),(525,161)]):panel_stamp(ax,x,y,"abcd"[j],11.44,back=PAPER)
+    plate_rect(ax,[8,6,177,131],fc="#fbfbfc",ec="#5386a0")
+    for j in range(4):plate_rect(ax,[68+j*6,26+j*6,70-12*j,88-12*j],fc="none",ec=["#e0c2c5","#a5797e","#626283","#ca7558"][j],r=-1)
+    for j in range(8):
+        t=j*np.pi*.25
+        wire(ax,[(103,69),(103+44*np.cos(t),69+40*np.sin(t))],"#493f40",.641,0)
+    light_orb(ax,103,69,8.172,"#f14c44")
+    sheet_note(ax,91,126,d["captions"][3],8.279)
+    for j,r in enumerate(d["samples"]):light_orb(ax,258+48*j,144,r*.434,"#752752",ry=7.154)
+    p=np.c_[np.linspace(213,465,101),np.linspace(47,117,101)]
+    sinuous_line(ax,p,np.linspace(64,6,101),"#86131c","#ec2226",INK,2.316)
+    for j in range(8):
+        u=229+j*29;v=54+j*8
+        wire(ax,[(u-3,v+19),(u,v+29),(u+3,v-19)],INK,2.763,0,z=2.713)
+    for a,b,c,k in [(335,22,267,4),(446,43,409,5)]:
+        sheet_note(ax,a,b,d["captions"][k],8.27)
+        wire(ax,[(a,b+4),(c,83)],INK,.741,5.17,z=3.42)
+    if not artwork(ax,d,0,[527,6,112,149],1.51):
+        tinted_poly(ax,[[527,6],[639,6],[639,155],[527,155]],"#448d89","#26394c")
+        t=np.linspace(0,1,193)
+        p=np.c_[586+33*np.sin(12.61*t)*(1-.63*t),139-118*t]
+        sinuous_line(ax,p,np.linspace(29,5,len(p)),"#d73548","#ff8d91",INK,2.867,True)
+
+
+def tinted_poly(ax,v,c1,c2,horiz=False,edge="none",lw=.46,z=1.04,steps=61):
+    """以矢量色带沿坐标方向填充自定义轮廓，保留可编辑的外缘。"""
+    from matplotlib.collections import PolyCollection
+    p=np.array(v);mask=shape_fill(ax,p,c1,edge,lw,z)
+    low=p.min(axis=0);high=p.max(axis=0);scale=high-low
+    xx=np.linspace(.0,1.,steps+1)
+    out=np.array([[[0,s],[1,s],[1,t+.013],[0,t+.013]] for s,t in zip(xx,xx[1:])])
+    if horiz:out=out[:,:,::-1]
+    f=PolyCollection(out*scale+low,fc=[blend(c1,c2,t) for t in xx[:-1]],ec="none",lw=0,zorder=z+.011)
+    f.set_clip_path(mask);ax.add_collection(f)
+    if edge!="none":shape_fill(ax,p,"none",edge,lw,z+.02)
+    return mask
+
+
+def asset_slot(name,required=True,fit="contain"):
+    """路径和来源记录随 JSON 走。演示图只提供矢量图层示例。"""
+    return dict(role=name,image="",source="",required=required,fit=fit)
+
+
+def local_asset(asset,root):
+    """从输入表同目录或其子目录读取位图，不跟随指向外部的链接。"""
+    value=asset.get("image","")
+    if not isinstance(value,str) or not value.strip():
+        raise ValueError("请提供当前项目素材 "+str(asset.get("role","")))
+    p=Path(value)
+    base=Path(root).resolve()
+    if p.is_absolute() or p.drive or ".." in p.parts or ":" in value:
+        raise ValueError("请把素材放在输入 JSON 旁，用相对路径引用")
+    path=(base/p).resolve()
+    if not path.is_relative_to(base) or path.suffix.lower() not in {".png",".jpg",".jpeg",".tif",".tiff",".bmp"}:
+        raise ValueError("请使用本地 PNG、JPEG、BMP 或 TIFF 文件")
+    arr=imread(path)
+    if arr.ndim not in (2,3) or min(arr.shape[:2])<1:raise ValueError("无法读取图片像素 "+value)
+    return arr
+
+
+def place_asset(ax,d,asset,box,mask=None,z=2.6):
+    """实拍图等比例显示，可选择保留完整图幅或裁至版心。返回每像素宽度和实际位置。"""
+    if not asset.get("image"):
+        if asset.get("required",True) and not d.get("_demo"):
+            raise ValueError("正式出图需提供本题素材 "+str(asset.get("role","")))
+        return None
+    if not d.get("_demo") and not str(asset.get("source") or "").strip():
+        raise ValueError("请在 source 记录素材的取得方式或来源 "+str(asset.get("role","")))
+    arr=local_asset(asset,d.get("_root","."))
+    ph,pw=arr.shape[:2];x,y,w,h=box
+    if asset.get("fit","contain") not in ("contain","cover"):raise ValueError("fit 请用 contain 或 cover")
+    a=(max if asset.get("fit")=="cover" else min)(w/pw,h/ph)
+    x0=x+(w-a*pw)/2;y0=y+(h-a*ph)/2
+    p=ax.imshow(arr,extent=(x0,x0+pw*a,y0,y0+ph*a),origin="upper",interpolation="none",
+                cmap="gray",aspect=ax.get_aspect(),zorder=z)
+    if mask is None:mask=patches.Rectangle((x,y),w,h,transform=ax.transData)
+    p.set_clip_path(mask)
+    if asset.get("scale_pixels") is not None:
+        length=float(asset["scale_pixels"])*a
+        if not 0<length<=.87*min(w,pw*a) or not asset.get("scale_label"):
+            raise ValueError("请核对标尺像素宽度、原图尺寸与实际标注")
+        x1=max(x,x0)+.057*min(w,pw*a);y1=max(y,y0)+.067*min(h,ph*a)
+        c=asset.get("scale_color",PAPER)
+        wire(ax,[(x1,y1),(x1+length,y1)],c,2.162,0,z=z+.044)
+        sheet_note(ax,x1,y1+.036*min(h,ph*a),asset["scale_label"],asset.get("scale_font",7.02),c,
+                   ha="left",va="bottom",z=z+.075)
+    return dict(scale=a,extent=(x0,y0,pw*a,ph*a),pixels=[pw,ph])
+
+
+def artwork(ax,d,k,box,z=2.6,r=0):
+    """必需的影像格。正式出图不绘制示教底图，仅允许载入自有素材。"""
+    asset=dict(d["assets"][k],required=True)
+    mask=None
+    if r:mask=plate_rect(ax,box,fc="none",ec="none",r=r,z=z-.01)
+    return place_asset(ax,d,asset,box,mask,z)
+
+
+def media_slots(names,fit="cover"):
+    return [asset_slot(name,True,fit) for name in names]
+
+
+def panel_stamp(ax,x,y,s,fs=10,c=INK,back=None,va="top",z=6):
+    args=dict(bbox=dict(fc=back,ec="none",pad=1.83)) if back else {}
+    sheet_note(ax,x,y,s,fs,c,True,ha="left",va=va,z=z,**args)
+
+
+def page_sample():
+    """生成固定随机种子的可编辑演示值。"""
+    doc = EXAMPLE(np.random.default_rng(SEED))
+    doc["_demo"] = True
+    return doc
+
+
+def page_check(spec):
+    if not isinstance(spec,dict):
+        raise ValueError("需要按面板组织的 JSON 输入")
+    if type(spec.get("_demo")) is not bool:
+        raise ValueError("_demo 需为布尔值")
+    for key,kind,rect in PANELS:
+        if not isinstance(spec.get(key),dict):
+            raise ValueError("缺少面板 "+key)
+    json.dumps(spec,default=normalise,allow_nan=False)
+
+
+def page_paint(ax,data,index=0):
+    """在指定轴内画一个组件。面板定位和字母标注由调用方设置。"""
+    key,kind,rect=PANELS[index]
+    with rc_context(STYLE):
+        fs=data.get('font',DESIGN.get('font',7.7))
+        if getattr(ax,"name","rectilinear")=="rectilinear":
+            ax.spines[["top","right"]].set_visible(False)
+            ax.xaxis.set_major_locator(MaxNLocator(5))
+            ax.yaxis.set_major_locator(MaxNLocator(5))
+        ax.tick_params(labelsize=fs,pad=2)
+        ax.set_axisbelow(True)
+        DRAW[kind](ax,data,index)
+        return ax
+
+
+def page_data(spec,index,root=Path(".")):
+    """读取本面板和它引用的同页字段。演示标记与素材目录统一取自整页。"""
+    key,kind,rect=PANELS[index]
+    d=dict(spec[key])
+    d.update(_demo=spec.get("_demo",False),_root=root)
+    return d
+
+
+def page_render(spec,root=Path(".")):
+    """只按给出的数据绘制。相对素材路径以输入文件所在目录为准。"""
+    page_check(spec)
+    demo=spec["_demo"]
+    with rc_context(STYLE):
+        fig=Figure(figsize=SIZE,facecolor=PAPER)
+        for i,(key,kind,rect) in enumerate(PANELS):
+            d=page_data(spec,i,root)
+            ax=fig.add_axes(rect,projection=DESIGN.get("proj",{}).get(kind))
+            page_paint(ax,d,i)
+            if MARKS[i]:
+                x,y,*label=MARKS[i]
+                default=label[0] if label else key.upper() if ID.startswith("S") else key
+                fig.text(x,y,d.get("panel_label",default),fontsize=d.get("letter_size",DESIGN.get('letter',10)),
+                         va="top",weight="bold",color=DESIGN.get('letter_color',INK))
+        if DESIGN.get("same_y"):
+            limits=np.array([ax.get_ylim() for ax in fig.axes]);lo,hi=limits.min(),limits.max()
+            for a in fig.axes:a.set_ylim(lo,hi)
+        if demo:
+            fig.text(.99,.036/SIZE[1],ID+"   /   "+"DEMO DATA",
+                     ha="right",va="bottom",color="#596b77",fontsize=DESIGN.get("foot",6.2))
+        return fig
+
+
+DRAW = {
+    'bendingStudy': draw_bendingStudy,
+}
+EXAMPLE = sample_bendingStudy
+make_example = page_sample
+render = page_render
+
+
+if __name__ == "__main__":
+    main()

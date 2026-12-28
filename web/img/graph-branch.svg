@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Sorting batches by inspection result</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Sorting batches by inspection result</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Apply the first rule before checking the second. Every batch has one terminal action.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The thresholds refer to measured defect rates in a synthetic inspection sample.</text>
+<path d="M56,174l126,-55 126,55 -126,55Z" stroke="#345d99" stroke-width="1.60" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<text x="182.00" y="179.00" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Defects &gt; 8%?</text>
+<path d="M302,322l112,-53 112,53 -112,53Z" stroke="#345d99" stroke-width="1.60" fill="#e3ecfb" opacity="1.000" stroke-linejoin="round"/>
+<text x="414.00" y="327.00" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Above 2%?</text>
+<path d="M308.00,174.00L574.00,174.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M567.00,169.20L577.00,174.00L567.00,178.80Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="446.00" y="160.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="400">Yes</text>
+<path d="M182.00,229.00L182.00,322.00L302.00,322.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M292.00,317.20L302.00,322.00L292.00,326.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="204.00" y="277.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">No</text>
+<path d="M526.00,322.00L555.00,322.00L555.00,270.00L577.00,270.00" stroke="#087b74" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M567.00,265.20L577.00,270.00L567.00,274.80Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<text x="522.00" y="264.00" text-anchor="middle" fill="#087b74" font-size="16" font-weight="400">Yes</text>
+<path d="M414.00,375.00L414.00,414.00L577.00,414.00" stroke="#496375" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M567.00,409.20L577.00,414.00L567.00,418.80Z" stroke="none" stroke-width="0.00" fill="#496375" opacity="1.000" stroke-linejoin="round"/>
+<text x="510.00" y="402.00" text-anchor="middle" fill="#496375" font-size="16" font-weight="400">No</text>
+<rect x="578.50" y="152.00" width="175.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="666.00" y="179.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Reject</text>
+<rect x="578.50" y="248.00" width="175.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="666.00" y="275.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Inspect again</text>
+<rect x="578.50" y="392.00" width="175.00" height="44.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="666.00" y="419.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Release</text>
+</svg>

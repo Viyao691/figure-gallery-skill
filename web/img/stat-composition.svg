@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>How people reach the campus</title>
+  <desc>Each row represents all trips in that month. Labels show mode shares. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">How people reach the campus</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Each row represents all trips in that month. Labels show mode shares.</text>
+  <circle cx="144" cy="99" r="6" fill="#00766e" fill-opacity="1" />
+  <text x="157" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Walk</text>
+  <circle cx="289" cy="99" r="6" fill="#365cac" fill-opacity="1" />
+  <text x="302" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Bicycle</text>
+  <circle cx="434" cy="99" r="6" fill="#be530f" fill-opacity="1" />
+  <text x="447" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Rail</text>
+  <circle cx="579" cy="99" r="6" fill="#8a4f8f" fill-opacity="1" />
+  <text x="592" y="104" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Car</text>
+  <line x1="142" y1="133" x2="142" y2="423" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="142" y="444" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="263.6" y1="133" x2="263.6" y2="423" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="263.6" y="444" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">20</text>
+  <line x1="385.2" y1="133" x2="385.2" y2="423" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="385.2" y="444" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">40</text>
+  <line x1="506.8" y1="133" x2="506.8" y2="423" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="506.8" y="444" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">60</text>
+  <line x1="628.4" y1="133" x2="628.4" y2="423" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="628.4" y="444" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">80</text>
+  <line x1="750" y1="133" x2="750" y2="423" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="750" y="444" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">100</text>
+  <line x1="142" y1="423" x2="750" y2="423" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="446" y="470" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Share of trips (%)</text>
+  <text x="122" y="174" text-anchor="end" fill="#163149" font-size="16" font-weight="400" font-family="Arial, Helvetica, sans-serif">January</text>
+  <rect x="142" y="147" width="231.04" height="42" fill="#00766e" />
+  <text x="257.52" y="173" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">38%</text>
+  <rect x="373.04" y="147" width="194.56" height="42" fill="#365cac" />
+  <text x="470.32" y="173" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">32%</text>
+  <rect x="567.6" y="147" width="145.92" height="42" fill="#be530f" />
+  <text x="640.56" y="173" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">24%</text>
+  <rect x="713.52" y="147" width="36.48" height="42" fill="#8a4f8f" />
+  <text x="731.76" y="173" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">6%</text>
+  <text x="122" y="246" text-anchor="end" fill="#163149" font-size="16" font-weight="400" font-family="Arial, Helvetica, sans-serif">March</text>
+  <rect x="142" y="219" width="279.68" height="42" fill="#00766e" />
+  <text x="281.84" y="245" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">46%</text>
+  <rect x="421.68" y="219" width="176.32" height="42" fill="#365cac" />
+  <text x="509.84" y="245" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">29%</text>
+  <rect x="598" y="219" width="121.6" height="42" fill="#be530f" />
+  <text x="658.8" y="245" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">20%</text>
+  <rect x="719.6" y="219" width="30.4" height="42" fill="#8a4f8f" />
+  <text x="734.8" y="245" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">5%</text>
+  <text x="122" y="318" text-anchor="end" fill="#163149" font-size="16" font-weight="400" font-family="Arial, Helvetica, sans-serif">May</text>
+  <rect x="142" y="291" width="352.64" height="42" fill="#00766e" />
+  <text x="318.32" y="317" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">58%</text>
+  <rect x="494.64" y="291" width="145.92" height="42" fill="#365cac" />
+  <text x="567.6" y="317" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">24%</text>
+  <rect x="640.56" y="291" width="66.88" height="42" fill="#be530f" />
+  <text x="674" y="317" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">11%</text>
+  <rect x="707.44" y="291" width="42.56" height="42" fill="#8a4f8f" />
+  <text x="728.72" y="317" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">7%</text>
+  <text x="122" y="390" text-anchor="end" fill="#163149" font-size="16" font-weight="400" font-family="Arial, Helvetica, sans-serif">July</text>
+  <rect x="142" y="363" width="370.88" height="42" fill="#00766e" />
+  <text x="327.44" y="389" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">61%</text>
+  <rect x="512.88" y="363" width="127.68" height="42" fill="#365cac" />
+  <text x="576.72" y="389" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">21%</text>
+  <rect x="640.56" y="363" width="72.96" height="42" fill="#be530f" />
+  <text x="677.04" y="389" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">12%</text>
+  <rect x="713.52" y="363" width="36.48" height="42" fill="#8a4f8f" />
+  <text x="731.76" y="389" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600" font-family="Arial, Helvetica, sans-serif">6%</text>
+</svg>

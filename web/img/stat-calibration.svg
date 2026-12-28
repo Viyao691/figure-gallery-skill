@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>How well do probabilities match events?</title>
+  <desc>Dots compare predicted and observed rates. The vertical spans are 95% Wilson intervals. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">How well do probabilities match events?</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Dots compare predicted and observed rates. The vertical spans are 95% Wilson intervals.</text>
+  <line x1="98" y1="422" x2="737" y2="422" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="87" y="427" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="98" y1="363.8" x2="737" y2="363.8" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="87" y="368.8" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.2</text>
+  <line x1="98" y1="305.6" x2="737" y2="305.6" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="87" y="310.6" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.4</text>
+  <line x1="98" y1="247.4" x2="737" y2="247.4" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="87" y="252.4" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.6</text>
+  <line x1="98" y1="189.2" x2="737" y2="189.2" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="87" y="194.2" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.8</text>
+  <line x1="98" y1="131" x2="737" y2="131" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="87" y="136" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <text x="98" y="116" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Observed proportion</text>
+  <text x="98" y="443" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <text x="225.8" y="443" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.2</text>
+  <text x="353.6" y="443" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.4</text>
+  <text x="481.4" y="443" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.6</text>
+  <text x="609.2" y="443" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.8</text>
+  <text x="737" y="443" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <line x1="98" y1="422" x2="737" y2="422" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="417.5" y="469" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">Mean predicted probability</text>
+  <line x1="98" y1="422" x2="737" y2="131" stroke="#486075" stroke-width="1.7" stroke-dasharray="6 4" />
+  <polyline points="129.95,403.104 193.85,386.512 257.75,365.842 321.65,343.654 385.55,315.673 449.45,246.047 513.35,233.243 577.25,201.784 641.15,151.786 705.05,150.4" stroke="#00766e" stroke-width="2.5" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <line x1="129.95" y1="413.837" x2="129.95" y2="380.339" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="129.95" cy="403.104" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="193.85" y1="402.326" x2="193.85" y2="360.852" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="193.85" cy="386.512" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="257.75" y1="389.604" x2="257.75" y2="330.798" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="257.75" cy="365.842" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="321.65" y1="373.203" x2="321.65" y2="304.865" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="321.65" cy="343.654" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="385.55" y1="349.831" x2="385.55" y2="276.126" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="385.55" cy="315.673" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="449.45" y1="289.366" x2="449.45" y2="207.722" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="449.45" cy="246.047" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="513.35" y1="280.112" x2="513.35" y2="194.512" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="513.35" cy="233.243" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="577.25" y1="247.742" x2="577.25" y2="169.881" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="577.25" cy="201.784" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="641.15" y1="196.899" x2="641.15" y2="136.765" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="641.15" cy="151.786" r="6" fill="#00766e" fill-opacity="1" />
+  <line x1="705.05" y1="217.768" x2="705.05" y2="134.453" stroke="#365cac" stroke-width="2" stroke-dasharray="none" />
+  <circle cx="705.05" cy="150.4" r="6" fill="#00766e" fill-opacity="1" />
+</svg>

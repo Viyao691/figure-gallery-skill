@@ -1,12 +1,30 @@
 # 绘图例馆 · Figure Gallery
 
-从想表达的结论找画法。挑一张图改数据，或把几张图的配色、布局和线条搭配起来。**617 张图例均附可运行的 Python 源码和示例数据**，支持本机网页、命令行和 Codex Skill。
+从美赛论文、期刊重绘和原创模板中找画法，选择图例，下载 Python 源码，再用自己的数据绘图。
+
+**[下载网页版 ZIP](https://github.com/Viyao691/figure-gallery-skill/releases/download/web-v3.0.0/figure-gallery-web-v3.zip)** · [网页源码与构建](web/) · [部署说明](web/deploy/README.md) · [安装本地 Skill](#安装-skill)
+
+![绘图例馆网页，展示传球网络、全球分布图和山脊图](docs/web-gallery.png)
+
+## 使用网页版
+
+下载并解压上方 ZIP，打开 `www/index.html`。也可以在仓库根目录运行 `python web/build.py`，打开 `output/figure-gallery-web-v3/www/index.html`。
+
+- **美赛优秀绘图** · 9,499 条历年图目，可按年份、题号、图型和用途筛选。930 条有同类模板，其中 9 条提供独立绘图示范，例如 [传球网络](web/src/mcm/M03885/) 和 [用水分配](web/src/mcm/M05886/)。
+- **期刊科研绘图** · 22 种期刊的 452 份独立重绘，附出处和画法接近程度。
+- **原创绘图模板** · 165 个可改的 SVG 示例，覆盖统计、地图、网络和模型验证等场景。
+
+网页版共提供 **626 份可下载源码包**。美赛图目只作来源定位。公开版保留自编示例和模拟数据，未收录原论文图片、作者程序或比赛数据。
+
+## 使用本地 Skill
+
+本地 Skill 含 617 张可运行图例，支持命令行、导入自有图稿、比较版本和保存绘图偏好。其使用方法和验收说明见下文。
 
 [按图找源码](docs/catalog.md) · [预测区间](skills/figure-gallery/examples/figures/forecast.svg) · [双层箱线图](skills/figure-gallery/examples/studies/figures/N31.png) · [安装 Skill](#安装-skill) · [复验](#复验)
 
 ![本机绘图例馆，含预测区间、置信区间、成本敏感性、残差、热图和验证流程](docs/gallery.png)
 
-## 打开例馆
+### 启动本地工作台
 
 安装 Python 3.10 或更新版本，下载并解压本仓库，或用 Git 克隆。以下命令在仓库根目录运行。macOS 和 Linux 可将 `python` 换成 `python3`。
 
@@ -22,7 +40,7 @@ python skills/figure-gallery/scripts/gallery.py serve
 2. 选 1–4 张图，点「对比与交接」。例如借图一的配色、图二的布局，跳过其余项。
 3. 点「保存交接」后下载 ZIP。每张图独占一个文件夹，`brief.json` 记录借鉴维度、文件清单和复现命令。脚本仍会绘出完整示例，按选定部分改图由人或绘图助手完成。
 
-## 两种源码
+## 本地 Skill 的两种源码
 
 | 类型 | 数量 | 内容 |
 | --- | ---: | --- |
@@ -93,6 +111,6 @@ python skills/figure-gallery/scripts/render_studies.py --jobs 3 --out output/stu
 
 ## English
 
-Figure Gallery is a local-first scientific figure browser and Codex skill. Search 617 runnable examples, compare up to four references and export a ZIP with source files and a design brief. Run `python skills/figure-gallery/scripts/gallery.py serve` to browse. The UI and most descriptions are in Chinese. The 165 SVG templates require only Python. The 452 journal-style studies use synthetic data and illustrate varying degrees of visual similarity. They do not reproduce research findings.
+The [static web edition](web/) indexes 9,499 competition figures and offers 626 runnable examples. [Download the website ZIP](https://github.com/Viyao691/figure-gallery-skill/releases/download/web-v3.0.0/figure-gallery-web-v3.zip) and open www/index.html. The local Codex skill provides 617 examples. Use it to search, compare up to four references and export a ZIP with source files and a design brief. Run `python skills/figure-gallery/scripts/gallery.py serve` to browse. The UI and most descriptions are in Chinese. The 165 SVG templates require only Python. The 452 journal-style studies use synthetic data and illustrate varying degrees of visual similarity. They do not reproduce research findings.
 
 [MIT License](LICENSE)

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="浏览科研绘图示例，比较图型、配色和排版，下载可运行的 Python 源码与示例数据。">
+  <title>绘图例馆 · Figure Gallery</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a href="#grid" class="skip">跳到图例</a>
+  <header><div class="wrap bar">
+    <a class="logo" href="./index.html"><img width="36" height="36" src="mark.svg" alt="">绘图例馆</a>
+    <nav aria-label="浏览">
+      <button id="browse" aria-pressed="true">图例库</button>
+      <button id="saved" aria-pressed="false">我的收藏<span id="starcount"></span></button>
+      <button id="compare"><span><span class="prefix">图例</span>对比</span><span id="ncompare"></span></button>
+    </nav>
+    <div class="actions">
+      <button id="guide" aria-label="使用指南" title="使用指南"><i data-icon="book"></i><span>使用指南</span></button>
+      <a href="https://github.com/Viyao691/figure-gallery-skill" target="_blank" rel="noopener noreferrer" aria-label="GitHub 开源仓库" title="GitHub 开源仓库"><i data-icon="github"></i><span>GitHub</span><i data-icon="out"></i></a>
+    </div>
+  </div></header>
+  <main>
+    <section class="intro" aria-label="图例检索">
+      <div class="wrap">
+        <canvas id="terrain" aria-hidden="true"></canvas>
+        <div class="intro-text">
+          <h1 id="title">探索科研图例</h1>
+          <p id="lead" hidden>收藏仅保存在当前浏览器中。</p>
+          <label class="search">
+            <i data-icon="search"></i>
+            <input id="q" aria-label="搜索图例" type="search" placeholder="搜索图例、期刊或编号，如传球网络、N31" autocomplete="off" enterkeyhint="search">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <div class="tools">
+        <div id="category" role="group" aria-label="图例分类"></div>
+        <div class="controls">
+          <details id="filters">
+            <summary><i data-icon="decisions"></i>筛选<span id="active-count"></span></summary>
+            <div class="fields">
+              <label id="grade-label">期刊重绘等级
+                <select id="grade" aria-label="按期刊重绘等级筛选">
+                  <option value="">全部等级</option>
+                  <option value="A">A · 风格接近</option>
+                  <option value="B">B · 部分接近</option>
+                  <option value="C">C · 构图参考</option>
+                  <option value="D">D · 素材示意</option>
+                </select>
+              </label>
+              <label>显示顺序
+                <select id="order" aria-label="排序">
+                  <option value="">推荐排序</option>
+                  <option value="id">按编号排序</option>
+                  <option value="title">按图名排序</option>
+                </select>
+              </label>
+              <div class="row"><button id="reset-filter">重置</button><button class="primary" id="apply">完成</button></div>
+            </div>
+          </details>
+          <div class="density" role="group" aria-label="网格密度">
+            <button id="roomy" class="icon" title="宽松视图" aria-label="宽松视图" aria-pressed="true"><i data-icon="all"></i><i data-icon="single"></i></button>
+            <button id="dense" class="icon" title="紧凑视图" aria-label="紧凑视图" aria-pressed="false"><i data-icon="dense"></i><i data-icon="all"></i></button>
+          </div>
+        </div>
+      </div>
+      <div id="facets" role="group" aria-label="按来源筛选">
+        <select id="year" aria-label="年份"></select>
+        <select id="problem" aria-label="题号"></select>
+        <select id="journal" aria-label="期刊名称"></select>
+        <select id="kind" aria-label="图型"></select>
+        <select id="purpose" aria-label="建模用途"></select>
+        <select id="material" aria-label="美赛可用资源"></select>
+        <button id="clear" hidden>重置筛选</button>
+      </div>
+      <div id="summary" role="status"></div>
+      <div id="grid" tabindex="-1" aria-label="图库">
+        <noscript>请启用 JavaScript 查看图例。也可以直接访问 <a href="https://github.com/Viyao691/figure-gallery-skill/blob/main/docs/catalog.md">源码目录</a>。</noscript>
+      </div>
+      <nav id="pages" aria-label="图例翻页"></nav>
+    </div>
+  </main>
+  <footer><div class="wrap bar">
+    <span>绘图例馆 · Figure Gallery</span>
+    <span>自编示例使用模拟数据，仅供学习画法</span>
+    <!-- ICP_LINK -->
+    <a href="NOTICE.txt">来源说明</a><a href="LICENSE.txt">MIT License</a>
+  </div></footer>
+  <div id="tray" hidden></div>
+  <dialog id="view" aria-labelledby="dialog-title">
+    <div class="dialog-bar"><h2 id="dialog-title"></h2><div id="steps"></div><button class="icon" id="close" aria-label="关闭"><i data-icon="close"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>

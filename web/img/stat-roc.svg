@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Receiver operating characteristic</title>
+  <desc>Scores at or above the threshold count as positive. The dashed diagonal is the chance baseline. Synthetic example data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff" />
+  <rect x="34" y="24" width="6" height="44" fill="#00766e" />
+  <text x="53" y="41" text-anchor="start" fill="#163149" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif">Receiver operating characteristic</text>
+  <text x="53" y="67" text-anchor="start" fill="#486075" font-size="15" font-weight="400" font-family="Arial, Helvetica, sans-serif">Scores at or above the threshold count as positive. The dashed diagonal is the chance baseline.</text>
+  <line x1="95" y1="417" x2="733" y2="417" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="84" y="422" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <line x1="95" y1="359.8" x2="733" y2="359.8" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="84" y="364.8" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.2</text>
+  <line x1="95" y1="302.6" x2="733" y2="302.6" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="84" y="307.6" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.4</text>
+  <line x1="95" y1="245.4" x2="733" y2="245.4" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="84" y="250.4" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.6</text>
+  <line x1="95" y1="188.2" x2="733" y2="188.2" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="84" y="193.2" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.8</text>
+  <line x1="95" y1="131" x2="733" y2="131" stroke="#dae4ea" stroke-width="1" stroke-dasharray="none" />
+  <text x="84" y="136" text-anchor="end" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <text x="95" y="116" text-anchor="start" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">True positive rate</text>
+  <text x="95" y="438" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0</text>
+  <text x="222.6" y="438" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.2</text>
+  <text x="350.2" y="438" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.4</text>
+  <text x="477.8" y="438" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.6</text>
+  <text x="605.4" y="438" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">0.8</text>
+  <text x="733" y="438" text-anchor="middle" fill="#486075" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">1</text>
+  <line x1="95" y1="417" x2="733" y2="417" stroke="#486075" stroke-width="1" stroke-dasharray="none" />
+  <text x="414" y="464" text-anchor="middle" fill="#163149" font-size="15" font-weight="600" font-family="Arial, Helvetica, sans-serif">False positive rate</text>
+  <line x1="95" y1="417" x2="733" y2="131" stroke="#486075" stroke-width="1.5" stroke-dasharray="6 4" />
+  <polyline points="95,417 95,385.222 95,378.867 95,372.511 95,366.156 95,359.8 103.861,359.8 103.861,340.733 103.861,334.378 103.861,328.022 103.861,321.667 103.861,315.311 103.861,308.956 103.861,302.6 103.861,296.244 103.861,289.889 112.722,289.889 121.583,289.889 130.444,289.889 139.306,289.889 148.167,289.889 148.167,277.178 148.167,270.822 148.167,264.467 157.028,264.467 165.889,264.467 174.75,264.467 192.472,264.467 192.472,258.111 201.333,258.111 201.333,251.756 201.333,245.4 201.333,239.044 201.333,232.689 201.333,226.333 201.333,219.978 210.194,219.978 219.056,219.978 219.056,213.622 219.056,207.267 219.056,200.911 227.917,200.911 227.917,194.556 245.639,194.556 254.5,194.556 263.361,188.2 272.222,188.2 272.222,181.844 281.083,181.844 289.944,181.844 298.806,181.844 298.806,175.489 307.667,175.489 307.667,169.133 316.528,169.133 316.528,162.778 316.528,156.422 325.389,156.422 325.389,150.067 334.25,150.067 343.111,150.067 351.972,150.067 360.833,150.067 369.694,150.067 378.556,150.067 387.417,150.067 396.278,150.067 405.139,150.067 422.861,150.067 431.722,150.067 440.583,150.067 449.444,150.067 458.306,150.067 458.306,143.711 467.167,143.711 476.028,143.711 484.889,143.711 493.75,143.711 502.611,143.711 511.472,143.711 520.333,143.711 529.194,143.711 538.056,143.711 538.056,137.356 546.917,137.356 555.778,137.356 564.639,137.356 573.5,137.356 582.361,137.356 591.222,137.356 600.083,137.356 608.944,137.356 617.806,137.356 626.667,137.356 635.528,137.356 644.389,137.356 653.25,137.356 662.111,137.356 670.972,137.356 679.833,137.356 679.833,131 688.694,131 697.556,131 733,131" stroke="#00766e" stroke-width="3" stroke-linejoin="round" fill="none" fill-opacity="1" />
+  <circle cx="219.056" cy="200.911" r="7" fill="#be530f" fill-opacity="1" />
+  <text x="696" y="348" text-anchor="end" fill="#00766e" font-size="22" font-weight="700" font-family="Arial, Helvetica, sans-serif">AUC 0.848</text>
+  <circle cx="571" cy="375" r="6" fill="#be530f" fill-opacity="1" />
+  <text x="584" y="380" text-anchor="start" fill="#486075" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Threshold 0.50</text>
+</svg>

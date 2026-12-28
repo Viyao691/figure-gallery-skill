@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Rolling-origin evaluation</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Rolling-origin evaluation</text>
+  <rect x="148" y="70" width="31" height="18" fill="#235899" />
+  <text x="189" y="86" font-size="19" text-anchor="start" fill="#152f43">Train</text>
+  <rect x="344" y="70" width="31" height="18" fill="#007675" />
+  <text x="385" y="86" font-size="19" text-anchor="start" fill="#152f43">Validate</text>
+  <rect x="540" y="70" width="31" height="18" fill="#bc530f" />
+  <text x="581" y="86" font-size="19" text-anchor="start" fill="#152f43">Held-out test</text>
+  <text x="164" y="139" font-size="17" text-anchor="middle" fill="#475f72">Jan</text>
+  <text x="216" y="139" font-size="17" text-anchor="middle" fill="#475f72">Feb</text>
+  <text x="268" y="139" font-size="17" text-anchor="middle" fill="#475f72">Mar</text>
+  <text x="320" y="139" font-size="17" text-anchor="middle" fill="#475f72">Apr</text>
+  <text x="372" y="139" font-size="17" text-anchor="middle" fill="#475f72">May</text>
+  <text x="424" y="139" font-size="17" text-anchor="middle" fill="#475f72">Jun</text>
+  <text x="476" y="139" font-size="17" text-anchor="middle" fill="#475f72">Jul</text>
+  <text x="528" y="139" font-size="17" text-anchor="middle" fill="#475f72">Aug</text>
+  <text x="580" y="139" font-size="17" text-anchor="middle" fill="#475f72">Sep</text>
+  <text x="632" y="139" font-size="17" text-anchor="middle" fill="#475f72">Oct</text>
+  <text x="684" y="139" font-size="17" text-anchor="middle" fill="#475f72">Nov</text>
+  <text x="736" y="139" font-size="17" text-anchor="middle" fill="#475f72">Dec</text>
+  <text x="117" y="180" font-size="19" text-anchor="end" fill="#152f43">Fold 1</text>
+  <rect x="140" y="155" width="48" height="36" fill="#235899" />
+  <rect x="192" y="155" width="48" height="36" fill="#235899" />
+  <rect x="244" y="155" width="48" height="36" fill="#235899" />
+  <rect x="296" y="155" width="48" height="36" fill="#235899" />
+  <rect x="348" y="155" width="48" height="36" fill="#007675" />
+  <rect x="400" y="155" width="48" height="36" fill="#007675" />
+  <rect x="452" y="155" width="48" height="36" fill="#ecf0f4" />
+  <rect x="504" y="155" width="48" height="36" fill="#ecf0f4" />
+  <rect x="556" y="155" width="48" height="36" fill="#ecf0f4" />
+  <rect x="608" y="155" width="48" height="36" fill="#ecf0f4" />
+  <rect x="660" y="155" width="48" height="36" fill="#ecf0f4" />
+  <rect x="712" y="155" width="48" height="36" fill="#ecf0f4" />
+  <text x="117" y="232" font-size="19" text-anchor="end" fill="#152f43">Fold 2</text>
+  <rect x="140" y="207" width="48" height="36" fill="#235899" />
+  <rect x="192" y="207" width="48" height="36" fill="#235899" />
+  <rect x="244" y="207" width="48" height="36" fill="#235899" />
+  <rect x="296" y="207" width="48" height="36" fill="#235899" />
+  <rect x="348" y="207" width="48" height="36" fill="#235899" />
+  <rect x="400" y="207" width="48" height="36" fill="#235899" />
+  <rect x="452" y="207" width="48" height="36" fill="#007675" />
+  <rect x="504" y="207" width="48" height="36" fill="#007675" />
+  <rect x="556" y="207" width="48" height="36" fill="#ecf0f4" />
+  <rect x="608" y="207" width="48" height="36" fill="#ecf0f4" />
+  <rect x="660" y="207" width="48" height="36" fill="#ecf0f4" />
+  <rect x="712" y="207" width="48" height="36" fill="#ecf0f4" />
+  <text x="117" y="284" font-size="19" text-anchor="end" fill="#152f43">Fold 3</text>
+  <rect x="140" y="259" width="48" height="36" fill="#235899" />
+  <rect x="192" y="259" width="48" height="36" fill="#235899" />
+  <rect x="244" y="259" width="48" height="36" fill="#235899" />
+  <rect x="296" y="259" width="48" height="36" fill="#235899" />
+  <rect x="348" y="259" width="48" height="36" fill="#235899" />
+  <rect x="400" y="259" width="48" height="36" fill="#235899" />
+  <rect x="452" y="259" width="48" height="36" fill="#235899" />
+  <rect x="504" y="259" width="48" height="36" fill="#235899" />
+  <rect x="556" y="259" width="48" height="36" fill="#007675" />
+  <rect x="608" y="259" width="48" height="36" fill="#007675" />
+  <rect x="660" y="259" width="48" height="36" fill="#ecf0f4" />
+  <rect x="712" y="259" width="48" height="36" fill="#ecf0f4" />
+  <line x1="40" y1="318" x2="761" y2="318" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="117" y="360" font-size="19" text-anchor="end" fill="#152f43">Final</text>
+  <rect x="140" y="335" width="48" height="36" fill="#235899" />
+  <rect x="192" y="335" width="48" height="36" fill="#235899" />
+  <rect x="244" y="335" width="48" height="36" fill="#235899" />
+  <rect x="296" y="335" width="48" height="36" fill="#235899" />
+  <rect x="348" y="335" width="48" height="36" fill="#235899" />
+  <rect x="400" y="335" width="48" height="36" fill="#235899" />
+  <rect x="452" y="335" width="48" height="36" fill="#235899" />
+  <rect x="504" y="335" width="48" height="36" fill="#235899" />
+  <rect x="556" y="335" width="48" height="36" fill="#235899" />
+  <rect x="608" y="335" width="48" height="36" fill="#235899" />
+  <rect x="660" y="335" width="48" height="36" fill="#bc530f" />
+  <rect x="712" y="335" width="48" height="36" fill="#bc530f" />
+  <text x="169" y="449" font-size="21" text-anchor="middle" fill="#235899" font-weight="bold">Tune across folds</text>
+  <line x1="271" y1="442" x2="313" y2="442" stroke="#475f72" stroke-width="2" />
+  <polyline points="304.00,435.00 313.00,442.00 304.00,449.00" fill="none" stroke="#475f72" stroke-width="2" stroke-linejoin="round" />
+  <text x="411" y="449" font-size="21" text-anchor="middle" fill="#007675" font-weight="bold">Freeze settings</text>
+  <line x1="513" y1="442" x2="555" y2="442" stroke="#475f72" stroke-width="2" />
+  <polyline points="546.00,435.00 555.00,442.00 546.00,449.00" fill="none" stroke="#475f72" stroke-width="2" stroke-linejoin="round" />
+  <text x="653" y="449" font-size="21" text-anchor="middle" fill="#bc530f" font-weight="bold">Score once</text>
+</svg>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Load cell calibration</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Load cell calibration</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Ordinary least squares fit and observed minus fitted values</text>
+  <text x="69.0" y="429" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="126.6" y="429" font-size="16" text-anchor="middle" fill="#475f72">2</text>
+  <text x="184.2" y="429" font-size="16" text-anchor="middle" fill="#475f72">4</text>
+  <text x="241.8" y="429" font-size="16" text-anchor="middle" fill="#475f72">6</text>
+  <text x="299.4" y="429" font-size="16" text-anchor="middle" fill="#475f72">8</text>
+  <text x="357.0" y="429" font-size="16" text-anchor="middle" fill="#475f72">10</text>
+  <line x1="69" y1="404.0" x2="357" y2="404.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="59" y="410.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="69" y1="362.0" x2="357" y2="362.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="59" y="368.0" font-size="16" text-anchor="end" fill="#475f72">5</text>
+  <line x1="69" y1="320.0" x2="357" y2="320.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="59" y="326.0" font-size="16" text-anchor="end" fill="#475f72">10</text>
+  <line x1="69" y1="278.0" x2="357" y2="278.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="59" y="284.0" font-size="16" text-anchor="end" fill="#475f72">15</text>
+  <line x1="69" y1="236.0" x2="357" y2="236.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="59" y="242.0" font-size="16" text-anchor="end" fill="#475f72">20</text>
+  <line x1="69" y1="194.0" x2="357" y2="194.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="59" y="200.0" font-size="16" text-anchor="end" fill="#475f72">25</text>
+  <line x1="69" y1="152.0" x2="357" y2="152.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="59" y="158.0" font-size="16" text-anchor="end" fill="#475f72">30</text>
+  <text x="213.0" y="460" font-size="18" text-anchor="middle" fill="#152f43">Load (kg)</text>
+  <text x="69" y="128" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Output (mV)</text>
+  <text x="459.0" y="429" font-size="16" text-anchor="middle" fill="#475f72">0</text>
+  <text x="516.6" y="429" font-size="16" text-anchor="middle" fill="#475f72">2</text>
+  <text x="574.2" y="429" font-size="16" text-anchor="middle" fill="#475f72">4</text>
+  <text x="631.8" y="429" font-size="16" text-anchor="middle" fill="#475f72">6</text>
+  <text x="689.4" y="429" font-size="16" text-anchor="middle" fill="#475f72">8</text>
+  <text x="747.0" y="429" font-size="16" text-anchor="middle" fill="#475f72">10</text>
+  <line x1="459" y1="404.0" x2="747" y2="404.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="449" y="410.0" font-size="16" text-anchor="end" fill="#475f72">-2</text>
+  <line x1="459" y1="341.0" x2="747" y2="341.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="449" y="347.0" font-size="16" text-anchor="end" fill="#475f72">-1</text>
+  <line x1="459" y1="278.0" x2="747" y2="278.0" stroke="#475f72" stroke-width="1.3" />
+  <text x="449" y="284.0" font-size="16" text-anchor="end" fill="#475f72">0</text>
+  <line x1="459" y1="215.0" x2="747" y2="215.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="449" y="221.0" font-size="16" text-anchor="end" fill="#475f72">1</text>
+  <line x1="459" y1="152.0" x2="747" y2="152.0" stroke="#d8e3e8" stroke-width="1.3" />
+  <text x="449" y="158.0" font-size="16" text-anchor="end" fill="#475f72">2</text>
+  <text x="603.0" y="460" font-size="18" text-anchor="middle" fill="#152f43">Load (kg)</text>
+  <text x="459" y="128" font-size="18" text-anchor="start" fill="#152f43" font-weight="bold">Residual (mV)</text>
+  <line x1="69.0" y1="386.2" x2="357.0" y2="174.86" stroke="#235899" stroke-width="3" />
+  <line x1="459.0" y1="278.0" x2="747.0" y2="278.0" stroke="#152f43" stroke-width="2" stroke-dasharray="5 5" />
+  <circle cx="69.0" cy="388.88" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="459.0" y1="298.06" x2="459.0" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="459.0" cy="298.06" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="97.8" cy="367.04" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="487.8" y1="292.77" x2="487.8" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="487.8" cy="292.77" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="112.2" cy="358.64" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="502.2" y1="309.03" x2="502.2" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="502.2" cy="309.03" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="126.6" cy="341.0" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="516.6" y1="255.98" x2="516.6" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="516.6" cy="255.98" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="141.0" cy="336.8" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="531.0" y1="303.74" x2="531.0" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="531.0" cy="303.74" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="155.4" cy="318.32" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="545.4" y1="244.39" x2="545.4" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="545.4" cy="244.39" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="184.2" cy="300.68" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="574.2" y1="270.6" x2="574.2" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="574.2" cy="270.6" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="213.0" cy="278.0" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="603.0" y1="259.01" x2="603.0" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="603.0" cy="259.01" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="241.8" cy="260.36" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="631.8" y1="285.22" x2="631.8" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="631.8" cy="285.22" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="270.6" cy="230.12" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="660.6" y1="216.93" x2="660.6" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="660.6" cy="216.93" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="285.0" cy="223.4" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="675.0" y1="245.79" x2="675.0" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="675.0" cy="245.79" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="299.4" cy="214.16" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="689.4" y1="255.74" x2="689.4" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="689.4" cy="255.74" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="313.8" cy="208.28" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="703.8" y1="290.9" x2="703.8" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="703.8" cy="290.9" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="328.2" cy="198.2" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="718.2" y1="294.55" x2="718.2" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="718.2" cy="294.55" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="342.6" cy="186.44" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="732.6" y1="285.61" x2="732.6" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="732.6" cy="285.61" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+  <circle cx="357.0" cy="183.08" r="5.4" fill="#007675" stroke="white" stroke-width="1.6" />
+  <line x1="747.0" y1="339.66" x2="747.0" y2="278.0" stroke="#bc530f" stroke-width="1.5" />
+  <circle cx="747.0" cy="339.66" r="5.4" fill="#bc530f" stroke="white" stroke-width="1.6" />
+</svg>

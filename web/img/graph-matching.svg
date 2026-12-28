@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Field crews and service sites</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Field crews and service sites</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each crew visits one site. The shaded cells are the selected assignments.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">The minimum is calculated over every one-to-one assignment.</text>
+<text x="205.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">A    Travel time (min)</text>
+<text x="580.00" y="125.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">B    Minimum total    45 min</text>
+<text x="157.00" y="170.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">Bay</text>
+<text x="213.00" y="170.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">Park</text>
+<text x="269.00" y="170.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">Hill</text>
+<text x="325.00" y="170.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="700">Mill</text>
+<text x="117.00" y="217.00" text-anchor="end" fill="#496375" font-size="15" font-weight="700">Team A</text>
+<rect x="130.00" y="184.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="157.00" y="217.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">22</text>
+<rect x="186.00" y="184.00" width="54.00" height="54.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="213.00" y="217.00" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">12</text>
+<rect x="242.00" y="184.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="269.00" y="217.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">19</text>
+<rect x="298.00" y="184.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="325.00" y="217.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">26</text>
+<text x="117.00" y="273.00" text-anchor="end" fill="#496375" font-size="15" font-weight="700">Team B</text>
+<rect x="130.00" y="240.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="157.00" y="273.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">18</text>
+<rect x="186.00" y="240.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="213.00" y="273.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">21</text>
+<rect x="242.00" y="240.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="269.00" y="273.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">29</text>
+<rect x="298.00" y="240.00" width="54.00" height="54.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="325.00" y="273.00" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">9</text>
+<text x="117.00" y="329.00" text-anchor="end" fill="#496375" font-size="15" font-weight="700">Team C</text>
+<rect x="130.00" y="296.00" width="54.00" height="54.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="157.00" y="329.00" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">8</text>
+<rect x="186.00" y="296.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="213.00" y="329.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">18</text>
+<rect x="242.00" y="296.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="269.00" y="329.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">23</text>
+<rect x="298.00" y="296.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="325.00" y="329.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">17</text>
+<text x="117.00" y="385.00" text-anchor="end" fill="#496375" font-size="15" font-weight="700">Team D</text>
+<rect x="130.00" y="352.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="157.00" y="385.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">29</text>
+<rect x="186.00" y="352.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="213.00" y="385.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">24</text>
+<rect x="242.00" y="352.00" width="54.00" height="54.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="269.00" y="385.00" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">16</text>
+<rect x="298.00" y="352.00" width="54.00" height="54.00" rx="0" fill="#f0f5f7" stroke="none"/>
+<text x="325.00" y="385.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="700">21</text>
+<path d="M511.00,212.00L644.23,266.86" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M639.58,259.75L647.00,268.00L635.93,268.63Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M511.00,268.00L644.68,378.09" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M642.33,369.94L647.00,380.00L636.23,377.35Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<path d="M511.00,324.00L644.68,213.91" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M636.23,214.65L647.00,212.00L642.33,222.06Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<path d="M511.00,380.00L644.23,325.14" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M635.93,323.37L647.00,324.00L639.58,332.25Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<rect x="421.00" y="194.50" width="90.00" height="35.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="466.00" y="217.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Team A</text>
+<rect x="647.00" y="194.50" width="90.00" height="35.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="692.00" y="217.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Bay</text>
+<rect x="421.00" y="250.50" width="90.00" height="35.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="466.00" y="273.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Team B</text>
+<rect x="647.00" y="250.50" width="90.00" height="35.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="692.00" y="273.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Park</text>
+<rect x="421.00" y="306.50" width="90.00" height="35.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="466.00" y="329.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Team C</text>
+<rect x="647.00" y="306.50" width="90.00" height="35.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="692.00" y="329.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Hill</text>
+<rect x="421.00" y="362.50" width="90.00" height="35.00" rx="5" fill="#d9efea" stroke="#087b74"/>
+<text x="466.00" y="385.44" text-anchor="middle" fill="#087b74" font-size="16" font-weight="700">Team D</text>
+<rect x="647.00" y="362.50" width="90.00" height="35.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="692.00" y="385.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Mill</text>
+</svg>

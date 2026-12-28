@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Reordering a single layer</title>
+  <desc>Illustrative example with synthetic data.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="white" />
+  <text x="38" y="43" font-size="28" text-anchor="start" fill="#152f43" font-weight="bold">Reordering a single layer</text>
+  <text x="38" y="79" font-size="18" text-anchor="start" fill="#475f72">Only the target order changes. The source ranks and edges stay fixed.</text>
+  <text x="202" y="129" font-size="19" text-anchor="middle" fill="#152f43" font-weight="bold">Input order</text>
+  <line x1="96.58" y1="194.72" x2="303.47" y2="380.92" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="297.93,382.81 309.42,386.28 304.77,375.21" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="99.44" y1="265.86" x2="299.7" y2="386.02" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="294.62,388.93 306.56,390.14 299.88,380.17" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="101.95" y1="260.18" x2="296.39" y2="318.52" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="292.19,322.59 304.05,320.82 295.12,312.80" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="99.44" y1="315.14" x2="299.7" y2="194.98" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="299.88,200.83 306.56,190.86 294.62,192.07" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="99.44" y1="390.14" x2="299.7" y2="269.98" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="299.88,275.83 306.56,265.86 294.62,267.07" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="78" cy="178" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="78" y="185" font-size="20" text-anchor="middle" fill="white" font-weight="bold">A</text>
+  <circle cx="78" cy="253" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="78" y="260" font-size="20" text-anchor="middle" fill="white" font-weight="bold">B</text>
+  <circle cx="78" cy="328" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="78" y="335" font-size="20" text-anchor="middle" fill="white" font-weight="bold">C</text>
+  <circle cx="78" cy="403" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="78" y="410" font-size="20" text-anchor="middle" fill="white" font-weight="bold">D</text>
+  <circle cx="328" cy="178" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="328" y="185" font-size="20" text-anchor="middle" fill="white" font-weight="bold">G</text>
+  <circle cx="328" cy="253" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="328" y="260" font-size="20" text-anchor="middle" fill="white" font-weight="bold">H</text>
+  <circle cx="328" cy="328" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="328" y="335" font-size="20" text-anchor="middle" fill="white" font-weight="bold">F</text>
+  <circle cx="328" cy="403" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="328" y="410" font-size="20" text-anchor="middle" fill="white" font-weight="bold">E</text>
+  <text x="202" y="464" font-size="18" text-anchor="middle" fill="#152f43" font-weight="bold">Crossing pairs = 7</text>
+  <text x="592" y="129" font-size="19" text-anchor="middle" fill="#152f43" font-weight="bold">Mean source rank</text>
+  <line x1="493.0" y1="178.0" x2="685.0" y2="178.0" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="682.14,183.11 693.00,178.00 682.14,172.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="491.95" y1="245.82" x2="686.39" y2="187.48" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="685.12,193.20 694.05,185.18 682.19,183.41" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="493.0" y1="253.0" x2="685.0" y2="253.0" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="682.14,258.11 693.00,253.00 682.14,247.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="493.0" y1="328.0" x2="685.0" y2="328.0" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="682.14,333.11 693.00,328.00 682.14,322.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <line x1="493.0" y1="403.0" x2="685.0" y2="403.0" stroke="#475f72" stroke-width="2.2" />
+  <polyline points="682.14,408.11 693.00,403.00 682.14,397.89" fill="#475f72" stroke="none" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="468" cy="178" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="468" y="185" font-size="20" text-anchor="middle" fill="white" font-weight="bold">A</text>
+  <circle cx="468" cy="253" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="468" y="260" font-size="20" text-anchor="middle" fill="white" font-weight="bold">B</text>
+  <circle cx="468" cy="328" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="468" y="335" font-size="20" text-anchor="middle" fill="white" font-weight="bold">C</text>
+  <circle cx="468" cy="403" r="23" fill="#235899" stroke="white" stroke-width="1.6" />
+  <text x="468" y="410" font-size="20" text-anchor="middle" fill="white" font-weight="bold">D</text>
+  <circle cx="718" cy="178" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="718" y="185" font-size="20" text-anchor="middle" fill="white" font-weight="bold">E</text>
+  <circle cx="718" cy="253" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="718" y="260" font-size="20" text-anchor="middle" fill="white" font-weight="bold">F</text>
+  <circle cx="718" cy="328" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="718" y="335" font-size="20" text-anchor="middle" fill="white" font-weight="bold">G</text>
+  <circle cx="718" cy="403" r="23" fill="#007675" stroke="white" stroke-width="1.6" />
+  <text x="718" y="410" font-size="20" text-anchor="middle" fill="white" font-weight="bold">H</text>
+  <text x="592" y="464" font-size="18" text-anchor="middle" fill="#007675" font-weight="bold">Crossing pairs = 0</text>
+  <line x1="398" y1="117" x2="398" y2="463" stroke="#d8e3e8" stroke-width="1.3" />
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Inventory and replenishment</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Inventory and replenishment</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Each sign describes the effect of an increase in the upstream variable.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">An odd number of negative links produces a balancing loop.</text>
+<path d="M208.44,241.86L335.85,181.43" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M327.47,180.09L338.56,180.14L331.58,188.76Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="273.50" cy="211.00" r="14" fill="#bd512d" stroke="#ffffff" stroke-width="2"/>
+<text x="273.50" y="216.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">−</text>
+<path d="M461.44,180.14L588.85,240.57" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M584.58,233.24L591.56,241.86L580.47,241.91Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="526.50" cy="211.00" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="526.50" y="216.00" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">+</text>
+<path d="M591.84,300.73L463.85,362.96" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M472.25,364.21L461.16,364.27L468.05,355.58Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="526.50" cy="332.50" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="526.50" y="337.50" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">+</text>
+<path d="M338.84,364.27L210.85,302.04" stroke="#087b74" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M215.05,309.42L208.16,300.73L219.25,300.79Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="1.000" stroke-linejoin="round"/>
+<circle cx="273.50" cy="332.50" r="14" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+<text x="273.50" y="337.50" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">+</text>
+<rect x="65.00" y="245.50" width="164.00" height="51.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="147.00" y="276.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Inventory</text>
+<rect x="318.00" y="125.50" width="164.00" height="51.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="400.00" y="156.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Supply gap</text>
+<rect x="571.00" y="245.50" width="164.00" height="51.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="653.00" y="276.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Orders</text>
+<rect x="318.00" y="368.50" width="164.00" height="51.00" rx="5" fill="#e3ecfb" stroke="#345d99"/>
+<text x="400.00" y="399.44" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Deliveries</text>
+<text x="400.00" y="281.00" text-anchor="middle" fill="#173247" font-size="24" font-weight="700">Balancing</text>
+</svg>

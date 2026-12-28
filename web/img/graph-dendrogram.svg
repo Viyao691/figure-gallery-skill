@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Grouping sensors by response time</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Grouping sensors by response time</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">Complete linkage on one measurement. The axis shows merge distance in seconds.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Leaf labels include the observed times. Teal branches merge below the cut.</text>
+<path d="M186.00,135.00L186.00,422.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="186.00" y="121.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">0</text>
+<path d="M320.00,135.00L320.00,422.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="320.00" y="121.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">5</text>
+<path d="M454.00,135.00L454.00,422.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="454.00" y="121.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">10</text>
+<path d="M588.00,135.00L588.00,422.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="588.00" y="121.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">15</text>
+<path d="M722.00,135.00L722.00,422.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="722.00" y="121.00" text-anchor="middle" fill="#496375" font-size="15" font-weight="400">20</text>
+<text x="144.00" y="157.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S4    11</text>
+<circle cx="186.00" cy="152.00" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="144.00" y="198.33" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S1    12</text>
+<circle cx="186.00" cy="193.33" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="144.00" y="239.67" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S7    17</text>
+<circle cx="186.00" cy="234.67" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="144.00" y="281.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S2    19</text>
+<circle cx="186.00" cy="276.00" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="144.00" y="322.33" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S5    27</text>
+<circle cx="186.00" cy="317.33" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="144.00" y="363.67" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S3    30</text>
+<circle cx="186.00" cy="358.67" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<text x="144.00" y="405.00" text-anchor="end" fill="#173247" font-size="16" font-weight="400">S6    31</text>
+<circle cx="186.00" cy="400.00" r="5" fill="#087b74" stroke="none" stroke-width="1"/>
+<path d="M186.00,152.00H212.80V193.33H186.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M186.00,358.67H212.80V400.00H186.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M186.00,234.67H239.60V276.00H186.00" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M186.00,317.33H293.20V379.33H212.80" stroke="#087b74" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M212.80,172.67H400.40V255.33H239.60" stroke="#173247" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M400.40,214.00H722.00V348.33H293.20" stroke="#173247" stroke-width="2.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M346.80,133.00L346.80,423.00" stroke="#bd512d" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="346.80" y="445.00" text-anchor="middle" fill="#bd512d" font-size="15" font-weight="700">Cut at 6</text>
+</svg>

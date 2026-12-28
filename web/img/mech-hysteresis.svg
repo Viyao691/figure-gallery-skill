@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<title>Energy loss in a compression cycle</title>
+<rect x="0.00" y="0.00" width="800.00" height="500.00" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="31.00" y="27.00" width="6.00" height="47.00" rx="0" fill="#087b74" stroke="none"/>
+<text x="52.00" y="46.00" text-anchor="start" fill="#173247" font-size="26" font-weight="700">Energy loss in a compression cycle</text>
+<text x="52.00" y="73.00" text-anchor="start" fill="#496375" font-size="16" font-weight="400">The two branches trace one cycle at fixed compression increments.</text>
+<path d="M32.00,457.00L768.00,457.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="32.00" y="483.00" text-anchor="start" fill="#496375" font-size="15" font-weight="400">Shaded area gives the trapezoidal estimate of energy dissipated per cycle.</text>
+<rect x="61.00" y="223.00" width="194.00" height="16.00" rx="0" fill="#496375" stroke="none"/>
+<rect x="61.00" y="350.00" width="194.00" height="16.00" rx="0" fill="#496375" stroke="none"/>
+<rect x="88.00" y="239.00" width="140.00" height="111.00" rx="0" fill="#d9efea" stroke="#087b74"/>
+<path d="M88 292Q158 261 228 292V350H88Z" stroke="none" stroke-width="0.00" fill="#087b74" opacity="0.330" stroke-linejoin="round"/>
+<path d="M158.00,138.00L158.00,216.00" stroke="#bd512d" stroke-width="4.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M163.76,207.00L158.00,219.00L152.24,207.00Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<text x="158.00" y="123.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Applied load</text>
+<path d="M62.00,185.00L254.00,185.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M268.00,185.00L268.00,219.00" stroke="#345d99" stroke-width="2.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M272.80,212.00L268.00,222.00L263.20,212.00Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<text x="280.00" y="208.00" text-anchor="start" fill="#345d99" font-size="16" font-weight="400">Δx</text>
+<text x="158.00" y="399.00" text-anchor="middle" fill="#173247" font-size="18" font-weight="700">Loop area   180 mJ</text>
+<text x="375.00" y="141.00" text-anchor="start" fill="#496375" font-size="15" font-weight="700">Force (N)</text>
+<path d="M375.00,382.00L737.00,382.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="363.00" y="387.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">0</text>
+<text x="375.00" y="406.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">0</text>
+<path d="M375.00,326.50L737.00,326.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="363.00" y="331.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">20</text>
+<text x="465.50" y="406.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">2</text>
+<path d="M375.00,271.00L737.00,271.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="363.00" y="276.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">40</text>
+<text x="556.00" y="406.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">4</text>
+<path d="M375.00,215.50L737.00,215.50" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="363.00" y="220.50" text-anchor="end" fill="#496375" font-size="14" font-weight="400">60</text>
+<text x="646.50" y="406.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">6</text>
+<path d="M375.00,160.00L737.00,160.00" stroke="#cfdee5" stroke-width="1.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<text x="363.00" y="165.00" text-anchor="end" fill="#496375" font-size="14" font-weight="400">80</text>
+<text x="737.00" y="406.00" text-anchor="middle" fill="#496375" font-size="14" font-weight="400">8</text>
+<text x="556.00" y="434.00" text-anchor="middle" fill="#173247" font-size="16" font-weight="400">Compression (mm)</text>
+<path d="M375.00,160.00L375.00,382.00L737.00,382.00" stroke="#496375" stroke-width="1.50" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M375.00,382.00L420.25,334.82L465.50,295.98L510.75,265.45L556.00,240.48L601.25,221.05L646.50,204.40L691.75,184.98L737.00,160.00L737.00,160.00L691.75,234.93L646.50,282.10L601.25,315.40L556.00,334.82L510.75,348.70L465.50,359.80L420.25,370.90L375.00,382.00Z" stroke="none" stroke-width="1.00" fill="#fae7db" opacity="1.000" stroke-linejoin="round"/>
+<path d="M375.00,382.00L420.25,334.82L465.50,295.98L510.75,265.45L556.00,240.48L601.25,221.05L646.50,204.40L691.75,184.98L737.00,160.00" stroke="#bd512d" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M585.73,220.40L601.25,221.05L591.04,232.75Z" stroke="none" stroke-width="0.00" fill="#bd512d" opacity="1.000" stroke-linejoin="round"/>
+<path d="M375.00,382.00L420.25,370.90L465.50,359.80L510.75,348.70L556.00,334.82L601.25,315.40L646.50,282.10L691.75,234.93L737.00,160.00" stroke="#345d99" stroke-width="3.00" fill="none" opacity="1.000" stroke-linejoin="round"/>
+<path d="M571.52,335.48L556.00,334.82L566.21,323.13Z" stroke="none" stroke-width="0.00" fill="#345d99" opacity="1.000" stroke-linejoin="round"/>
+<text x="538.00" y="208.00" text-anchor="middle" fill="#bd512d" font-size="16" font-weight="700">Load</text>
+<text x="686.00" y="318.00" text-anchor="middle" fill="#345d99" font-size="16" font-weight="700">Release</text>
+</svg>

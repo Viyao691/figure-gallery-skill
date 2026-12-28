@@ -1,0 +1,50 @@
+# Install inside the Nginx http context. Only the www directory is web-accessible.
+server {
+    listen 80;
+    server_name @DOMAIN@;
+    if ($host != @DOMAIN@) { return 404; }
+    return 301 https://@DOMAIN@$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name @DOMAIN@;
+    if ($host != @DOMAIN@) { return 404; }
+    ssl_certificate "@CERT@";
+    ssl_certificate_key "@KEY@";
+    ssl_protocols TLSv1.2 TLSv1.3;
+    root "@WWW@";
+    index index.html;
+    autoindex off;
+    server_tokens off;
+    charset utf-8;
+    etag on;
+    gzip on;
+    gzip_min_length 1024;
+    gzip_types application/javascript application/json text/css text/plain image/svg+xml;
+    types {
+        text/html html;
+        text/css css;
+        text/plain txt;
+        application/javascript js;
+        application/json json;
+        image/svg+xml svg;
+        image/png png;
+        application/zip zip;
+    }
+    default_type application/octet-stream;
+    add_header Content-Security-Policy "default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'" always;
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy no-referrer always;
+    add_header Cache-Control "no-cache" always;
+
+    if ($request_method !~ ^(GET|HEAD)$) { return 405; }
+    location = / { try_files /index.html =404; }
+    location ~ ^/(index\.html|catalog\.js|gallery\.js|mark\.svg|style\.css|NOTICE\.txt|LICENSE\.txt)$ {
+        try_files $uri =404;
+    }
+    location ~ ^/(img/[a-zA-Z0-9-]+\.(png|svg)|downloads/[a-zA-Z0-9-]+\.zip|src/[a-z]+/([a-zA-Z0-9-]+\.py\.txt|data\.json)|src/mcm/M[0-9][0-9][0-9][0-9][0-9]\.json)$ {
+        try_files $uri =404;
+    }
+    location / { return 404; }
+}
