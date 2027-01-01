@@ -1,0 +1,42 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S73 原理示意图 · 羽片结构与仿生飞行动作」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《羽片结构与仿生飞行动作》。Science Advances · Yang Qi 等 · Fig. 1。
+实物图过渡到左右对称的力学示意。
+只移植构图和统计表达。非对称设计可借镜像构图呈现方向和响应。
+
+先确定统计和图层
+暗底参考和双帧序列、两条投影路径、顺逆轨道和五阶段形态独立。示例羽片是几何草图，三幅底图需实拍。
+把观察对象、解释性箭头、局部放大和文字分层。只展示已知关系，示意图不按轮廓推算实物尺寸或定量结果。
+
+布置画面
+黑底羽片细节和逐帧图向右过渡到白底左右轮廓及两枚圆形轨迹。底部一条时间箭头连接开合步骤，橙绿两色对应左右方向。
+羽轴居中，异色箭头标示两侧差别。
+原图像素 800 × 504，宽高比约 1.587。示例画布 11.698 × 7.602 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.6%、35.9%、31.9%、60.2%〕  draw_plumeView，第 260 行。图元用 #ACAAAB 描边 0.57 pt、#EEEEEE 描边 0.57 pt、#ACAAAB 实线 0.8 pt、#EEEEEE 实线 0.8 pt。
+面板 b 〔35.8%、34.5%、39.5%、62.8%〕  draw_plumeTrack，第 272 行。图元用 #BFBDA4 描边 0.57 pt、#716965 描边 0.57 pt、#BFBDA4 实线 0.8 pt、#C35413 填充。
+面板 c 〔77.7%、36%、21%、62.1%〕  draw_flightOrbits，第 295 行。图元用 #181B1E 填充、#181B1E 描边 0.68 pt、#FCF7F4 线段 2.7 pt、#F6F9F6 线段 2.7 pt。
+面板 d 〔1.6%、3.4%、97.1%、27.9%〕  draw_bendModes，第 306 行。图元用 #697071 描边 0.57 pt、#697071 实线 0.8 pt、#181B1E 填充、#DEC128 描边 2.1 pt。
+
+字体和颜色
+测得的常用字号为 Arial 8.71 pt、Arial 8.14 pt、Arial 11.67 pt。基础轴线 0.73 pt。脚本图层中可见 #ACAAAB、#EEEEEE、#E5D941、#866053、#070709、#BFBDA4、#716965、#C35413。基础色板 #482A28 #AAD5A8 #48AA47 #A95725。局部固定色以绘图函数为准。
+
+替换输入
+S73.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（1 组，首组含 role、image、source、required、fit），labels（4 项）。
+b  assets（2 组，首组含 role、image、source、required、fit），tracks（2 组，首组含 x、y、z、color），labels（2 项），heading=Free fall，speed（2 项）。
+c  circles（2 × 173 × 2 数组），heading=Wind tunnel，keys（2 项）。
+d  names（5 项），turns（5 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Plume reference 必填 contain、b.assets[0] Drop A 必填 cover、b.assets[1] Drop B 必填 cover。
+
+必须核对
+标清箭头表示作用、物质流还是信号。区分假设和已验证的关系。同色箭延续到环迹，底部拆折叠动作。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S73.py --write-example data.json
+python S73.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,38 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N83 矩阵与多面板 · 证明长度分布与典型几何实例」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《证明长度分布与典型几何实例》。Nature · Trinh, Trieu H. 等 · Fig. 4。
+上方长尾分布选取三个位置，下方对准位置放几何实例。
+只移植构图和统计表达。展示难度分布和有代表性的简单、中等、极端案例。
+
+先确定统计和图层
+重建对数长尾柱、占比嵌图与三个样例的引线，替换计数后重算尾部占比。圆和垂足由坐标生成，题目和证明长度仅作演示。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+上方灰色长尾柱图按证明长度顺序排，多条竖线指示代表规模。饼图靠右上，底部三个几何实例从对应的横轴点引出，蓝色只强调关键构造。
+浅灰密集柱让出层级，深色圆点配细线连接样本。
+原图像素 2158 × 1415，宽高比约 1.525。示例画布 11.47 × 7.45 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.7%、6.3%、88.6%、82.5%〕  draw_proofTails，第 299 行，含 5 个附属轴。直接标注 Auxiliary、Direct … Longest example Synthetic proof length =…，8.74 pt。
+
+附属轴定位摘录
+N83-a-axis1-detail1 〔7.7%、52.01%、83.37%、37.79%〕。Distribution of synthetic cases。横轴 Synthetic proof length 0 → 248，刻度 0、50、100 … 200，8.64 pt。纵轴 Count (log scale) 对数 0.881 → 1.2605e+07，刻度 $\mathdefault{10^{0}}$、$\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$ … $\mathdefault{10^{7}}$，8.64 pt。图元用 #999999 填充、#004563 实心标记 81 pt²、#3A8E21 实线 1.3 pt、#185FB7 实线 1.3 pt。
+N83-a-axis1-detail3 〔0.88%、11.74%、14.18%、20.13%〕。图元用 #181B1E 实线 1.7 pt、#181B1E 符号 o 6.8 pt、#185FB7 描边 2.6 pt。
+N83-a-axis1-detail5 〔56.52%、9.02%、40.4%、39.19%〕。图元用 #181B1E 实线 0.96 pt、#181B1E 实线 0.79 pt、#185FB7 实线 1.2 pt、#181B1E 描边 0.62 pt。
+
+字体和颜色
+测得的常用字号为 Arial 8.64 pt、Arial 8.05 pt、Arial 8.22 pt。基础轴线 0.73 pt。脚本图层中可见 #999999、#004563、#3A8E21、#185FB7、#FF6F31、#181B1E。基础色板 #185fb7 #3a8e21 #004563 #ff6f31。局部固定色以绘图函数为准。
+
+替换输入
+N83.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  count（248 项），labels（3 项），points（3 × 2 数组），parts（2 项），milestones（3 项），examples（3 项），titles（3 项），angles（4 项），vertices（3 × 2 数组），xname=Synthetic proof length，yname=Count (log scale)，heading=Distribution of synthetic cases，另有 1 个参数。
+
+必须核对
+样本说明来自哪个分位，典型图不能代替总体统计。选点用实心圆，引线避开柱顶。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N83.py --write-example data.json
+python N83.py --data data.json --out figures --format svg pdf png --dpi 300

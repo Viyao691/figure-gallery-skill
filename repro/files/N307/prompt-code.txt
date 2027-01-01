@@ -1,0 +1,45 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N307 问题背景图 · 动作采集与触觉回传」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《动作采集与触觉回传》。Nature Communications · Park, Sang Uk 等 · Fig. 1。
+两个人物相对布置，信号跨过中间的装置放大图。
+只移植构图和统计表达。介绍远程协作时明确两端分别发送和接收什么。
+
+先确定统计和图层
+动作双图、贴片层次、信号链、五时刻图和配对差异共版。实测列与预测列驱动一致性界限，装置与人物简化。
+先交代对象与情境，再用局部框指明待研究的部分。只有已经给出的地理位置、量值和步骤可以落图，背景不能成为额外证据。
+
+布置画面
+上排人物动作与触觉区域前后对应，中间把装置层次接到两条反馈流程。底部帧带的采样时刻要落在主曲线对应位置，右窗保留峰值细波动。
+姿势与双向连线同时提示传感和反馈。
+原图像素 2000 × 2004，宽高比约 0.998。示例画布 10.563 × 10.667 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.6%、69.1%、98.6%、30.3%〕  draw_hapticScenes，第 428 行。图元用 #ADACA8 实线 0.27 pt、#ADACA8 描边 0.37 pt、#ADACA8 描边 0.35 pt、#BE4753 描边 1.1 pt。
+面板 b 〔0.6%、40.4%、98%、26.1%〕  draw_hapticDevice，第 455 行。图元用 #181B1E 填充、#6B6D6E 描边 0.63 pt、#181B1E 描边 0.62 pt、#497CB1 填充。
+面板 c 〔6.1%、7.3%、57.3%、23%〕  draw_hapticSequence，第 475 行，含 5 个附属轴。横轴 Time (s) 0 → 28，刻度 0、6、12 … 24，7.83 pt。纵轴 Angle (°) -17.279 → 102.04，刻度 0、25、50 … 100，7.83 pt。图元用 #181B1E 实线 1.1 pt、#D65D53 实线 0.79 pt。
+面板 d 〔70.9%、10.8%、27.6%、20.8%〕  draw_hapticAgreement，第 493 行。横轴 Mean (°) -5.8721 → 91.539，刻度 0、20、40 … 80，7.83 pt。纵轴 Difference (°) -4.4902 → 4.0569，刻度 −4、−2、0 … 4，7.83 pt。图元用 #447CB9 虚线 1 pt、#447CB9 实线 1 pt、#CF4D4E 空心标记 6.87 pt² α0.76。
+
+附属轴定位摘录
+N307-c-axis1-detail1 〔6.16%、32.91%、6.07%、4.9%〕。图元用 #292C31 实线 1.3 pt、#DEB9A0 实线 8.4 pt、#3C3D42 填充面、#3C3D42 填充。
+
+字体和颜色
+测得的常用字号为 Arial 7.83 pt、Arial 7.51 pt、Arial 7.47 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔46.75%、28.02%、16.14%、1.78%〕，文字 7.73 pt，示例项 Output、Measured。脚本图层中可见 #ADACA8、#BE4753、#181B1E、#C79978、#DDDDDB、#9D9B9A、#CE9C79、#96745D。基础色板 #B9A697 #E4D6CA #897467 #355B54。局部固定色以绘图函数为准。
+
+替换输入
+N307.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（3 组，首组含 role、image、source、required、fit），phase=0.915，headings（5 项）。
+b  layer_names（5 项），shifts（5 项），headings（4 项），blocks（4 × 3 数组）。
+c  t（401 项），predicted（401 项），actual（401 项），keys（2 项），ylabel=Angle (°)，xlabel=Time (s)，moments（5 项），assets（5 组，首组含 role、image、source、required、fit）。
+d  compare_from=c，xlabel=Mean (°)，ylabel=Difference (°)，k=1.96。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Action 必填 contain、a.assets[1] Reaction 必填 contain、a.assets[2] Patch close-up 必填 contain、c.assets[0] Pose 1 必填 cover、c.assets[1] Pose 2 必填 cover、c.assets[2] Pose 3 必填 cover、c.assets[3] Pose 4 必填 cover、c.assets[4] Pose 5 必填 cover。
+
+必须核对
+让读者能指出研究对象、发生地点或环境，以及要解决的矛盾。无需实测值的示意图应标清示意性质。关键帧贴时轴，结构件分层拉开。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N307.py --write-example data.json
+python N307.py --data data.json --out figures --format svg pdf png --dpi 300

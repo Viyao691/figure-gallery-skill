@@ -1,0 +1,35 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N133 趋势与验证 · 预报价值随成本比的变化」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《预报价值随成本比的变化》。Nature · Alet, Ferran 等 · Fig. 4。
+成对曲线以线型区分时效。
+只移植构图和统计表达。把重点轨迹和基准线放在同一时间或参数坐标上。
+
+先确定统计和图层
+两图统一对数横轴和模型配色，左图线型区分时效，右图只保留一种。演示曲线较光滑。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+左右两个事件窗口共用对数成本损失比，颜色代表模型，虚实区分提前日数。高成本端多条线趋近时保持细线与短虚线节奏，零值不可直接取对数。
+两种评估并排。
+原图像素 1709 × 600，宽高比约 2.848。示例画布 9.52 × 3.77 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.7%、26.6%、38.7%、69.2%〕  draw_timeDecay，第 254 行。横轴 Cost / loss ratio 对数 0.00085901 → 1.1641，刻度 $\mathdefault{10^{-3}}$、$\mathdefault{10^{-2}}$、$\mathdefault{10^{-1}}$、$\mathdefault{10^{0}}$，8.6 pt。纵轴 Value by horizon 0 → 1.06，刻度 0.00、0.25、0.50 … 1.00，8.6 pt。图元用 #0074B4 虚线 1.2 pt、#0074B4 实线 1.2 pt、#FFA4CC 虚线 1.2 pt、#FFA4CC 实线 1.2 pt。
+面板 b 〔58.4%、26.6%、39.5%、69.2%〕  draw_timeDecay，第 254 行。横轴 Cost / loss ratio 对数 0.00085901 → 1.1641，刻度 $\mathdefault{10^{-3}}$、$\mathdefault{10^{-2}}$、$\mathdefault{10^{-1}}$、$\mathdefault{10^{0}}$，8.6 pt。纵轴 Combined value 0 → 1.06，刻度 0.00、0.25、0.50 … 1.00，8.6 pt。图元用 #0074B4 实线 1.2 pt、#FFA4CC 实线 1.2 pt、#DDA013 实线 1.2 pt。
+
+字体和颜色
+测得的常用字号为 Arial 8.6 pt、Arial 9.28 pt、Arial 8.58 pt。基础轴线 0.73 pt。首个图例排 1 列，位置〔37.65%、84.29%、8.13%、9.94%〕，文字 8.51 pt，示例项 3 days、7 days。脚本图层中可见 #0074B4、#FFA4CC、#DDA013。基础色板 #0074b4 #ffa4cc #dda013。局部固定色以绘图函数为准。
+
+替换输入
+N133.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（78 项），series（6 组，首组含 y、name、ls、key、width），xlabel=Cost / loss ratio，ylabel=Value by horizon，types（2 项），ylim（2 项），size=9.28。
+b  x（78 项），series（3 组，首组含 y、name、ls、key、width），xlabel=Cost / loss ratio，ylabel=Combined value，types（2 项），ylim（2 项），size=9.28。
+
+必须核对
+注明横轴间隔与区间含义，避免把不同起点当成同期。核对成本比及时间尺度。图例把线型与色相分开。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N133.py --write-example data.json
+python N133.py --data data.json --out figures --format svg pdf png --dpi 300

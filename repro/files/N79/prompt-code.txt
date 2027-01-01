@@ -1,0 +1,49 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N79 趋势与验证 · 九项因素的局部响应曲线」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《九项因素的局部响应曲线》。Nature Communications · Mouillot, David 等 · Fig. 4。
+一项因素占一格，陆地与海洋的响应线叠放。
+只移植构图和统计表达。比较非线性转折、平台区和组间方向差异。
+
+先确定统计和图层
+四条线用冷暖和实虚配对，每格单独命名因素。数据支持范围以外停止画线，响应曲线不作因果解释。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+九幅局部响应图按三行三列留出均匀间距。主要响应画实线，次要响应改虚线，图底只放一套图例，侧边分别给出每行的响应量。
+细线采用稳定的冷暖配对，九格共享克制的坐标样式。
+原图像素 1999 × 1730，宽高比约 1.155。示例画布 6.9 × 6.311 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.1%、75.59%、24.06%、20.13%〕  plot_lines，第 371 行。横轴 HDI 0.3713 → 0.9687，刻度 0.45、0.60、0.75、0.90，7.6 pt。纵轴 Model response 0.073455 → 0.66132，刻度 0.2、0.4、0.6，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 b 〔40.43%、75.59%、24.06%、20.13%〕  plot_lines，第 371 行。横轴 Conflict index (log) -0.033 → 2.233，刻度 0.0、0.6、1.2、1.8，7.6 pt。纵轴 0.077773 → 0.49535，刻度 0.15、0.30、0.45，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 c 〔73.77%、75.59%、24.06%、20.13%〕  plot_lines，第 371 行。横轴 Footprint (log) -0.02505 → 1.695，刻度 0.0、0.5、1.0、1.5，7.6 pt。纵轴 0.078714 → 0.48082，刻度 0.15、0.30、0.45，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 d 〔7.1%、44.05%、24.06%、20.13%〕  plot_lines，第 371 行。横轴 Journey (log min) -0.0765 → 5.1765，刻度 0.0、1.5、3.0、4.5，7.6 pt。纵轴 Model response 0.075017 → 0.57497，刻度 0.2、0.4，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 e 〔40.43%、44.05%、24.06%、20.13%〕  plot_lines，第 371 行。横轴 Organisations (log) -0.05775 → 3.9078，刻度 0、1、2、3，7.6 pt。纵轴 0.085949 → 0.61445，刻度 0.2、0.4、0.6，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 f 〔73.77%、44.05%、24.06%、20.13%〕  plot_lines，第 371 行。横轴 Dependency (log) -0.02475 → 1.6747，刻度 0.0、0.5、1.0、1.5，7.6 pt。纵轴 0.029339 → 0.4972，刻度 0.2、0.4，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 g 〔7.1%、15.69%、24.06%、16.96%〕  plot_lines，第 371 行。横轴 Coast distance (log km) -0.0945 → 6.3945，刻度 0、2、4、6，7.6 pt。纵轴 Model response 0.019115 → 0.49981，刻度 0.2、0.4，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 h 〔40.43%、15.69%、24.06%、16.96%〕  plot_lines，第 371 行。横轴 Height (log m) -0.06 → 4.06，刻度 0.0、1.5、3.0，7.6 pt。纵轴 0.075534 → 0.55624，刻度 0.2、0.4，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+面板 i 〔73.77%、15.69%、24.06%、16.96%〕  plot_lines，第 371 行。横轴 Temperature (°C) -25.9 → 35.9，刻度 −20、0、20，7.6 pt。纵轴 0.063063 → 0.48667，刻度 0.15、0.30、0.45，7.6 pt。图元用 #034E7B 实线 1.4 pt、#8C2D04 实线 1.4 pt、#FEC44F 虚线 1.4 pt、#74A9CF 虚线 1.4 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.6 pt、Arial 7.8 pt、Arial 6.6 pt。基础轴线 0.74 pt。首个图例排 4 列，位置〔39.21%、2.03%、21.58%、2.5%〕，文字 6.6 pt，示例项 A、B、C、D。脚本图层中可见 #034E7B、#8C2D04、#FEC44F、#74A9CF。基础色板 #034E7B #8C2D04 #FEC44F #74A9CF。局部固定色以绘图函数为准。
+
+替换输入
+N79.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（95 项），series（4 组，首组含 y、name），xlabel=HDI，ylabel=Model response，font=7.6。
+b  x（95 项），series（4 组，首组含 y、name），xlabel=Conflict index (log)，ylabel=，font=7.6。
+c  x（95 项），series（4 组，首组含 y、name），xlabel=Footprint (log)，ylabel=，font=7.6。
+d  x（95 项），series（4 组，首组含 y、name），xlabel=Journey (log min)，ylabel=Model response，font=7.6。
+e  x（95 项），series（4 组，首组含 y、name），xlabel=Organisations (log)，ylabel=，font=7.6。
+f  x（95 项），series（4 组，首组含 y、name），xlabel=Dependency (log)，ylabel=，font=7.6。
+g  x（95 项），series（4 组，首组含 y、name），xlabel=Coast distance (log km)，ylabel=Model response，font=7.6。
+h  x（95 项），series（4 组，首组含 y、name），xlabel=Height (log m)，ylabel=，font=7.6。
+i  x（95 项），series（4 组，首组含 y、name），xlabel=Temperature (°C)，ylabel=，font=7.6。
+
+必须核对
+响应曲线不等同于因果效应，限制到数据支持范围。细虚线在缩印后要保留足够连续长度。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N79.py --write-example data.json
+python N79.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,37 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S68 科学插画 · 三维结构的叠合与多视角对读」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《三维结构的叠合与多视角对读》。Science · Baek Minkyung 等 · 作者公开稿 · Fig. 2。
+灰色参照轮廓上叠加彩色对象。
+只移植构图和统计表达。在说明模型前交代场景和关键变量。
+
+先确定统计和图层
+保留左侧一大两小、中间放大及右侧双视角。丝带为抽象示意，需要六幅本题专业渲染，未恢复结构或原模型。
+先画对象的整体轮廓与遮挡层次，再接细节窗，最后加图例。手绘替代层要标为示意，比例、方向和专业结构需回到本题素材核对。
+
+布置画面
+左侧一幅主视和两幅小视图，中间纵向放大，右边上下两个方向。灰色参照和有色结构必须来自配准后的同一视角，缺少专业渲染时仅保留版位说明。
+左右按实例分区。
+原图像素 800 × 385，宽高比约 2.078。示例画布 10.19 × 5.16 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.6%、4.1%、98.8%、95%〕  draw_structureViews，第 267 行。图元用 #60636A 实线 0.32 pt、#AAAEBA 描边 0.85 pt、#173A55 实线 0.32 pt、#6A3F19 实线 0.32 pt。
+
+字体和颜色
+测得的常用字号为 Arial 13.52 pt、Arial 6.2 pt。基础轴线 0.73 pt。脚本图层中可见 #60636A、#AAAEBA、#173A55、#6A3F19、#2D297D、#1C3449、#355D58、#303278。基础色板 #023258 #005AA6 #1B00FD #FCD5D8。局部固定色以绘图函数为准。
+
+替换输入
+S68.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  cells（6 组，首组含 x、y、width、height、mark、phase、shade、points），assets（6 组，首组含 role、image、source、required、fit）。
+
+本例只复刻版位、线条和标注。需要专用原始素材才能表现对象细节。
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Overlay 1 必填 contain、a.assets[1] Overlay 2 必填 contain、a.assets[2] Overlay 3 必填 contain、a.assets[3] Overlay 4 必填 contain、a.assets[4] Overlay 5 必填 contain、a.assets[5] Overlay 6 必填 contain。
+
+必须核对
+注明非等比例示意，区分实测图与概念图。统一视点，比较片段减少非关键环。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S68.py --write-example data.json
+python S68.py --data data.json --out figures --format svg pdf png --dpi 300

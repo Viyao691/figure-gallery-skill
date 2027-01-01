@@ -1,0 +1,41 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N207 矩阵与多面板 · 地球边界的四时期扇区对比」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《地球边界的四时期扇区对比》。Nature · van Vuuren, Detlef P. 等 · Fig. 1。
+各期保持相同扇区角度。
+只移植构图和统计表达。在紧凑空间内组织多类别对应关系。
+
+先确定统计和图层
+四时点保留九个角位与绿色至橙色的门槛，缺口与数值一起改变。图例横排，示例门槛只用于排版。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+四个极坐标扇区图按两行两列排列，所有时期锁定起始角和指标顺序。绿色内圈给安全区，黄色和橙色依次向外扩张，标签置于各扇区外沿。
+用绿黄橙分级标出超限程度。
+原图像素 1772 × 1471，宽高比约 1.205。示例画布 8.98 × 7.82 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.3%、55.9%、46.6%、40.7%〕  draw_sectorLimits，第 285 行。图元用 #181B1E 实线 1.4 pt、#86A750 填充、#49502C 描边 0.68 pt、#A47819 描边 0.68 pt。
+面板 b 〔50.7%、55.9%、46.1%、40.7%〕  draw_sectorLimits，第 285 行。
+面板 c 〔1.3%、11.1%、46.3%、41.2%〕  draw_sectorLimits，第 285 行。
+面板 d 〔50.7%、11.1%、46.5%、41.2%〕  draw_sectorLimits，第 285 行。
+面板 e 〔1.9%、2.4%、96%、5.3%〕  draw_limitsKey，第 314 行。图元用 #1F77B4 符号 s 7.8 pt、#FF7F0E 符号 s 7.8 pt、#2CA02C 符号 s 7.8 pt、#F4F4F4 填充。
+
+字体和颜色
+测得的常用字号为 Arial 8.18 pt、Arial 8.06 pt、Arial 10 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#86A750、#49502C、#A47819、#D2D2D2、#FFB900、#F7F7F7、#F67300。基础色板 #FAB800 #86A851 #3F4E26 #E6DEC7。局部固定色以绘图函数为准。
+
+替换输入
+N207.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  labels（9 项），caption=1970，values（9 项），safe=1，warning=1.82，maximum=3.31，compare（空数组）。
+b  labels（9 项），caption=2015，values（9 项），safe=1，warning=1.82，maximum=3.31，compare（空数组）。
+c  labels（9 项），caption=Scenario I, 2100，values（9 项），safe=1，warning=1.82，maximum=3.31，compare（空数组）。
+d  labels（9 项），caption=Scenario II, 2100，values（9 项），safe=1，warning=1.82，maximum=3.31，compare（空数组）。
+e  captions（3 项），compare（空数组）。
+
+必须核对
+固定扇区顺序，说明量值由半径、弧长还是面积表示。基准环虚线，风险层由内向外加深。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N207.py --write-example data.json
+python N207.py --data data.json --out figures --format svg pdf png --dpi 300

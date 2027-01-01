@@ -1,0 +1,38 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N247 矩阵与多面板 · 城乡差异与技术组合的交互」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《城乡差异与技术组合的交互》。Nature Energy · Few, Sheridan 等 · Fig. 4。
+两行两列热图用红蓝色表示相反方向。
+只移植构图和统计表达。将组合结果按任务或参数排列成可定位的格子。
+
+先确定统计和图层
+四张正负变化表共用以零为中心的分色，上蓝下红的纵向色条分段标出符号。不同面板可换行名与单位。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+四个小热图以二乘二组合，横向按聚落类型，纵向按技术组合。中性白色精确对应参照值，蓝红方向在右侧共用色条上写清。
+可从原图取色点选用 #FFB9B9 与 #64A8D8，标注需保证对比度。
+原图像素 1520 × 1299，宽高比约 1.170。示例画布 9.07 × 8.04 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.1%、8.6%、87%、88.9%〕  draw_zoneTiles，第 238 行，含 6 个附属轴。直接标注 Estimated change per site (USD / site)，9.56 pt。
+
+附属轴定位摘录
+N247-a-axis1-detail1 〔13.54%、58.47%、33.41%、37.43%〕。横轴 Rurality 0 → 4，刻度 Village、Town、City、Urban，8.05 pt。纵轴 EV deployment 4 → 0，刻度 Very high、High、Medium、Low，8.05 pt，转角 90°。图元用 zone 色标 -410 至 410。
+N247-a-axis1-detail4 〔53.3%、9.31%、33.41%、37.43%〕。横轴 Rurality 0 → 4，刻度 Village、Town、City、Urban，8.05 pt。纵轴 Meters per station 4 → 0，刻度 Very high、High、Medium、Low，8.05 pt，转角 90°。图元用 zone 色标 -410 至 410。
+N247-a-axis1-detail6 〔90.01%、28.16%、4.18%、27.83%〕。图元用 zone 色标 -410 至 410。
+
+字体和颜色
+测得的常用字号为 Arial 8.05 pt、Arial 12.94 pt、Arial 9.07 pt。基础轴线 0.73 pt。基础色板 #FFB9B9 #64A8D8 #DAEAF5 #FF6D6D。局部固定色以绘图函数为准。
+
+替换输入
+N247.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  scores（4 × 4 × 4 数组），labels（4 项），rows（4 项），titles（4 项），xlabel=Rurality，limit=410，unit=Estimated change per site，scale=USD / site。
+
+必须核对
+明确行列含义、缺失标识和色标的正负方向。行列方向一致，共用离散刻度。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N247.py --write-example data.json
+python N247.py --data data.json --out figures --format svg pdf png --dpi 300

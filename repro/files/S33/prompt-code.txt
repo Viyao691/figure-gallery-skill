@@ -1,0 +1,44 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S33 地图与空间 · 海洋保护区与漂流装置的重叠」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《海洋保护区与漂流装置的重叠》。Science Advances · Schiller Laurenne 等 · Fig. 1。
+顶部实物照片对应下方两层全球暴露地图。
+只移植构图和统计表达。先标出热点，再用同一范围的对照图解释变化。
+
+先确定统计和图层
+太平洋居中的双层地图共用边界，面积键分档，海面、设备和回收照片分开换。示例保护区为合成多边形。
+先定地理边界、投影和坐标方向，再加栅格或分区，再标观测点和连线。核对色尺的分级端点、越界值与缺测掩膜。若只有轮廓示例，不能把轮廓当作正式地理底图。
+
+布置画面
+最上三张观察场景只用于定位，下面两张椭圆世界图保持相同投影与中心经线。区域覆盖以浅粉表示，漂流点的面积和颜色分别给出图例。
+可从原图取色点选用 #DBEDFB 与 #DE9A97，标注需保证对比度。
+原图像素 784 × 1018，宽高比约 0.770。示例画布 8.25 × 10.862 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.6%、79.5%、32.1%、20.1%〕  draw_fleetFrame，第 457 行。图元用 #181B1E 实线 1.8 pt、#382F2B 实线 3.3 pt、#48403C 实线 3.3 pt、#58504D 实线 3.3 pt。
+面板 b 〔34%、79.5%、32%、20.1%〕  draw_fleetFrame，第 457 行。图元用 #082E4C 实线 0.83 pt α0.58、#0B4179 填充面、#0B4179 填充、#326294 描边 9.9 pt。
+面板 c 〔67.3%、79.5%、32.1%、20.1%〕  draw_fleetFrame，第 457 行。图元用 #152A31 描边 3.8 pt、#415961 描边 3.8 pt、#C6C4B6 描边 3.8 pt、#678489 描边 3.8 pt。
+面板 d 〔6.9%、45.7%、86.2%、32.7%〕  draw_fleetPresence，第 490 行。图元用 #4D6887 填充 α0.83、#4D6887 描边 0.33 pt α0.83、#B62527 填充 α0.83、#B62527 描边 0.33 pt α0.83。
+面板 e 〔6.9%、7.9%、86.2%、32.7%〕  draw_fleetBeaching，第 499 行。图元用 #93A8BB 描边 0.33 pt α0.83、#E4E4E4 填充面、#547A99 实心标记 13 pt² α0.85、#DD4743 实心标记 11.5–276 pt² α0.85。
+
+字体和颜色
+测得的常用字号为 Arial 6.82 pt、Arial 11.39 pt、Arial 8.12 pt。基础轴线 0.73 pt。首个图例排 3 列，位置〔29.56%、42.59%、40.88%、1.8%〕，文字 8.12 pt，示例项 Observation footprint、Overlap、No overlap。脚本图层中可见 #181B1E、#382F2B、#48403C、#58504D、#68615E、#78726F、#888280、#0B4179。基础色板 #DBEDFB #DE9A97 #ACB9C9 #185598。局部固定色以绘图函数为准。
+
+替换输入
+S33.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（1 组，首组含 role、image、source、required、fit），seed=23919，tag=A。
+b  assets（1 组，首组含 role、image、source、required、fit），seed=33125，tag=B。
+c  assets（1 组，首组含 role、image、source、required、fit），seed=16336，tag=C。
+d  ocean（对象，lon、lat、effort），labels（3 项），windows（89 组，首组含 outline、intersects）。
+e  table（98 × 4 数组），window_source=d，key（6 项），classes（3 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Offshore platform 必填 cover、b.assets[0] Gear close-up 必填 cover、c.assets[0] Recovery scene 必填 cover。
+
+必须核对
+投影与分级边界要可比，缺测地区单独标识。海洋底纹降灰，圈键放海面空处。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S33.py --write-example data.json
+python S33.py --data data.json --out figures --format svg pdf png --dpi 300

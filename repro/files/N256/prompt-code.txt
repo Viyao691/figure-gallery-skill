@@ -1,0 +1,41 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N256 系统边界与情景 · 碳中和路径与系统成本」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《碳中和路径与系统成本》。Nature · Wang, Yijing 等 · Fig. 3。
+左侧堆叠结构配右侧费用曲线和阈值标记。
+只移植构图和统计表达。比较不同干预在相同边界下的结果。
+
+先确定统计和图层
+每年并列两根九类技术的堆叠柱，两个成本窗保留红蓝边界及灰紫分区，按节点序号标起止位置。底部说明及曲线上的注释较少。
+先写系统边界与基准情景，再画共同环节和条件差异。避免将边界外量计入汇总。比较不同情景时核对单位、时间范围与分母。
+
+布置画面
+三窗横排，左边按年份分组画技术构成，中间与右边用蓝色成本边界和红色分项曲线围成区域。指定最优点用实心标记，有可行性约束时先检查再标。
+可从原图取色点选用 #CCCCFF 与 #F7CAAC，标注需保证对比度。
+原图像素 2129 × 721，宽高比约 2.953。示例画布 12.58 × 4.23 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔6.3%、25.4%、26.5%、67.7%〕  draw_powerPairs，第 278 行。横轴 -0.95075 → 9.2077，刻度 Optimal、Base、Optimal … Base，6.64 pt，转角 46°。纵轴 Total generation (PWh/year) 0 → 31.9，刻度 0、8、16、24，7.74 pt。图元用 #181B1E 描边 0.33 pt、#39DDFB 填充、#A9FFFF 填充、#ECEDEA 填充。
+面板 b 〔40.2%、25.4%、24.3%、67.7%〕  draw_rolloutCost，第 288 行，含 1 个附属轴。横轴 Transmission cost 0 → 23，刻度 0、5、10 … 20，7.74 pt。纵轴 Annual cost (billion) 0 → 3505.6，刻度 0、800、1600 … 3200，7.74 pt。图元用 #0000FF 实线 1.3 pt、#FF0000 实线 1.2 pt、#CDCEFB 填充面、#E2E2E3 填充面。
+面板 c 〔73.7%、25.4%、24.4%、67.7%〕  draw_rolloutCost，第 288 行，含 1 个附属轴。横轴 Plant cost 0 → 377，刻度 0、80、160 … 320，7.74 pt。纵轴 Annual cost (billion) 0 → 2912.9，刻度 0、600、1200 … 2400，7.74 pt。图元用 #0000FF 实线 1.3 pt、#FF0000 实线 1.2 pt、#0000FF 虚线 0.95 pt、#FF0000 虚线 0.88 pt。
+
+附属轴定位摘录
+N256-b-axis1-detail1 〔58.74%、77.33%、0.46%、12.46%〕。纵轴 0.022 → 1，刻度 0.5、1.0，6.06 pt。图元用 #181B1E 线段 0.36 pt、winter_r 色标 0.022 至 1。
+N256-c-axis1-detail1 〔77.99%、36.37%、0.41%、18.35%〕。纵轴 0.022 → 1，刻度 0.25、0.50、0.75、1.00，6.06 pt。图元用 #181B1E 线段 0.36 pt、winter_r 色标 0.022 至 1。
+
+字体和颜色
+测得的常用字号为 Arial 7.74 pt、Arial 6.42 pt、Arial 6.64 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔6.65%、77.49%、8.61%、14.56%〕，文字 6.42 pt，示例项 Offshore、Onshore、PV、Bioenergy、Nuclear … Coal。脚本图层中可见 #181B1E、#39DDFB、#A9FFFF、#ECEDEA、#F8C495、#EDAF09、#D6CBFF、#FFFF70。基础色板 #39ddfb #a9ffff #ecedea #f8c495 #edaf09 #d6cbff #ffff70 #f29b67 #bfbfbf。局部固定色以绘图函数为准。
+
+替换输入
+N256.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  keys（9 项），values（8 × 9 数组），policies（2 项），years（4 项），ylabel=Total generation (PWh/year)。
+b  x（130 项），cost（130 项），lower（130 项），other（130 项），comparison（130 项），dates（17 项），weights（17 项），xlabel=Transmission cost，ylabel=Annual cost (billion)，key=Design。
+c  x（130 项），cost（130 项），lower（130 项），other（130 项），comparison（130 项），dates（17 项），weights（17 项），xlabel=Plant cost，ylabel=Annual cost (billion)，key=Design。
+
+必须核对
+列明基准年、情景假设及保持不变的参数。核对单位、币值年份和折现口径。最优解用实点，替代路径改虚线。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N256.py --write-example data.json
+python N256.py --data data.json --out figures --format svg pdf png --dpi 300

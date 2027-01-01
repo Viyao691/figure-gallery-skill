@@ -1,0 +1,27 @@
+请用 Python、NumPy 和 Matplotlib 重绘「M03851 同星级多商品横条」。先用所给数据计算结果，再画图。
+
+参考图《不同评分的加权比例横条图》。2020 MCM C 题 · 队号 2003717 · Figure 8 · PDF 第 9 页。
+比较同一星级下三类产品所获有用票的占比，从五星向一星阅读。
+将自行取得且获准使用的 Problem_C_Data.zip 放在 inputs 目录，按 prepare.py 的筛选和聚合规则制表。
+
+统计口径与限制
+按每种商品的全部 helpful_votes 归一，没有用票的商品停止作图。该权重与原页方法可能不同，不能当作评论数分布。
+同一商品使用同一星级顺序。区分评论次数和有用票数，月份无记录与评分为零需分别处理。
+
+绘图步骤
+每组从上到下为奶嘴、微波炉、电吹风，沿用桃红、橘红和橙黄。细横条共用起点，各组之间留一条间隔；图例排在下方，横轴从零开始。
+画布 8.35 × 4.53 英寸。各视窗依次列出左边距、下边距、宽、高，按整页百分比计，原点在左下角。
+视窗 M03851-view-1 〔10.3%、23.6%、86.4%、71.7%〕
+测得的常用字号为 Arial 8 pt、Arial 9 pt、Arial 6.4 pt。
+#DF609A 填充，#FF7A29 填充，#FFBE51 填充。
+
+输入与核对
+入口为 draw.py 的 review_bars 函数。核对 prepare.py 生成的字段，数组下标从 0 开始。
+products、products[0].name、products[0].counts、products[0].votes。
+先用自备或生成的输入复算，再核对图上标注与程序输出的关键数值。若要检验输入是否传到图面，可用 --probe 在副本中试改 products.1.votes.2，输出仅供检查。换表后先核对索引范围和单位。
+
+在单图目录内运行
+python prepare.py --root "./inputs" --out data.json
+python draw.py --data data.json --out figures --format svg pdf png --dpi 300
+
+交付可独立运行的源码、输入说明、可编辑 SVG、PDF 和 300 dpi PNG。图上标明“赛题附件计算”。保留缺失处理与计算依据，不从参考图猜测缺失数据。

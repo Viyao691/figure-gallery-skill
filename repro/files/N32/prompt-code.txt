@@ -1,0 +1,39 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N32 趋势与验证 · 预报提前量与重现期的箱线矩阵」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《预报提前量与重现期的箱线矩阵》。Nature · Nearing, Grey 等 · Fig. 3。
+四格按事件重现期拆分，每格沿提前天数排列箱体。
+只移植构图和统计表达。比较长短期预测，突出提前多久仍能达到基准。
+
+先确定统计和图层
+四面板各算基线中位数，组标签同步。若组间样本量不同，别用一个总数概括整格。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+两行两列的每窗以蓝色基线箱开头，橙色预测箱沿提前量递增。标题给重现期和样本量，基线参考线按本窗计算，箱宽和横坐标间距一致。
+蓝色基线与一组橙色预报相邻，面板上方留出说明。
+原图像素 2133 × 1055，宽高比约 2.022。示例画布 8.8 × 4.3527 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔5.4%、57.1%、43.3%、34.1%〕  plot_reliability，第 325 行。1-year events ($N$ = 862)。横轴 Lead time (days) -0.55 → 8.55，刻度 0 (Ref)、0、1 … 7，7.1 pt。纵轴 F1 score -0.05 → 1.05，刻度 0、0.5、1.0，7.1 pt。图元用 #171717 实线 0.83 pt、#171717 实线 0.92 pt、#171717 描边 0.78 pt、#DF7F26 填充。
+面板 b 〔56.8%、57.1%、42.8%、34.1%〕  plot_reliability，第 325 行。2-year events ($N$ = 704)。横轴 Lead time (days) -0.55 → 8.55，刻度 0 (Ref)、0、1 … 7，7.1 pt。纵轴 F1 score -0.05 → 1.05，刻度 0、0.5、1.0，7.1 pt。图元用 #171717 实线 0.83 pt、#171717 实线 0.92 pt、#171717 描边 0.78 pt、#DF7F26 填充。
+面板 c 〔5.4%、9.9%、43.3%、30.6%〕  plot_reliability，第 325 行。5-year events ($N$ = 428)。横轴 Lead time (days) -0.55 → 8.55，刻度 0 (Ref)、0、1 … 7，7.1 pt。纵轴 F1 score -0.05 → 1.05，刻度 0、0.5、1.0，7.1 pt。图元用 #171717 实线 0.83 pt、#171717 实线 0.92 pt、#171717 描边 0.78 pt、#DF7F26 填充。
+面板 d 〔56.8%、9.9%、42.8%、30.6%〕  plot_reliability，第 325 行。10-year events ($N$ = 189)。横轴 Lead time (days) -0.55 → 8.55，刻度 0 (Ref)、0、1 … 7，7.1 pt。纵轴 F1 score -0.05 → 1.05，刻度 0、0.5、1.0，7.1 pt。图元用 #171717 实线 0.83 pt、#171717 实线 0.92 pt、#171717 描边 0.78 pt、#DF7F26 填充。
+
+字体和颜色
+测得的常用字号为 Arial 7.1 pt、Arial 7.3 pt、Arial 9 pt。基础轴线 0.74 pt。首个图例排 2 列，位置〔46.25%、95.61%、19.5%、4.19%〕，文字 7.2 pt，示例项 Baseline、Model。脚本图层中可见 #171717、#DF7F26、#467DA9。基础色板 #DF7F26 #467DA9 #814F23 #897F70。局部固定色以绘图函数为准。
+
+替换输入
+N32.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  series（1 组，首组含 name、samples），categories（9 项），xlabel=Lead time (days)，ylabel=F1 score，font=7.1，letter_size=9，ylim（2 项），legend=true，model_names（2 项），reference_series=0，reference_group=0，whisker_iqr=1.5，另有 1 个参数。
+b  series（1 组，首组含 name、samples），categories（9 项），xlabel=Lead time (days)，ylabel=F1 score，font=7.1，letter_size=9，ylim（2 项），legend=false，model_names（2 项），reference_series=0，reference_group=0，whisker_iqr=1.5，另有 1 个参数。
+c  series（1 组，首组含 name、samples），categories（9 项），xlabel=Lead time (days)，ylabel=F1 score，font=7.1，letter_size=9，ylim（2 项），legend=false，model_names（2 项），reference_series=0，reference_group=0，whisker_iqr=1.5，另有 1 个参数。
+d  series（1 组，首组含 name、samples），categories（9 项），xlabel=Lead time (days)，ylabel=F1 score，font=7.1，letter_size=9，ylim（2 项），legend=false，model_names（2 项），reference_series=0，reference_group=0，whisker_iqr=1.5，另有 1 个参数。
+
+必须核对
+确认基线的提前量，各格用统一得分尺度。蓝色不是更早一期，留空隙区分。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N32.py --write-example data.json
+python N32.py --data data.json --out figures --format svg pdf png --dpi 300

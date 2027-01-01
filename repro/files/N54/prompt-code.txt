@@ -1,0 +1,49 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N54 分布与比较 · 不同阶段的分裂小提琴误差矩阵」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《不同阶段的分裂小提琴误差矩阵》。Nature Communications · Hu, Jincheng 等 · Fig. 5。
+三列为早中晚阶段，三行为温度、电流、电压的误差。
+只移植构图和统计表达。检验新算法在哪一段缩小偏差或压缩长尾。
+
+先确定统计和图层
+左右半边共轴，黑线取中位数，红线按两端四分位各自截到轮廓。分组共用同一行纵域后再比较尾部。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+行是误差种类，列是预测阶段，每窗两个模型并排。左右半小提琴共用一条中心线与纵轴，用短横线叠加中位数和四分位距，底部图例独立说明两侧。
+粉蓝半边对照，同一中心轴上叠加中位数和四分位范围。
+原图像素 1000 × 1140，宽高比约 0.877。示例画布 6.37 × 7.48 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔11.3%、67.9%、27.5%、26.3%〕  draw_halfViolin，第 276 行。Early。横轴 -0.52 → 1.52，刻度 A、B，6.45 pt。纵轴 ΔT (°C) -357.29 → 525.23，刻度 −200、0、200、400，7.6 pt。图元用 #D24D4D 实线 0.59 pt、#181B1E 实线 1 pt、#EBC8C1 填充面 α0.94、#6771B2 填充面 α0.94。
+面板 b 〔39.9%、67.9%、27.5%、26.3%〕  draw_halfViolin，第 276 行。Middle。横轴 -0.52 → 1.52，刻度 A、B，6.45 pt。图元用 #D24D4D 实线 0.59 pt、#181B1E 实线 1 pt、#EBC8C1 填充面 α0.94、#6771B2 填充面 α0.94。
+面板 c 〔68.5%、67.9%、27.5%、26.3%〕  draw_halfViolin，第 276 行。Late。横轴 -0.52 → 1.52，刻度 A、B，6.45 pt。图元用 #D24D4D 实线 0.59 pt、#181B1E 实线 1 pt、#EBC8C1 填充面 α0.94、#6771B2 填充面 α0.94。
+面板 d 〔11.3%、39%、27.5%、26.1%〕  draw_halfViolin，第 276 行。横轴 -0.52 → 1.52，刻度 A、B，6.45 pt。纵轴 ΔI (mA) -594 → 594，刻度 −500、−250、0 … 500，7.6 pt。图元用 #D24D4D 实线 0.59 pt、#181B1E 实线 1 pt、#EBC8C1 填充面 α0.94、#6771B2 填充面 α0.94。
+面板 e 〔39.9%、39%、27.5%、26.1%〕  draw_halfViolin，第 276 行。横轴 -0.52 → 1.52，刻度 A、B，6.45 pt。图元用 #D24D4D 实线 0.59 pt、#181B1E 实线 1 pt、#EBC8C1 填充面 α0.94、#6771B2 填充面 α0.94。
+面板 f 〔68.5%、39%、27.5%、26.1%〕  draw_halfViolin，第 276 行。
+面板 g 〔11.3%、10.6%、27.5%、25%〕  draw_halfViolin，第 276 行。横轴 -0.52 → 1.52，刻度 A、B，6.45 pt。纵轴 ΔV (mV) -594 → 594，刻度 −500、−250、0 … 500，7.6 pt。图元用 #D24D4D 实线 0.59 pt、#181B1E 实线 1 pt、#EBC8C1 填充面 α0.94、#6771B2 填充面 α0.94。
+面板 h 〔39.9%、10.6%、27.5%、25%〕  draw_halfViolin，第 276 行。
+面板 i 〔68.5%、10.6%、27.5%、25%〕  draw_halfViolin，第 276 行。
+
+字体和颜色
+测得的常用字号为 Arial 7.6 pt、Arial 6.45 pt、Arial 8.4 pt。基础轴线 0.73 pt。首个图例排 4 列，位置〔26.8%、4.18%、53.69%、2.46%〕，文字 7.9 pt，示例项 Baseline、Model、Median、Quartiles。脚本图层中可见 #D24D4D、#181B1E、#EBC8C1、#6771B2。基础色板 #ebc8c1 #6771b2 #011658 #ca6772。局部固定色以绘图函数为准。
+
+替换输入
+N54.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  title=Early，categories（2 项），ylabel=ΔT (°C)，series（2 组，首组含 name、samples），ylim（2 项）。
+b  title=Middle，categories（2 项），ylabel=，series（2 组，首组含 name、samples），ylim（2 项）。
+c  title=Late，categories（2 项），ylabel=，series（2 组，首组含 name、samples），ylim（2 项）。
+d  title=，categories（2 项），ylabel=ΔI (mA)，series（2 组，首组含 name、samples），ylim（2 项）。
+e  title=，categories（2 项），ylabel=，series（2 组，首组含 name、samples），ylim（2 项）。
+f  title=，categories（2 项），ylabel=，series（2 组，首组含 name、samples），ylim（2 项）。
+g  title=，categories（2 项），ylabel=ΔV (mV)，series（2 组，首组含 name、samples），ylim（2 项）。
+h  title=，categories（2 项），ylabel=，series（2 组，首组含 name、samples），ylim（2 项）。
+i  title=，categories（2 项），ylabel=，series（2 组，首组含 name、samples），ylim（2 项）。
+
+必须核对
+核对误差正负、各行单位、样本量和密度带宽。组别和左右方向需固定，保留样本量。各行纵域不同，粗线不能盖住窄峰。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N54.py --write-example data.json
+python N54.py --data data.json --out figures --format svg pdf png --dpi 300

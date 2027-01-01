@@ -1,0 +1,46 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S54 网络与流向 · 媒体网络中的传播中心」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《媒体网络中的传播中心》。Science Advances · Amini Arash 等 · Fig. 1。
+左列参数色图。
+只移植构图和统计表达。展示连接结构，突出关键节点和路径。
+
+先确定统计和图层
+保留左右布局、点群、连续响应色标与四个有向网络，节点大小和有向边强度分别可换。场景标题与网络密度有差别。
+先核对节点表和边表的方向，再布局。相同对象保留坐标与色码。只有已声明为数量的连边才按权重缩放，汇总和筛边规则要可追查。
+
+布置画面
+左上蓝至红点云、左下连续响应场解释输入，中右四个小网络冻结相同节点布局。只改变中心媒体颜色及传播边，周围节点大小用单独规则说明。
+右侧四个等位网络对照节点影响。
+原图像素 800 × 457，宽高比约 1.751。示例画布 11.29 × 6.53 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.4%、63.3%、25.3%、32.1%〕  draw_attitude，第 248 行。横轴 Opinion -0.61405 → 0.76722，刻度 −0.6、−0.3、0.0 … 0.6，9.58 pt。纵轴 Credibility 0.091039 → 0.91246，刻度 0.2、0.4、0.6、0.8，9.58 pt。图元用 coolwarm 色标 -0.5513 至 0.7044。
+面板 b 〔8.9%、10.4%、21.1%、36.9%〕  draw_mediaIntensity，第 254 行，含 1 个附属轴。Influence intensity。横轴 Susceptibility -0.011628 → 1.0116，刻度 0.00、0.25、0.50 … 1.00，9.58 pt。纵轴 Credibility -0.011628 → 1.0116，刻度 0.00、0.25、0.50 … 1.00，9.58 pt。图元用 cividis 色标 0 至 1。
+面板 c 〔42.2%、56.2%、24.9%、39.7%〕  draw_influenceWheel，第 260 行。图元用 #535353 填充 α0.68、#535353 描边 0.72 pt α0.68、response 色标 0.08 至 0.96、#1C8CB2 实心标记 1.59e+03 pt²。
+面板 d 〔74.8%、56.2%、24.9%、39.7%〕  draw_influenceWheel，第 260 行。
+面板 e 〔42.2%、9.2%、24.9%、39.7%〕  draw_influenceWheel，第 260 行。图元用 #535353 填充 α0.68、#535353 描边 0.72 pt α0.68、response 色标 0.08 至 0.96、#CD1110 实心标记 1.59e+03 pt²。
+面板 f 〔74.8%、9.2%、24.9%、39.7%〕  draw_influenceWheel，第 260 行。
+
+附属轴定位摘录
+S54-b-axis1-detail1 〔31.27%、10.4%、0.95%、36.9%〕。纵轴 0 → 1，刻度 0.0、0.2、0.4 … 1.0，8.74 pt。图元用 #181B1E 线段 0.36 pt、cividis 色标 0 至 1。
+
+字体和颜色
+测得的常用字号为 Arial 9.58 pt、Arial 8.74 pt、Arial 11.51 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#535353、#1C8CB2、#CD1110。基础色板 #1c8cb2 #cd1110 #21386c #39a049 #e3d60b。局部固定色以绘图函数为准。
+
+替换输入
+S54.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（212 项），y（212 项），ylabel=Credibility，xlabel=Opinion。
+b  values（44 × 44 数组），x（44 项），y（44 项），ylabel=Credibility，xlabel=Susceptibility，title=Influence intensity。
+c  nodes（7 × 2 数组），edges（15 × 2 数组），sizes（7 项），values（7 项），strength（7 项），source=S，level=0，title=High credibility，subtitle=Case I，notes（2 项）。
+d  nodes（7 × 2 数组），edges（15 × 2 数组），sizes（7 项），values（7 项），strength（7 项），source=S，level=0，title=High credibility，subtitle=Case II，notes（2 项）。
+e  nodes（7 × 2 数组），edges（15 × 2 数组），sizes（7 项），values（7 项），strength（7 项），source=S，level=1，title=Low credibility，subtitle=Case I，notes（2 项）。
+f  nodes（7 × 2 数组），edges（15 × 2 数组），sizes（7 项），values（7 项），strength（7 项），source=S，level=1，title=Low credibility，subtitle=Case II，notes（2 项）。
+
+必须核对
+解释边的方向与权重，区分统计相关和实际流量。变源只改中心色，边线压灰。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S54.py --write-example data.json
+python S54.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N34 分布与比较 · 两种情景下的区域损失排行」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《两种情景下的区域损失排行》。Nature · Sun, Yida 等 · Fig. 2。
+列对应损失指标，行对应情景，各格按本地数值降序排列。
+只移植构图和统计表达。需要找出不同情景的高风险地区时并排显示各自前十。
+
+先确定统计和图层
+长条、误差和颜色分别对应量级、波动和得分。排序后三列及标签须一起移动。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+两行三列沿用同一指标列，第二种情景的横条可更长，显示每一行的刻度范围。类别名称右对齐到零点左侧，端帽和小数标签不要相撞。
+条端的细误差线留有余量，短地区名在左侧对齐。
+原图像素 2133 × 1421，宽高比约 1.501。示例画布 9.6 × 6.3958 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔14.4%、54.3%、20.3%、36%〕  plot_economy，第 312 行。Health。横轴 0 → 1.17，刻度 0.0、0.3、0.6、0.9，5.6 pt。纵轴 9.846 → -0.846，刻度 Region A、Region B、Region C … Region J，5.4 pt。图元用 #1F77B4 符号 | 3.4 pt、#393939 线段 0.46 pt、#1E61A5 填充、#98C8E0 填充。
+面板 b 〔46.9%、54.3%、20.3%、36%〕  plot_economy，第 312 行。Labour。横轴 0 → 1.17，刻度 0.0、0.3、0.6、0.9，5.6 pt。纵轴 9.846 → -0.846，刻度 Region A、Region B、Region C … Region J，5.4 pt。图元用 #1F77B4 符号 | 3.4 pt、#67001F 填充、#393939 线段 0.46 pt、#F9C6AC 填充。
+面板 c 〔78.8%、54.3%、20.3%、36%〕  plot_economy，第 312 行。Indirect。横轴 0 → 1.17，刻度 0.0、0.3、0.6、0.9，5.6 pt。纵轴 9.846 → -0.846，刻度 Region A、Region B、Region C … Region J，5.4 pt。图元用 #1F77B4 符号 | 3.4 pt、#393939 线段 0.46 pt、#053061 填充、#144E8A 填充。
+面板 d 〔14.4%、9.4%、20.3%、36.7%〕  plot_economy，第 312 行。横轴 Value added loss (%) 0 → 1.17，刻度 0.0、0.3、0.6、0.9，5.6 pt。纵轴 9.846 → -0.846，刻度 Region A、Region B、Region C … Region J，5.4 pt。图元用 #1F77B4 符号 | 3.4 pt、#393939 线段 0.46 pt、#FAE8DE 填充、#840924 填充。
+面板 e 〔46.9%、9.4%、20.3%、36.7%〕  plot_economy，第 312 行。横轴 Value added loss (%) 0 → 1.17，刻度 0.0、0.3、0.6、0.9，5.6 pt。纵轴 9.846 → -0.846，刻度 Region A、Region B、Region C … Region J，5.4 pt。图元用 #1F77B4 符号 | 3.4 pt、#67001F 填充、#393939 线段 0.46 pt、#FDDCC9 填充。
+面板 f 〔78.8%、9.4%、20.3%、36.7%〕  plot_economy，第 312 行。横轴 Value added loss (%) 0 → 1.17，刻度 0.0、0.3、0.6、0.9，5.6 pt。纵轴 9.846 → -0.846，刻度 Region A、Region B、Region C … Region J，5.4 pt。图元用 #053061 填充、#1F77B4 符号 | 3.4 pt、#393939 线段 0.46 pt、#144E8A 填充。
+
+字体和颜色
+测得的常用字号为 Arial 5.4 pt、Arial 5.6 pt、Arial 10 pt。基础轴线 0.74 pt。脚本图层中可见 #1F77B4、#393939、#1E61A5、#98C8E0、#F7B596、#FBCCB4、#87BEDA、#EE9677。基础色板 #D9614D #D1E7F3 #F5A682 #B21F2C。局部固定色以绘图函数为准。
+
+替换输入
+N34.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  categories（10 项），values（10 项），err（10 项），scores（10 项），xlim（2 项），xlabel=，title=Health。
+b  categories（10 项），values（10 项），err（10 项），scores（10 项），xlim（2 项），xlabel=，title=Labour。
+c  categories（10 项），values（10 项），err（10 项），scores（10 项），xlim（2 项），xlabel=，title=Indirect。
+d  categories（10 项），values（10 项），err（10 项），scores（10 项），xlim（2 项），xlabel=Value added loss (%)，title=。
+e  categories（10 项），values（10 项），err（10 项），scores（10 项），xlim（2 项），xlabel=Value added loss (%)，title=。
+f  categories（10 项），values（10 项），err（10 项），scores（10 项），xlim（2 项），xlabel=Value added loss (%)，title=。
+
+必须核对
+同一行可能换了地区，追踪固定对象时改用统一行序。行高相同不代表同一地区，需逐行贴名。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N34.py --write-example data.json
+python N34.py --data data.json --out figures --format svg pdf png --dpi 300

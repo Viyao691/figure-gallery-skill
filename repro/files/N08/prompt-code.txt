@@ -1,0 +1,35 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N08 系统边界与情景 · 系统边界与情景矩阵」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《系统边界与情景矩阵》。Communications Earth & Environment · 出版方配图 · Fig. 1。
+上半主干水平走，损失向下，外部输入和回流绕上沿。下左用二维矩阵组合两种条件，下右解释编号。
+只移植构图和统计表达。为供应链标明边界，先排输入与输出，再在对应节点挂政策编号，矩阵格中复用同一编号。
+
+先确定统计和图层
+主链、上绕回流、损失和库存分层。下方九种组合逐项填入编号与等级，换成水网时转移入口和存量位置。少数侧线与长标签略简化。
+先写系统边界与基准情景，再画共同环节和条件差异。避免将边界外量计入汇总。比较不同情景时核对单位、时间范围与分母。
+
+布置画面
+上半部为跨系统的长流程，分区由浅色细框圈定，回路从顶部绕行。下左情景矩阵重复相同小图元，下右按符号和线型分别列图例。
+浅绿、黄、蓝区分对象类别，黑、红、蓝线分物质与能耗等关系。编号小圆在图例和矩阵复现。衬线正文配短码。
+原图像素 2000 × 1766，宽高比约 1.133。示例画布 10.94 × 9.74 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.9%、42.7%、98.2%、54.6%〕  draw_systemLink，第 245 行。图元用 #181B1E 填充、#181B1E 描边 0.66 pt、#181B1E 描边 0.52 pt、#E2F5DB 填充。
+面板 b 〔1.1%、2.7%、97.6%、37.8%〕  draw_scenarios，第 303 行。图元用 #181B1E 描边 0.52 pt、#FFF485 填充、#FA2F27 填充、#497AC6 填充。
+
+字体和颜色
+测得的常用字号为 Arial 8.29 pt、Arial 7.39 pt、Times New Roman 6.25 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#E2F5DB、#F9FED2、#EB1712、#AA1816、#EC231E、#EE3E3A、#F26763。基础色板 #E2F5DB #F3FCA6 #B7CAE7 #FF1E0B #5378C9。局部固定色以绘图函数为准。
+
+替换输入
+N08.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  title=System framework，steps（14 项），kind（14 项），loss（8 项），highs（4 项），side（2 项），flows（4 项），recycle=5，boundary=System boundary，types（7 项），legend（9 项）。
+b  title=Combination scenarios，x=Material transition，y=Technology transition，codes（3 × 3 × 9 数组），levels（3 项），kinds（4 项），arrows（6 项），descriptors（5 项），title2=Legend，scenarios=Combination，indicator=Indicator。
+
+必须核对
+库存量与流率单位、组合因子和水平顺序。颜色还要配字母或纹理，避免高低只能靠红绿识别。图例线样必须能分辨细红回路与黑色物料流。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N08.py --write-example data.json
+python N08.py --data data.json --out figures --format svg pdf png --dpi 300

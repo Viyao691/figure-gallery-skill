@@ -1,0 +1,55 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N26 网络与流向 · 网络总览与四列路径分解」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《网络总览与四列路径分解》。Cell Stem Cell · 附件原样 · Fig. 4。
+左右两列对照两个系统，顶排看关系集中在哪些节点，中排把连接拆成四级，底排用影像和半小提琴补充证据。
+只移植构图和统计表达。对照两张供应网络先固定节点身份和排序，选一条重要路径展开到中介层，末排补该路径指标分布。
+
+先确定统计和图层
+节点权重、正负连边和流带的流量与评分分开编码，半小提琴侧置原始点。三个观测位的通道颜色共用图例，实图需另备。
+先核对节点表和边表的方向，再布局。相同对象保留坐标与色码。只有已声明为数量的连边才按权重缩放，汇总和筛边规则要可追查。
+
+布置画面
+两个圆形网络各自对应一列流带，圆周节点顺序与下一排路径可互查。黑底局部图横向贯通，下排四个分布窗对齐同一基线。
+红弧用透明度让次要边后退，节点大小、边宽、颜色各给小图例。中间标签白底细框，下方半提琴让出一侧给观测点。
+原图像素 868 × 1060，宽高比约 0.819。示例画布 10.907 × 13.383 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.4%、74.7%、47.3%、23.7%〕  draw_linkedWheel，第 445 行。图元用 #181B1E 描边 0.65 pt、#69B773 填充、#CCC194 填充、#C12825 描边 0.65 pt α0.1。
+面板 b 〔50.9%、74.7%、47.7%、23.7%〕  draw_linkedWheel，第 445 行。图元用 #181B1E 描边 0.65 pt、#69B773 填充、#CCC194 填充、#EC7953 填充。
+面板 c 〔1.4%、42.2%、47.3%、31%〕  draw_rankStream，第 479 行，含 1 个附属轴。图元用 #563A32 描边 0.45 pt α0.74、#EDEAE9 填充、#181B1E 描边 0.71 pt、#FCE4D9 填充 α0.74。
+面板 d 〔50.9%、42.2%、47.7%、31%〕  draw_rankStream，第 479 行，含 1 个附属轴。图元用 #563A32 描边 0.45 pt α0.74、#EDEAE9 填充、#181B1E 描边 0.71 pt、#FCE5DA 填充 α0.74。
+面板 e 〔5.9%、21.1%、91.3%、20.1%〕  draw_lineup，第 510 行。图元用 #06070D 填充、#181B1E 描边 0.45 pt、#CF1259 实心标记 0.08–24.9 pt² α0.37、#37B6D2 实心标记 0.05–48.2 pt² α0.45。
+面板 f 〔9.4%、6.2%、16.6%、11.5%〕  draw_splitSummary，第 522 行。Comparison 1。横轴 -0.49 → 1.5，刻度 Base、Alt，7.36 pt，转角 23°。纵轴 Indicator -0.14496 → 0.34552，刻度 0.00、0.15、0.30，7.36 pt。图元用 #181B1E 实线 0.78 pt、#181B1E 实心标记 2.75 pt² α0.61、#78B09A 填充面 α0.94、#D59D75 填充面 α0.94。
+面板 g 〔32.1%、6.2%、16.6%、11.5%〕  draw_splitSummary，第 522 行。Comparison 2。横轴 -0.49 → 1.5，刻度 Base、Alt，7.36 pt，转角 23°。纵轴 -0.075726 → 0.31546，刻度 0.0、0.1、0.2、0.3，7.36 pt。图元用 #181B1E 实线 0.78 pt、#181B1E 实心标记 2.75 pt² α0.61、#78B09A 填充面 α0.94、#D59D75 填充面 α0.94。
+面板 h 〔58%、6.2%、16.6%、11.5%〕  draw_splitSummary，第 522 行。Comparison 3。横轴 -0.49 → 1.5，刻度 Base、Alt，7.36 pt，转角 23°。纵轴 Indicator -0.062354 → 0.30093，刻度 0.0、0.1、0.2、0.3，7.36 pt。图元用 #181B1E 实线 0.78 pt、#181B1E 实心标记 2.75 pt² α0.61、#78B09A 填充面 α0.94、#F3CF85 填充面 α0.94。
+面板 i 〔80.8%、6.2%、16.6%、11.5%〕  draw_splitSummary，第 522 行。Comparison 4。横轴 -0.49 → 1.5，刻度 Base、Alt，7.36 pt，转角 23°。纵轴 -0.11802 → 0.39546，刻度 0.00、0.15、0.30，7.36 pt。图元用 #181B1E 实线 0.78 pt、#181B1E 实心标记 2.75 pt² α0.61、#78B09A 填充面 α0.94、#F3CF85 填充面 α0.94。
+
+附属轴定位摘录
+N26-c-axis1-detail1 〔44.06%、60.15%、1.09%、10.31%〕。纵轴 0.135 → 1.48，刻度 0.1、0.8、1.5，6.17 pt。图元用 #181B1E 线段 0.36 pt、val 色标 0.135 至 1.48。
+
+字体和颜色
+测得的常用字号为 Arial 7.65 pt、Arial 7.62 pt、Arial 7.36 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#69B773、#CCC194、#C12825、#EC7953、#80A5D2、#6B5382、#7E3A43。基础色板 #E7B9AA #F5DCD5 #BA2B2F #429B7D。局部固定色以绘图函数为准。
+
+替换输入
+N26.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  nodes（18 项），weights（18 项），links（19 × 3 数组），title=Network I，scale=3.5，unit=Strength，nodekey=Size，tones（8 项）。
+b  nodes（19 项），weights（19 项），links（20 × 3 数组），title=Network II，scale=3.5，unit=Strength，nodekey=Size，tones（8 项）。
+c  names（4 组，子项不等长），paths（24 × 4 数组），amount（24 项），scores（24 项），title=Network I，headers（4 项），legend=Index。
+d  names（4 组，子项不等长），paths（26 × 4 数组），amount（26 项），scores（26 项），title=Network II，headers（4 项），legend=Index。
+e  assets（3 组，首组含 role、image、source、required、fit），tiles（3 组，首组含 seed、tones、mode），channels（3 项），caption（3 项）。
+f  names（2 项），samples（2 × 128 数组），ylabel=Indicator，tones（2 项），view=mean，error=sem，title=Comparison 1。
+g  names（2 项），samples（2 × 128 数组），ylabel=，tones（2 项），view=mean，error=sem，title=Comparison 2。
+h  names（2 项），samples（2 × 58 数组），ylabel=Indicator，tones（2 项），view=mean，error=sem，title=Comparison 3。
+i  names（2 项），samples（2 × 58 数组），ylabel=，tones（2 项），view=mean，error=sem，title=Comparison 4。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+e.assets[0] Field 0 必填 contain、e.assets[1] Field 1 必填 contain、e.assets[2] Field 2 必填 contain。
+
+必须核对
+节点权重、关系符号、边强度的定义和量程。两个网络的色限不同，跨图比较必须统一或明示。节点大小、边权、流带色值分图注明。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N26.py --write-example data.json
+python N26.py --data data.json --out figures --format svg pdf png --dpi 300

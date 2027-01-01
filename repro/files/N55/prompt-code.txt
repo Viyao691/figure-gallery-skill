@@ -1,0 +1,39 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N55 算法与流程 · 从卫星影像到城市流量的预测架构」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《从卫星影像到城市流量的预测架构》。Nature Communications · Xu, Yichen 等 · Fig. 1。
+先交代研究区域和分布，再并列常规输入与影像输入的处理路径。
+只移植构图和统计表达。展示引入空间特征后，哪些模型步骤发生改变。
+
+先确定统计和图层
+城市建成区、州界和湖泊取自 Natural Earth，城市标签与排名可替换。下方网格、特征层和网络逐层生成，原始遥感影像未还原，样本是模拟格网。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+上排左侧地图给城市位置，右侧多色长尾曲线按同一城市配色。下排两条宽流程图分别交代训练和迁移，影像块、特征层、输出图由左到右对齐。
+卫星图块、蓝色特征层和节点示意分别表示三种数据形态。
+原图像素 2050 × 1995，宽高比约 1.028。示例画布 11.634 × 11.791 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔3.8%、56.3%、57.8%、41.2%〕  draw_metroAreas，第 457 行。图元用 #EFEFEF 填充、#D8D8D8 描边 0.33 pt、#CED1D4 填充、#CACFCE 描边 0.17 pt。
+面板 b 〔69.9%、57.9%、27.9%、39.5%〕  draw_rankLayers，第 470 行。横轴 Rank 对数 0.65282 → 7751，刻度 $\mathdefault{10^{0}}$、$\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$、$\mathdefault{10^{3}}$，9.62 pt。纵轴 Employment 对数 0.55271 → 255580，刻度 $\mathdefault{10^{0}}$、$\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$ … $\mathdefault{10^{5}}$，9.62 pt。图元用 #82B3D4 实线 1.6 pt、#82B3D4 符号 o 3.3 pt、#2593C7 实线 1.6 pt、#2593C7 符号 o 3.3 pt。
+面板 c 〔3.3%、30.8%、95.1%、19.8%〕  draw_convSteps，第 508 行。图元用 #F17031 实线 0.39 pt、#F17031 描边 0.72 pt、#E53328 实线 0.93 pt、#060611 填充面。
+面板 d 〔3.3%、3.2%、95.1%、27.6%〕  draw_geoOutput，第 537 行。图元用 #181B1E 实线 0.79 pt、#FA5DBA 填充、#B4498A 描边 0.35 pt、#FB85CB 填充。
+
+字体和颜色
+测得的常用字号为 Arial 9.62 pt、Arial 8.14 pt、Arial 7.9 pt。基础轴线 0.73 pt。首个图例排 1 列，位置〔90.75%、84.14%、6.76%、12.97%〕，文字 7.9 pt，示例项 MA -2.33、MB -2.35、MC -2.41、MD -2.18、ME -2.26 … MJ -2.34。脚本图层中可见 #EFEFEF、#D8D8D8、#CED1D4、#CACFCE、#739EBB、#2382B0、#86BF44、#DF7478。基础色板 #82b3d4 #2593c7 #98d94a #ff8286 #e61a28 #f99025 #fcc23a #beadd2 #68278f #9f5b26。局部固定色以绘图函数为准。
+
+替换输入
+N55.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  sites（10 项），coords（10 × 2 数组），shift（10 × 2 数组），outlines（10 组，子项不等长）。
+b  calls（10 组，子项不等长），key（10 项），xlabel=Rank，ylabel=Employment。
+c  patch（16 × 14 数组），embedding（8 × 2 数组），network（2 项），headers（5 项），caption=STEP 1 Image embedding，tags（2 项）。
+d  tile（20 × 28 数组），coordinates（6 × 2 数组），edges（7 × 2 数组），profiles（9 × 4 数组），weight=weights，caption=STEP 2 Flow prediction，labels（4 项），models（2 项），results（3 项）。
+
+必须核对
+训练与外推城市单列，注明影像分辨率。连接线标明输入分辨率，不能把两个编码器看成串联。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N55.py --write-example data.json
+python N55.py --data data.json --out figures --format svg pdf png --dpi 300

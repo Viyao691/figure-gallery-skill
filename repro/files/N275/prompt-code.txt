@@ -1,0 +1,39 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N275 算法与流程 · 两类电池的内部机理对照」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《两类电池的内部机理对照》。Nature Communications · Hou, Wentao 等 · Fig. 1。
+统一剖面方向。
+只移植构图和统计表达。把输入、关键模块与实际输出明确对应。
+
+先确定统计和图层
+双槽剖面、粒子分组、极板和两套标尺分层，数值改变会重排刻度及差值，省略原化学式。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+左右并列两种结构，外侧电极方向一致，顶部回路分别标输入和输出。下方浅蓝、浅黄两张标尺卡说明势差，当前位置由给定电势换算。
+分别以蓝黄底色配对说明。
+原图像素 1997 × 1143，宽高比约 1.747。示例画布 11.97 × 6.931 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.3%、39.1%、51%、57%〕  draw_electrode，第 287 行。图元用 #222323 填充、#1F2121 描边 0.35 pt、#3D3E3E 填充、#7D7E7E 填充。
+面板 b 〔1.2%、5%、45.5%、29.9%〕  draw_potentialBar，第 336 行。图元用 #181B1E 填充、#181B1E 实线 1.6 pt、#181B1E 描边 1.1 pt、#0E2FEE 实线 1.6 pt。
+面板 c 〔54.4%、39.1%、44.8%、57%〕  draw_electrode，第 287 行。图元用 #FFCC10 填充、#E370DD 填充、#A456A2 描边 0.35 pt、#E477DF 填充。
+面板 d 〔53.9%、5%、45.5%、29.9%〕  draw_potentialBar，第 336 行。图元用 #181B1E 填充、#0E2FEE 实线 1.6 pt、#181B1E 实线 1.6 pt、#EC1011 实线 1.6 pt。
+
+字体和颜色
+测得的常用字号为 Arial 8.62 pt、Arial 9.12 pt、Arial 9.65 pt。基础轴线 0.73 pt。脚本图层中可见 #222323、#1F2121、#3D3E3E、#7D7E7E、#E370DD、#A456A2、#E682E1、#EFABEB。基础色板 #CAEEFB #FFFF99 #8ED973 #F2AA84。局部固定色以绘图函数为准。
+
+替换输入
+N275.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  title=Conventional cell，labels（6 项），legend（4 项），marks（2 项），layers=4，arms=4。
+b  potential（4 项），labels（4 项），unit=V，spans（2 × 2 数组），title=Potential difference。
+c  title=Concentration cell，labels（6 项），legend（4 项），marks（2 项），layers=4，arms=4。
+d  potential（3 项），labels（3 项），unit=V，spans（3 × 2 数组），title=Potential difference。
+
+必须核对
+模型层、实物层和数据层分别标注，核对连接方向。电极方向固定，颜色继承到标记。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N275.py --write-example data.json
+python N275.py --data data.json --out figures --format svg pdf png --dpi 300

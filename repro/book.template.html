@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>绘图例馆 · 逐图提示词册 4.0</title>
+<style>
+:root{color:#163656;background:#f1f6fc;font:15px/1.72 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;--b:#185fb2;--line:#dae6f1}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body,h1,h2,p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button,select,input{background:#fff;border:1px solid #d2dfed;border-radius:8px;min-height:37px;padding:5px 12px}
+button:hover{background:#eaf4ff;color:#115498}
+button[aria-pressed=true],#copy{background:var(--b);color:#fff;border-color:var(--b)}
+#copy:hover{background:#114e97}
+:focus-visible{outline:3px solid #60a9eb;outline-offset:2px}
+a{color:var(--b);text-decoration:none}
+header{border-bottom:1px solid var(--line);background:#fff}
+.wrap{max-width:1430px;width:94%;margin:auto}
+.bar,nav,.tools,.row,.titleline{display:flex;align-items:center;gap:9px}
+.bar{min-height:72px;gap:16px;justify-content:space-between}
+h1{font-size:20px;white-space:nowrap;letter-spacing:.03em}
+h1 span{font-weight:550;color:#527091;font-size:16px}
+nav{flex:1;max-width:830px}
+input{height:42px;min-width:0;flex:1}
+select{height:42px;font-size:14px}
+small,#count{color:#546d84;font-size:13px}
+main.wrap{display:grid;grid-template-columns:clamp(310px,27vw,392px) minmax(0,1fr);gap:18px;padding:20px 0;height:calc(100dvh - 73px)}
+section,article{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.titleline{justify-content:space-between;padding:12px 15px;background:#f7fbff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+#reset{color:var(--b);border:0;padding:0 5px;font-size:14px;min-height:28px;background:transparent}
+#results button{display:block;width:100%;text-align:left;border:none;border-bottom:1px solid #edf2f6;padding:13px 17px 14px;border-radius:0}
+#results button.current{background:#e6f2ff;box-shadow:inset 3px 0 var(--b)}
+#results b,#results span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#results b{font-size:15px;line-height:1.5;font-weight:620}
+#results span{font-size:12px;color:#496989;margin-bottom:5px}
+.id{color:var(--b);font:600 14px/1.7 Consolas,monospace}
+article{padding:23px clamp(21px,3vw,45px) 34px}
+h2{font-size:clamp(21px,2vw,28px);line-height:1.45;margin-top:4px}
+.source{margin:7px 0;color:#4e6680;overflow-wrap:anywhere;font-size:14px}
+.summary{display:flex;gap:9px;flex-wrap:wrap;align-items:center;color:#43607c;font-size:13px}
+.row{justify-content:space-between;padding:10px 0;margin:12px 0 15px;background:#fff;border-block:1px solid var(--line);position:sticky;top:-23px;z-index:1;flex-wrap:wrap}
+.tools button,.row button{font-size:14px}
+#body{overflow-wrap:anywhere;font-size:15px;line-height:1.92;letter-spacing:.005em}
+#body p{margin:9px 0;white-space:pre-wrap}
+#body h3{font-size:16px;margin:20px 0 0}
+#body p:first-child{font-weight:615;color:#0f437d}
+#body i{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:baseline;margin:0 3px;border:1px solid #203d5918}
+code{font-family:Consolas,monospace}
+#body code{display:block;padding:11px 14px;background:#f3f7fc;border-radius:7px;font-size:14px}
+#feedback{background:#143958;color:white;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:8px 18px;border-radius:8px;z-index:5}
+#body mark{background:#ffe3a0;color:#3d2e0a}
+.empty{padding:22px 17px}
+#switch{display:none}
+.tail{margin-top:25px;padding-top:15px;border-top:1px solid var(--line)}
+#body .color{white-space:nowrap}
+@media(max-width:840px){
+ .bar{flex-wrap:wrap;gap:5px;padding:10px 0 14px}nav{order:3;flex:100%;flex-wrap:wrap}
+ input{flex:100%;font-size:16px}select{flex:1;height:37px}
+ main.wrap{display:block;height:auto;padding:10px 0}
+ section,article{overflow:visible}
+ article{padding:15px}
+ .row{top:0;gap:6px}.row button{padding-inline:8px;font-size:13px}
+ #chars{display:none}
+ #switch{display:block;background:none;border:0;color:var(--b);padding-left:0}
+ main:not(.reading) article,main.reading section{display:none}
+ #body{font-size:14px}
+}
+</style>
+</head>
+<body>
+<header><div class="bar wrap">
+<h1>绘图例馆 <span> / 提示词册</span></h1>
+<nav aria-label="搜索和筛选">
+<input id="q" type="search" placeholder="搜索全文，如 放大窗、传球、M07945" aria-label="搜索提示词全文">
+<select id="g" aria-label="分馆"></select>
+<select id="kind" aria-label="图型"></select>
+</nav>
+<small id="total"></small>
+</div></header>
+<main id="main" class="wrap">
+<section id="side"><div class="titleline"><span id="count" role="status"></span><button id="reset">重置</button></div>
+<div id="results"></div></section>
+<article id="viewer"><button id="switch">← 返回检索结果</button>
+<div id="heading"></div><div id="operations" class="row">
+<div class="tools"><button id="code" aria-pressed="true">源码提示词</button><button id="visual" aria-pressed="false">视觉提示词</button></div>
+<div class="tools"><small id="chars"></small><button id="copy">复制全文</button></div>
+</div><div id="body"></div><p class="tail"><small>按图号在 files 目录找到绘图脚本。期刊示例由脚本生成，美赛读数和赛题附件请自行准备。</small></p></article>
+</main>
+<div id="feedback" role="status" hidden></div>
+<script id="data" type="application/json">__BOOK_DATA__</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k);
+const docs=JSON.parse(el('data').textContent);
+const all=new Map(docs.map(r=>[r.id,r]));
+const norm=s=>String(s).toLowerCase().trim();
+const textIndex=new Map(docs.map(r=>[r.id,norm([r.id,r.label,r.kind,r.journal,r.source,r.input,r.citation,r.prompt_code,r.prompt_visual,r.script].join(' '))]));
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const active=()=>current?.[visual?'prompt_visual':'prompt_code']||'';
+const small=()=>matchMedia('(max-width:840px)').matches;
+let current,terms=[],visible=[],visual=false,timeout;
+el('total').textContent='共 '+docs.length+' 张 · '+(docs.length*2).toLocaleString('zh-CN')+' 份提示词';
+function options(id,title,values){
+ const prev=el(id).value;
+ el(id).innerHTML='<option value="">'+title+'</option>'+[...new Set(values)].map(v=>`<option>${esc(v)}</option>`).join('');
+ if(values.includes(prev))el(id).value=prev;
+}
+function kinds(){
+ const g=el('g').value;
+ options('kind','全部图型',docs.filter(d=>!g||d.group===g).map(r=>r.kind));
+}
+function span(s){
+ const bits=s.split(/(#[0-9A-Fa-f]{6}\b)/g);
+ const hi=t=>{
+   if(!terms.length)return esc(t);
+   const txt=t.toLowerCase(),spans=[];
+   for(const term of terms){
+     const ix=txt.indexOf(term);
+     if(ix>=0)spans.push([ix,ix+term.length]);
+   }
+   let at=0,out='';
+   for(const [start,end]of spans.sort((a,b)=>a[0]-b[0])){
+     if(start<at)continue;
+     out+=esc(t.slice(at,start))+'<mark>'+esc(t.slice(start,end))+'</mark>';
+     at=end;
+   }
+   return out+esc(t.slice(at));
+ };
+ return bits.map((v,i)=>i%2?`<span class="color"><i style="background:${v}"></i>${v}</span>`:hi(v)).join('');
+}
+function show(){
+ const r=current;
+ el('operations').hidden=!r;
+ if(!r){el('body').textContent='';el('heading').innerHTML='<h2>没有找到匹配图例</h2><p>可以删掉一个关键词或重置筛选。</p>';return}
+ el('heading').innerHTML=`<div class="summary"><b class="id">${r.id}</b> / ${esc(r.group)} · ${esc(r.kind)} · ${esc(r.source)}${r.grade?' · '+esc(r.grade):''}</div>
+ <h2>${esc(r.label)}</h2><p class="source"><a href="https://github.com/Viyao691/figure-gallery-skill/tree/repro-v4.0.0/repro/files/${r.id}" target="_blank" rel="noopener noreferrer">查看源码 ↗</a> · ${esc(r.citation)} ${r.url?`<a rel="noopener noreferrer" href="${esc(r.url)}" target="_blank">原文 ↗</a>`:''}</p>`;
+ el('visual').setAttribute('aria-pressed',String(visual));el('code').setAttribute('aria-pressed',String(!visual));
+ el('chars').textContent=[...active()].length.toLocaleString('zh-CN')+' 字符';
+ el('body').innerHTML=active().split(/\n\n+/).map(block=>{
+    const lines=block.split('\n');
+    return lines.map((v,i)=>{
+      const typ=(v.startsWith('python ')?'code':!i&&lines.length>1&&v.length<20&&!/[。！〕]$/.test(v)?'h3':'p');
+      return '<'+typ+'>'+span(v)+'</'+typ+'>';
+    }).join('');
+ }).join('');
+ el('viewer').scrollTop=0;
+}
+function select(k,focus=true){
+ current=all.get(k);
+ document.querySelector('#results .current')?.classList.remove('current');
+ if(current){
+   el('row-'+k)?.classList.add('current');
+   if(focus)history.replaceState(null,'','#'+k);
+ }
+ if(focus){el('main').classList.add('reading');if(small())window.scrollTo(0,0)}
+ show();
+}
+function render(prefer=''){
+ const group=el('g').value,kind=el('kind').value;
+ terms=norm(el('q').value).split(/\s+/).filter(Boolean);
+ visible=docs.filter(r=>(!group||r.group===group)&&(!kind||r.kind===kind)&&terms.every(s=>all.has(s.toUpperCase())?s.toUpperCase()===r.id:textIndex.get(r.id).includes(s)));
+ el('count').textContent=visible.length+' 张图 · '+visible.length*2+' 份提示词';
+ el('results').innerHTML=visible.length?visible.map(r=>`<button data-id="${r.id}" id="row-${r.id}"><span><code class="id">${r.id}</code>　${esc(r.journal||r.source)}</span><b>${esc(r.label)}</b></button>`).join(''):'<p class="empty">没有匹配结果，请调整筛选。</p>';
+ el('main').classList.remove('reading');
+ const key=visible.find(v=>v.id===prefer)?.id||visible[0]?.id;
+ select(key,false);
+ el('side').scrollTop=0;
+ if(prefer&&key===prefer){el('main').classList.add('reading');if(!small())el('row-'+key).scrollIntoView({block:'center'})}
+}
+el('q').oninput=()=>render();
+el('q').onkeydown=e=>{if(e.key==='Enter'&&visible.length)select(visible[0].id)};
+el('g').onchange=()=>{kinds();render()};
+el('kind').onchange=()=>render();
+el('reset').onclick=()=>{el('g').value=el('kind').value=el('q').value='';kinds();render()};
+el('results').onclick=e=>{const key=e.target.closest('[data-id]')?.dataset.id;if(key)select(key)};
+el('switch').onclick=()=>{el('main').classList.remove('reading');if(current)el('row-'+current.id)?.scrollIntoView({block:'center'})};
+el('code').onclick=()=>{visual=false;show()};
+el('visual').onclick=()=>{visual=true;show()};
+el('copy').onclick=async()=>{
+ let ok=false;
+ try{await navigator.clipboard.writeText(active());ok=true}catch{}
+ if(!ok){
+   const t=document.createElement('textarea');t.value=active();t.style.cssText='position:fixed;left:-9999px';document.body.appendChild(t);t.select();
+   try{ok=document.execCommand('copy')}catch{} t.remove();
+ }
+ if(!ok){const rg=document.createRange();rg.selectNodeContents(el('body'));const sel=getSelection();sel.removeAllRanges();sel.addRange(rg)}
+ el('feedback').textContent=ok?'已复制 '+current.id+(visual?' 视觉提示词':' 源码提示词'):'已选中正文，请按 Ctrl+C 复制';
+ el('feedback').hidden=false;clearTimeout(timeout);timeout=setTimeout(()=>el('feedback').hidden=true,1700);
+};
+document.addEventListener('keydown',e=>{if(e.key==='/'&&e.target!==el('q')){e.preventDefault();el('q').focus();el('q').select()}});
+options('g','全部分馆',docs.map(r=>r.group));kinds();render(location.hash.slice(1).toUpperCase());
+</script>
+</body>
+</html>

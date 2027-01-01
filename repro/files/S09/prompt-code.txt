@@ -1,0 +1,37 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S09 算法与流程 · 三种注意力机制的空间范围」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《三种注意力机制的空间范围》。Science Advances · Couairon Guillaume 等 · Fig. 6。
+三列用不同立体网格示意模型可见区域。
+只移植构图和统计表达。把输入、关键模块与实际输出明确对应。
+
+先确定统计和图层
+二维、三维与跨层注意力按窗口格数分别绘制，跳接线和文字独立修改，末列叠块投影较规整。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+竖线分出三种注意力方案，顶排红蓝模块给出顺序，中排用灰色网格块标明参与计算的空间范围。右列两个窗口用加号衔接，复杂度说明靠下对齐。
+可从原图取色点选用 #E92B2B 与 #6D9EEB，标注需保证对比度。
+原图像素 712 × 346，宽高比约 2.058。示例画布 12.681 × 6.384 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.7%、4.2%、28.2%、87.4%〕  draw_patchAttention，第 298 行。图元用 #414141 描边 0.65 pt、#EEEEEE 填充、#434343 描边 0.78 pt、#F2F2F2 填充。
+面板 b 〔30.2%、4.2%、29.3%、87.4%〕  draw_patchAttention，第 298 行。
+面板 c 〔61.7%、4.2%、37.7%、87.4%〕  draw_patchAttention，第 298 行。
+
+字体和颜色
+测得的常用字号为 DejaVu Serif 11.87 pt、Arial 10.32 pt、Arial 12.84 pt。基础轴线 0.73 pt。脚本图层中可见 #414141、#EEEEEE、#434343、#F2F2F2、#BEBFBF、#181B1E、#E92B2B、#B52728。基础色板 #E92B2B #6D9EEB #C3C2FE #290700。局部固定色以绘图函数为准。
+
+替换输入
+S09.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  title=Column concatenation，dims（1 × 3 数组），methods（1 项），end=MLP，label=2D attention windows with vertical level…，notes=Parameter count O(Z²d²)，detail=Receptive field size，range=Z。
+b  title=Local attention，dims（1 × 3 数组），methods（1 项），end=MLP，label=3D attention windows，notes=Parameter count O(d²)，detail=Receptive field size，range=2。
+c  title=Cross-level attention，dims（2 × 3 数组），methods（2 项），end=MLP，label=2D windows + column attention，notes=Parameter count O(d²)，detail=Receptive field size，range=Z。
+
+必须核对
+模型层、实物层和数据层分别标注，核对连接方向。网格同角同宽，新增维明确错位。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S09.py --write-example data.json
+python S09.py --data data.json --out figures --format svg pdf png --dpi 300

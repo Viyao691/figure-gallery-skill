@@ -1,0 +1,47 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N260 趋势与验证 · 跨地区用电需求季节性」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《跨地区用电需求季节性》。Nature Communications · Kittel, Martin 等 · Fig. 3。
+多行时间曲线共享横轴。
+只移植构图和统计表达。把重点轨迹和基准线放在同一时间或参数坐标上。
+
+先确定统计和图层
+八条季节曲线采用相同描边和阴影。若跨地区比较波动大小，统一纵轴量程。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+将各地区用电序列压成等高横条，绿色中心线叠淡色波动范围。月份刻度只在最下方重复，区域标签靠右，跨年汇总要写明闰日处理。
+浅色带交代波动。
+原图像素 1998 × 1493，宽高比约 1.338。示例画布 18.628 × 13.92 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔2.63%、90.73%、96.56%、7.33%〕  plot_lines，第 370 行。横轴 Time -0.015 → 1.015，刻度 0.0、0.2、0.4 … 1.0，7.1 pt。纵轴 Value -0.2 → 0.65，刻度 0.0、0.3、0.6，7.1 pt。图元用 #147365 实线 0.91 pt α0.98、#147365 填充面 α0.28。
+面板 b 〔2.63%、78.23%、96.56%、7.33%〕  plot_lines，第 370 行。
+面板 c 〔2.63%、65.73%、96.56%、7.33%〕  plot_lines，第 370 行。
+面板 d 〔2.63%、53.23%、96.56%、7.33%〕  plot_lines，第 370 行。
+面板 e 〔2.63%、40.73%、96.56%、7.33%〕  plot_lines，第 370 行。
+面板 f 〔2.63%、28.23%、96.56%、7.33%〕  plot_lines，第 370 行。
+面板 g 〔2.63%、15.73%、96.56%、7.33%〕  plot_lines，第 370 行。
+面板 h 〔2.63%、4.67%、96.56%、5.89%〕  plot_lines，第 370 行。
+
+字体和颜色
+测得的常用字号为 Arial 7.1 pt、Arial 9 pt、Arial 6.5 pt。基础轴线 0.74 pt。脚本图层中可见 #147365。基础色板 #BFD8D3 #55988A #284740 #3E6F65。局部固定色以绘图函数为准。
+
+替换输入
+N260.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+b  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+c  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+d  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+e  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+f  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+g  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+h  x（110 项），series（1 组，首组含 name、y、lower、upper），xlabel=Time，ylabel=Value，ylim（2 项）。
+
+必须核对
+注明横轴间隔与区间含义，避免把不同起点当成同期。按月份垂直对齐，百分位贴行尾。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N260.py --write-example data.json
+python N260.py --data data.json --out figures --format svg pdf png --dpi 300

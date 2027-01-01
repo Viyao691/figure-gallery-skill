@@ -1,0 +1,40 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S71 原理示意图 · 仿生隔热层的界面传热」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《仿生隔热层的界面传热》。Science Advances · Shi Pengju 等 · Fig. 1。
+自然样例、表面微结构和传热路径沿横向排列。
+只移植构图和统计表达。从现象过渡到热阻模型时明确每一层介质。
+
+先确定统计和图层
+上纹理下实拍，中间两组热场和右侧响应曲线分离，色阶可换。材料截面和动态场为概念示教。
+把观察对象、解释性箭头、局部放大和文字分层。只展示已知关系，示意图不按轮廓推算实物尺寸或定量结果。
+
+布置画面
+左侧并列自然参照与截面，中段两行用相同厚度画对比层和热场，右侧窄时间窗用红灰两条曲线说明变化。横轴零点和两条终值不能靠图像估数。
+局部窗口放大水与表面间的隔层。
+原图像素 787 × 261，宽高比约 3.015。示例画布 12.982 × 4.559 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.7%、4.3%、22.3%、89.9%〕  draw_furDetail，第 253 行。图元用 #ECD2AA 实线 1.2 pt、#4F4D48 实线 1.3 pt、#ECD2AA 实线 1.6 pt、#4F4D48 实线 1.4 pt。
+面板 b 〔24.6%、4.4%、53.2%、90%〕  draw_heatDiagram，第 273 行。图元用 #EE714A 填充、#FBEDE5 填充、#FFD3BF 填充、#834F42 填充 α0.59。
+面板 c 〔82.4%、17.2%、16.8%、71.2%〕  draw_heatResponse，第 298 行。横轴 Time -0.007 → 1.007。纵轴 Temperature 0 → 1.1286。图元用 #EC744C 实线 2.4 pt、#9C9D9E 实线 2.4 pt。
+
+字体和颜色
+测得的常用字号为 Arial 12.6 pt、Arial 9.82 pt、Arial 7.31 pt。基础轴线 0.73 pt。脚本图层中可见 #ECD2AA、#4F4D48、#84553C、#EE714A、#FBEDE5、#FFD3BF、#834F42、#256A98。基础色板 #76C4EA #C9E5FA #FB6A4B #3998C4。局部固定色以绘图函数为准。
+
+替换输入
+S71.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（2 组，首组含 role、image、source、required、fit），seed=40735，title=Inspiration。
+b  values（4 × 48 × 63 数组），titles（2 项），names（2 项），seed=46665。
+c  x（101 项），labels（2 项），ylabel=Temperature，xlabel=Time，y（2 × 101 数组）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Texture 必填 contain、a.assets[1] Animal photograph 必填 contain。
+
+必须核对
+标清箭头表示作用、物质流还是信号。区分假设和已验证的关系。对照上下层对齐，曲线末端直标。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S71.py --write-example data.json
+python S71.py --data data.json --out figures --format svg pdf png --dpi 300

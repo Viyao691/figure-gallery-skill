@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N293 问题背景图 · 三角洲应对洪水的六种方案」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《三角洲应对洪水的六种方案》。Nature Communications · Lasch, Kiara G. 等 · Fig. 1。
+同一河口按两行三列展示不同干预。
+只移植构图和统计表达。方案比较先展示基准现状，再画每项措施改变了什么。
+
+先确定统计和图层
+六幅同视角河口按同一坐标重绘岸墙、闸口、台地、填海和搬迁，地物简化，未复原底纹。
+先交代对象与情境，再用局部框指明待研究的部分。只有已经给出的地理位置、量值和步骤可以落图，背景不能成为额外证据。
+
+布置画面
+六个场景按两行三列重复同一个俯视三角洲，左上先给基准。只变堤岸、闸门和退让区域，用不同底色的细标题条标出方案。
+保持视角与房屋位置不变，彩色标题配策略符号。
+原图像素 2050 × 1035，宽高比约 1.981。示例画布 13.19 × 6.916 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1%、53.2%、31.4%、45.2%〕  draw_estuary，第 437 行。图元用 #2E6C35 填充、#27532E 描边 0.35 pt、#39733F 填充、#518557 填充。
+面板 b 〔34.4%、53.2%、31.4%、45.2%〕  draw_estuary，第 437 行。
+面板 c 〔67.6%、53.2%、31.4%、45.2%〕  draw_estuary，第 437 行。
+面板 d 〔1%、4.5%、31.4%、45.2%〕  draw_estuary，第 437 行。
+面板 e 〔34.4%、4.5%、31.4%、45.2%〕  draw_estuary，第 437 行。
+面板 f 〔67.6%、4.5%、31.4%、45.2%〕  draw_estuary，第 437 行。
+
+字体和颜色
+测得的常用字号为 Arial 19.62 pt、Arial 13.4 pt、Arial 6.2 pt。基础轴线 0.73 pt。脚本图层中可见 #2E6C35、#27532E、#39733F、#518557、#769E7A、#A4BFA7、#B0B0A1、#818278。基础色板 #88C356 #56B3D5 #8F4717 #3F8B63。局部固定色以绘图函数为准。
+
+替换输入
+N293.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  title=No strategy，tone=#777c81，mode=0，shift（2 项），water=#55afd4，towns（4 × 3 数组），trees（6 × 2 数组），channels（4 × 4 × 2 数组）。
+b  title=Protect-open，tone=#76aa38，mode=1，shift（2 项），water=#55afd4，geometry_from=a。
+c  title=Protect-closed，tone=#398868，mode=2，shift（2 项），water=#55afd4，geometry_from=a。
+d  title=Accommodate，tone=#232e78，mode=3，shift（2 项），water=#55afd4，geometry_from=a。
+e  title=Advance，tone=#a18f35，mode=4，shift（2 项），water=#55afd4，geometry_from=a。
+f  title=Retreat，tone=#914514，mode=5，shift（2 项），water=#55afd4，geometry_from=a。
+
+必须核对
+让读者能指出研究对象、发生地点或环境，以及要解决的矛盾。无需实测值的示意图应标清示意性质。锁定河道与建筑，变更处加深。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N293.py --write-example data.json
+python N293.py --data data.json --out figures --format svg pdf png --dpi 300

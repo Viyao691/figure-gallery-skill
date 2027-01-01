@@ -1,0 +1,46 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S44 矩阵与多面板 · 速度变化分布与显著区域」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《速度变化分布与显著区域》。Science Advances · Wojcikiewicz Dominik 等 · Fig. 5。
+一维重叠直方图与二维密度场纵向对应。
+只移植构图和统计表达。将组合结果按任务或参数排列成可定位的格子。
+
+先确定统计和图层
+上排用等边界比较相对频率和两组均值。下排共用一份事件表和颜色范围，第三格是绝对频率差，没有显著性检验时不画 P 值。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+上排三组双样本直方共用分箱边界，统计阈值用各自颜色的细虚线标出。下排黑底热图保留相同二维分箱，第三图仅显示经检验的差异或明确标原始差。
+可从原图取色点选用 #5B8496 与 #270001，标注需保证对比度。
+原图像素 760 × 473，宽高比约 1.607。示例画布 9.64 × 6.35 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔8.8%、60.6%、25.4%、30.7%〕  draw_overlapHist，第 251 行。横轴 Angular speed difference -1.5 → 1.5，刻度 −1.2、−0.6、0.0 … 1.2，7.7 pt。纵轴 Relative frequency 0 → 0.032355，刻度 0.000、0.008、0.016 … 0.032，7.7 pt。图元用 #F69653 填充 α0.79、#3884B3 填充 α0.79、#F69653 虚线 1.3 pt、#3884B3 虚线 1.3 pt。
+面板 b 〔38%、60.6%、25.1%、30.7%〕  draw_overlapHist，第 251 行。横轴 Linear acceleration difference -1.5 → 1.5，刻度 −1.2、−0.6、0.0 … 1.2，7.7 pt。纵轴 0 → 0.030288，刻度 0.000、0.008、0.016、0.024，7.7 pt。图元用 #F69653 填充 α0.79、#3884B3 填充 α0.79、#F69653 虚线 1.3 pt、#3884B3 虚线 1.3 pt。
+面板 c 〔67%、60.6%、25.1%、30.7%〕  draw_overlapHist，第 251 行。横轴 Linear jerk difference -1.5 → 1.5，刻度 −1.2、−0.6、0.0 … 1.2，7.7 pt。纵轴 0 → 0.037154，刻度 0.000、0.008、0.016 … 0.032，7.7 pt。图元用 #F69653 填充 α0.79、#3884B3 填充 α0.79、#F69653 虚线 1.3 pt、#3884B3 虚线 1.3 pt。
+面板 d 〔8.8%、14.8%、25.4%、28.9%〕  draw_countHeat，第 264 行。Human–robot。横轴 Speed change 0 → 1.5，刻度 0.0、0.5、1.0、1.5，7.7 pt。纵轴 Angle change 0 → 120，刻度 0、25、50 … 100，7.7 pt。图元用 hot 色标 0 至 0.07047。
+面板 e 〔38%、14.8%、25.1%、28.9%〕  draw_countHeat，第 264 行。Human–human。横轴 Speed change 0 → 1.5，刻度 0.0、0.5、1.0、1.5，7.7 pt。图元用 hot 色标 0 至 0.07047。
+面板 f 〔67%、14.8%、25.1%、28.9%〕  draw_countHeat，第 264 行，含 1 个附属轴。Absolute difference。横轴 Speed change 0 → 1.5，刻度 0.0、0.5、1.0、1.5，7.7 pt。图元用 hot 色标 0 至 0.07047。
+
+附属轴定位摘录
+S44-f-axis1-detail1 〔92.65%、14.8%、1.15%、28.9%〕。纵轴 0 → 0.07047，刻度 0.00、0.01、0.02 … 0.07，6.6 pt。图元用 #181B1E 线段 0.36 pt、hot 色标 0 至 0.07047。
+
+字体和颜色
+测得的常用字号为 Arial 7.7 pt、Arial 6.6 pt、Arial 7.8 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔8.8%、91.76%、24.97%、3.23%〕，文字 8.4 pt，示例项 Human–robot、Human–human。脚本图层中可见 #F69653、#3884B3、#181B1E。基础色板 #f69653 #3884b3。局部固定色以绘图函数为准。
+
+替换输入
+S44.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  series（2 组，首组含 name、values），xlabel=Angular speed difference，ylabel=Relative frequency，bins（112 项）。
+b  series（2 组，首组含 name、values），xlabel=Linear acceleration difference，ylabel=，bins（112 项）。
+c  series（2 组，首组含 name、values），xlabel=Linear jerk difference，ylabel=，bins（112 项）。
+d  series（2 组，首组含 x、y、name），index=0，xlabel=Speed change，ylabel=Angle change，xbins（16 项），ybins（17 项）。
+e  index=1，xlabel=Speed change，ylabel=，xbins（16 项），ybins（17 项），series_source=d。
+f  index=2，xlabel=Speed change，ylabel=，xbins（16 项），ybins（17 项），series_source=d。
+
+必须核对
+明确行列含义、缺失标识和色标的正负方向。共用分箱边界和归一化方式。同列标题对齐，差图色尺独立。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S44.py --write-example data.json
+python S44.py --data data.json --out figures --format svg pdf png --dpi 300

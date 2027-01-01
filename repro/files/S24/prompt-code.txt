@@ -1,0 +1,49 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S24 矩阵与多面板 · 气候变量与同步火险的关联」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《气候变量与同步火险的关联》。Science Advances · Yin Cong 等 · Fig. 4。
+按变量排列六张地图。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+六幅小地图共用站点次序、节点与弧线各有色阶。底部两张堆叠图逐行重算合计。经纬投影与弧线密度有局部差别。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+六张全球关系图按正负气候相位分两行，节点表示位置，弧表示跨区联系。底部堆叠数目按地区统一排序，连线统计避免把无向边计两次。
+底部双色柱对应地区。
+原图像素 756 × 451，宽高比约 1.676。示例画布 12.02 × 8.56 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.3%、67.2%、31.2%、30.9%〕  draw_greatLinks，第 409 行。图元用 #181B1E 实线 0.35 pt、#0072BC 线段 0.64 pt α0.93、#99D5F0 线段 1.1 pt α0.93、#FFC1C5 线段 1.5 pt α0.93。
+面板 b 〔34.3%、67.2%、31.2%、30.9%〕  draw_greatLinks，第 409 行。
+面板 c 〔67.2%、67.2%、31.2%、30.9%〕  draw_greatLinks，第 409 行。
+面板 d 〔1.3%、34.8%、31.2%、30.9%〕  draw_greatLinks，第 409 行。
+面板 e 〔34.3%、34.8%、31.2%、30.9%〕  draw_greatLinks，第 409 行。
+面板 f 〔67.2%、34.8%、31.2%、30.9%〕  draw_greatLinks，第 409 行。
+面板 g 〔1.2%、8.4%、28.9%、22.4%〕  draw_mapLinkKey，第 444 行。图元用 #B5B5B5 描边 0.59 pt、#0072BC 实线 0.56 pt、#99D5F0 实线 0.9 pt、#FFC1C5 实线 1.2 pt。
+面板 h 〔36.2%、9.6%、29.7%、18.4%〕  draw_sourceStacks，第 457 行。IntraD。横轴 -0.51858 → 13.519，刻度 BONA、TENA、CEAM … AUST，7.21 pt，转角 47°。纵轴 Explained variance (%) 0 → 126，刻度 0、30、60 … 120，7.7 pt。图元用 #00337B 填充、#1A9AC9 填充、#B6D9EB 填充、#FFA5B5 填充。
+面板 i 〔67.8%、9.6%、29.9%、18.4%〕  draw_sourceStacks，第 457 行。InterD。横轴 -0.51858 → 13.519，刻度 BONA、TENA、CEAM … AUST，7.21 pt，转角 47°。图元用 #00337B 填充、#1A9AC9 填充、#B6D9EB 填充、#FFA5B5 填充。
+
+字体和颜色
+测得的常用字号为 Arial 7.2 pt、Arial 7.21 pt、Arial 8.55 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔56.72%、25.42%、8.97%、2.28%〕，文字 7.79 pt，示例项 Trend、ENSO。脚本图层中可见 #181B1E、#0072BC、#99D5F0、#FFC1C5、#FF5290、#9F0088、#EEEEEE、#B5B5B5。基础色板 #0072bc #99d5f0 #ffc1c5 #ff5290 #9f0088。局部固定色以绘图函数为准。
+
+替换输入
+S24.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  sites（14 × 2 数组），edges（8 × 2 数组），weights（8 项），cuts（4 项），nodeCuts（4 项），dots（14 项），title=El Niño。
+b  sites（14 × 2 数组），edges（28 × 2 数组），weights（28 项），cuts（4 项），nodeCuts（4 项），dots（14 项），title=+IOD。
+c  sites（14 × 2 数组），edges（4 × 2 数组），weights（4 项），cuts（4 项），nodeCuts（4 项），dots（14 项），title=+TAV。
+d  sites（14 × 2 数组），edges（4 × 2 数组），weights（4 项），cuts（4 项），nodeCuts（4 项），dots（14 项），title=La Niña。
+e  sites（14 × 2 数组），edges（7 × 2 数组），weights（7 项），cuts（4 项），nodeCuts（4 项），dots（14 项），title=−IOD。
+f  sites（14 × 2 数组），edges（5 × 2 数组），weights（5 项），cuts（4 项），nodeCuts（4 项），dots（14 项），title=−TAV。
+g  cuts（4 项），nodeCuts（4 项），labels（2 项）。
+h  groups（14 项），components（4 项），values（14 × 4 数组），title=IntraD，ylabel=Explained variance (%)。
+i  groups（14 项），components（4 项），values（14 × 4 数组），title=InterD，ylabel=Explained variance (%)。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。冷暖成对同列，柱端标数。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S24.py --write-example data.json
+python S24.py --data data.json --out figures --format svg pdf png --dpi 300

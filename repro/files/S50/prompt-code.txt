@@ -1,0 +1,48 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S50 矩阵与多面板 · 机器人动作帧与性能验证」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《机器人动作帧与性能验证》。Science Advances · Liu Hao 等 · Fig. 4。
+顺序实拍与时间曲线对应。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+四个动作帧、六格接触序列和落点图分开换，三量程柱和冲击曲线按独立数值绘制。演示装置为矢量简形。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+四幅连续动作图沿顶边排齐。左侧比较柱下方用时间波形定位峰值，右侧按动作阶段放接触和落地帧，落点位置与距离刻度对应。
+柱形概括最大差异。
+原图像素 735 × 597，宽高比约 1.231。示例画布 11.607 × 9.633 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.4%、67.8%、99.2%、31.8%〕  draw_fallingFrames，第 290 行。图元用 #DDDDDD 实线 0.78 pt、#292C31 实线 1.3 pt、#4C6175 实线 14 pt、#5B5249 填充面。
+面板 b 〔6.4%、39.3%、31.2%、26%〕  draw_impactGroups，第 301 行，含 2 个附属轴。横轴 Pressure (kPa) -0.61 → 6.559，刻度 5、10、15 … Rigid，8.21 pt，转角 32°。纵轴 Peak (m/s²) 0 → 18，刻度 0、4、8 … 16，7.89 pt。图元用 #1C68B2 填充、#1F77B4 符号 _ 2.7 pt、#000000 线段 0.64 pt、#A51325 描边 0.78 pt。
+面板 c 〔50.7%、34.6%、48.9%、31.7%〕  draw_fallContact，第 319 行。图元用 #DDDDDD 实线 0.78 pt、#D5D7E2 实线 2.6 pt、#292C31 实线 1.3 pt、#305432 填充面。
+面板 d 〔6.9%、8.9%、36.5%、21%〕  draw_impactHistory，第 331 行。横轴 Time (s) -5e-05 → 0.05005，刻度 0.000、0.015、0.030、0.045，8.21 pt。纵轴 Acceleration (m/s²) -588.17 → 888.54，刻度 −300、0、300、600，8.21 pt。图元用 #5893CD 实线 1.1 pt、#989898 实线 1.1 pt。
+面板 e 〔50.2%、5.4%、49.1%、27.5%〕  draw_fallDistance，第 338 行。图元用 #DDDDDD 实线 0.78 pt、#181B1E 描边 0.34 pt、#EEEFEF 填充、#181B1E 填充 α0.43。
+
+附属轴定位摘录
+S50-b-axis2 〔6.4%、39.3%、31.2%、26%〕。纵轴 Frequency (Hz) 0 → 50，刻度 0、10、20 … 50，7.89 pt。图元用 #F0863B 填充、#1F77B4 符号 _ 2.7 pt、#000000 线段 0.64 pt。
+S50-b-axis3 〔6.4%、39.3%、31.2%、26%〕。纵轴 Ratio (%) 0 → 30，刻度 0、6、12 … 30，7.89 pt。图元用 #AE2135 填充、#1F77B4 符号 _ 2.7 pt、#000000 线段 0.64 pt。
+
+字体和颜色
+测得的常用字号为 Arial 8.21 pt、Arial 7.89 pt、Arial 8.45 pt。基础轴线 0.73 pt。首个图例排 1 列，位置〔35.73%、25.36%、7.16%、3.93%〕，文字 8.52 pt，示例项 Flexible、Rigid。脚本图层中可见 #DDDDDD、#292C31、#4C6175、#5B5249、#CABFA9、#DD946A、#A06E52、#DF9972。基础色板 #867968 #468939 #C3B89A #0768AC。局部固定色以绘图函数为准。
+
+替换输入
+S50.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（4 组，首组含 role、image、source、required、fit），degrees（4 项）。
+b  categories（7 项），series（3 组，首组含 y、err、max、ylabel、color），xlabel=Pressure (kPa)。
+c  assets（6 组，首组含 role、image、source、required、fit），degrees（6 项），captions（2 项）。
+d  series（2 组，首组含 x、y、color、name），xlabel=Time (s)，ylabel=Acceleration (m/s²)。
+e  assets（1 组，首组含 role、image、source、required、fit），positions（5 × 2 数组），times（5 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Posture A 必填 cover、a.assets[1] Posture B 必填 cover、a.assets[2] Posture C 必填 cover、a.assets[3] Posture D 必填 cover、c.assets[0] Contact 1 必填 cover、c.assets[1] Contact 2 必填 cover、c.assets[2] Contact 3 必填 cover、c.assets[3] Contact 4 必填 cover、c.assets[4] Contact 5 必填 cover、c.assets[5] Contact 6 必填 cover、e.assets[0] Launch sequence 必填 cover。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。接触时刻对齐，帧下标时间。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S50.py --write-example data.json
+python S50.py --data data.json --out figures --format svg pdf png --dpi 300

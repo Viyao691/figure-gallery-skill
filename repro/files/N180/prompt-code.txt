@@ -1,0 +1,46 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N180 矩阵与多面板 · 实验空间的分布与降维对照」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《实验空间的分布与降维对照》。Nature · Jia, Yankai 等 · Fig. 5。
+顶端展示样本分布。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+上部对数箱线带点和十四条曲线、中间路径与底部三张等值面均可编辑，抽象节点不对应原分子。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+顶部箱线和多峰曲线先给出实验分布，中段路由树用少量彩色边框标选择分支，底部三幅斜视曲面统一网格、视角和色尺方向。
+中间分组，下方映射到嵌入空间。
+原图像素 1750 × 2211，宽高比约 0.791。示例画布 11.784 × 13.764 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔10.2%、79.4%、30.7%、18.3%〕  draw_logCloud，第 327 行。横轴 Components detected 0.5 → 8.5，刻度 3、5、7 … 17，8.11 pt。纵轴 Intensity (relative) 对数 0.0014023 → 2.677，刻度 $\mathdefault{10^{-2}}$、$\mathdefault{10^{-1}}$、$\mathdefault{10^{0}}$，8.11 pt。图元用 #555555 实线 1 pt、#000000 实线 1 pt、#E0D780 实线 1 pt、#000000 符号 d 1.9 pt。
+面板 b 〔50.5%、79.5%、40.4%、18.1%〕  draw_profileSignals，第 339 行。横轴 Wavelength (nm) 208.75 → 456.25，刻度 250、300、350 … 450，8.11 pt。纵轴 Absorbance -0.093405 → 1.9615，刻度 0.0、0.5、1.0、1.5，8.11 pt。图元用 #166CAC 实线 1 pt、#FF6D13 实线 1 pt、#21AF35 实线 1 pt、#FB1833 实线 1 pt。
+面板 c 〔1.5%、27.1%、96.5%、46.8%〕  draw_routeTree，第 346 行。图元用 #DE1D38 实线 1 pt、#2958B1 实线 1 pt、#DE1D38 实线 0.98 pt、#DE1D38 实线 0.72 pt。
+面板 d 〔1.3%、4.4%、27.6%、19.5%〕  draw_screenSurfaces，第 372 行。图元用 #028D8B 填充面 α0.48、#158E8C 填充面 α0.48、#288E8E 填充面 α0.48、viridis 色标 0 至 1。
+面板 e 〔33.8%、4.4%、27.6%、19.5%〕  draw_screenSurfaces，第 372 行。图元用 #E0E93D 填充面 α0.48、#A3CB58 填充面 α0.48、#65AC73 填充面 α0.48、#288E8E 填充面 α0.48。
+面板 f 〔66.1%、4.4%、27.6%、19.5%〕  draw_screenSurfaces，第 372 行，含 1 个附属轴。
+
+附属轴定位摘录
+N180-f-axis1-detail1 〔92.68%、11.03%、0.52%、9.96%〕。Score。纵轴 0 → 1，刻度 0.0、0.2、0.4 … 1.0，7.42 pt。图元用 #181B1E 线段 0.36 pt、viridis 色标 0 至 1。
+
+字体和颜色
+测得的常用字号为 Arial 6.88 pt、Arial 8.11 pt、Arial 7.9 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔82.64%、91.12%、9.05%、6.8%〕，文字 7.88 pt，示例项 G1、G2、G3、G4、G5 … G14。脚本图层中可见 #555555、#000000、#E0D780、#4298ED、#686D71、#4A5055、#20A93E、#166CAC。基础色板 #166cac #ff6d13 #21af35 #fb1833 #8654af #7199e8 #ab6d47 #444444。局部固定色以绘图函数为准。
+
+替换输入
+N180.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  values（8 × 190 数组），labels（8 项），threshold=0.039，xlabel=Components detected，ylabel=Intensity (relative)。
+b  series（14 组，首组含 x、y、name），xlabel=Wavelength (nm)，ylabel=Absorbance。
+c  sites（13 项），codes（13 项），category（13 项），geometry（13 × 2 数组），scale（13 项），edges（12 × 2 数组），tokens（5 项）。
+d  x（14 项），y（17 项），iso（3 × 17 × 14 数组），rotated=false，locations（13 × 3 数组），weight（13 项），axes（3 项），bar=Score。
+e  x（14 项），y（17 项），iso（4 × 17 × 14 数组），rotated=true，locations（13 × 3 数组），weight（13 项），axes（3 项），bar=Score。
+f  x（14 项），y（17 项），iso（3 × 17 × 14 数组），rotated=false，locations（13 × 3 数组），weight（13 项），axes（3 项），bar=Score。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。结构主支路着色，面网降低不透明度。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N180.py --write-example data.json
+python N180.py --data data.json --out figures --format svg pdf png --dpi 300

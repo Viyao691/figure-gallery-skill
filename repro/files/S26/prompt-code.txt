@@ -1,0 +1,46 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S26 趋势与验证 · 功能网络枢纽与空间指标关系」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《功能网络枢纽与空间指标关系》。Science Advances · Barrantes-Cepas Mar 等 · Fig. 3。
+上方双视角投影。
+只移植构图和统计表达。同时展示整体关联和局部偏离。
+
+先确定统计和图层
+十六个专业图位、两套色阶和四个相关图逐项可改。相关系数与样本量重算，视角图形为抽象轮廓。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+上排红蓝两组多视角空间图分开标色尺，下排每色对应两张散点。左右组内视角顺序一致，少量区域汇总点与大量个体点不要共用样本量。
+下方同色散点与回归线。
+原图像素 1600 × 678，宽高比约 2.360。示例画布 12.6 × 5.584 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.7%、53.9%、48%、45.1%〕  draw_modelViews，第 337 行。图元用 #EFB8A6 填充、#8A141F 描边 0.64 pt、#8A141F 描边 0.59 pt、#D1877E 实线 2.1 pt。
+面板 b 〔51.7%、53.9%、47.7%、45.1%〕  draw_modelViews，第 337 行。图元用 #CEE4F5 填充、#085C93 描边 0.64 pt、#085C93 描边 0.59 pt、#A7C9E2 实线 1.9 pt。
+面板 c 〔6.5%、15.7%、18%、29.4%〕  draw_sampleFit，第 299 行。横轴 Feature 1 20.221 → 48.744，刻度 24、30、36 … 48，7.12 pt。纵轴 Regional score -0.9415 → 1.7205，刻度 −0.6、0.0、0.6、1.2，7.12 pt。图元用 #AC181E 实线 1.1 pt、#AC181E 实心标记 9.66 pt²。
+面板 d 〔29.6%、15.7%、16.5%、29.4%〕  draw_sampleFit，第 299 行。横轴 Feature 2 26.63 → 46.651，刻度 30、35、40、45，7.12 pt。纵轴 -0.37971 → 0.95561，刻度 −0.3、0.0、0.3 … 0.9，7.12 pt。图元用 #97171B 实线 1.1 pt、#97171B 实心标记 12.5 pt²。
+面板 e 〔56.6%、15.7%、18.4%、29.4%〕  draw_sampleFit，第 299 行。横轴 Feature 3 33.189 → 421.85，刻度 80、160、240 … 400，7.12 pt。纵轴 Regional score -0.97623 → 1.6465，刻度 −0.6、0.0、0.6、1.2，7.12 pt。图元用 #13467D 实线 1.1 pt、#13467D 实心标记 9.66 pt²。
+面板 f 〔80.8%、15.7%、17.1%、29.4%〕  draw_sampleFit，第 299 行。横轴 Feature 4 96.166 → 429.91，刻度 160、240、320、400，7.12 pt。纵轴 -0.43359 → 0.47078，刻度 −0.4、−0.2、0.0 … 0.4，7.12 pt。图元用 #25558E 实线 1.1 pt、#25558E 实心标记 12.5 pt²。
+
+字体和颜色
+测得的常用字号为 Arial 7.12 pt、Arial 6.57 pt、Arial 11.49 pt。基础轴线 0.73 pt。脚本图层中可见 #EFB8A6、#8A141F、#D1877E、#B15353、#D38B81、#9B2F35、#E1A193、#982A31。基础色板 #1A4777 #CA3845 #771727 #E97865。局部固定色以绘图函数为准。
+
+替换输入
+S26.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（8 组，首组含 role、image、source、required、fit），scale=Map score，colors（2 项），seed=48771。
+b  assets（8 组，首组含 role、image、source、required、fit），scale=Map score，colors（2 项），seed=13428。
+c  x（94 项），y（94 项），tone=#ac181e，ylabel=Regional score，xlabel=Feature 1，size=9.66，font=7.116。
+d  x（11 项），y（11 项），tone=#97171b，ylabel=，xlabel=Feature 2，size=12.53，font=7.116。
+e  x（94 项），y（94 项），tone=#13467d，ylabel=Regional score，xlabel=Feature 3，size=9.66，font=7.116。
+f  x（11 项），y（11 项），tone=#25558e，ylabel=，xlabel=Feature 4，size=12.53，font=7.116。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Projection 1 必填 contain、a.assets[1] Projection 2 必填 contain、a.assets[2] Projection 3 必填 contain、a.assets[3] Projection 4 必填 contain、a.assets[4] Projection 5 必填 contain、a.assets[5] Projection 6 必填 contain、a.assets[6] Projection 7 必填 contain、a.assets[7] Projection 8 必填 contain、b.assets[0] Projection 1 必填 contain、b.assets[1] Projection 2 必填 contain、b.assets[2] Projection 3 必填 contain、b.assets[3] Projection 4 必填 contain、b.assets[4] Projection 5 必填 contain、b.assets[5] Projection 6 必填 contain、b.assets[6] Projection 7 必填 contain、b.assets[7] Projection 8 必填 contain。
+
+必须核对
+若展示拟合，交代样本量、拟合范围和区间定义。视点固定，颜色符号随对照翻转需释。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S26.py --write-example data.json
+python S26.py --data data.json --out figures --format svg pdf png --dpi 300

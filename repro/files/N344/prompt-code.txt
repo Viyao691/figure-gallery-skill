@@ -1,0 +1,38 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N344 流程与框架图 · 世界模型的训练与想象轨迹」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《世界模型的训练与想象轨迹》。Nature · Hafner, Danijar 等 · Fig. 1。
+两条展开序列并排对照真实与预测输入。
+只移植构图和统计表达。滚动预测中区分已观测时刻和仿真时刻。
+
+先确定统计和图层
+按观测步数分别展开输入和预测，状态矩阵可换形状，底部帧用矢量小景示意，可读本题观测图。
+对照输入的关系表定节点层级和回路。框宽优先适应文字，箭头端点落在边缘。将状态、数据和动作按角色分类，保留阅读方向。
+
+布置画面
+左右两组时间展开图用相同间隔。真实训练窗每个时刻保留观测、编码和解码连接，右窗从已知起点后只保留想象分支，避免补造后续观测。
+重复节点位置一致，缺少观测的部分自然留白。
+原图像素 2166 × 775，宽高比约 2.795。示例画布 14.186 × 5.27 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.4%、5.4%、48.7%、94%〕  draw_latentSeq，第 299 行。图元用 #181B1E 描边 0.68 pt、#181B1E 描边 0.71 pt、#08BCA7 填充、#EEEEEE 填充。
+面板 b 〔58.9%、5.4%、40.7%、94%〕  draw_latentSeq，第 299 行。图元用 #08BCA7 填充、#FC385A 填充、#EEEEEE 填充、#A6FFE0 填充。
+
+字体和颜色
+测得的常用字号为 Arial 8.73 pt、Arial 6.08 pt、Arial 7.96 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#08BCA7、#EEEEEE、#A6FFE0、#084CEC、#BED0FA、#8FBDFF、#AA6AE9。基础色板 #A6FFE0 #E6D6FF #14C8B9 #446A34。局部固定色以绘图函数为准。
+
+替换输入
+N344.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  title=World model learning，terms（8 项），codes（3 × 4 × 4 数组），known=3，encode_only=false，scenes（6 × 9 × 9 数组），urban=false，assets（6 组，首组含 role、image、source、required、fit）。
+b  title=Actor–critic learning，terms（8 项），codes（3 × 4 × 4 数组），known=1，encode_only=true，scenes（1 × 9 × 9 数组），urban=false，assets（1 组，首组含 role、image、source、required、fit）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Frame 1 可选 cover、a.assets[1] Frame 2 可选 cover、a.assets[2] Frame 3 可选 cover、a.assets[3] Frame 4 可选 cover、a.assets[4] Frame 5 可选 cover、a.assets[5] Frame 6 可选 cover、b.assets[0] Frame 1 可选 cover。
+
+必须核对
+从原始输入沿箭头走一遍，逐项核对中间产物、模块接口和最终交付。对照图保持顶层位置，删枝留空。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N344.py --write-example data.json
+python N344.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,42 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N148 分布与比较 · 导航实测的环境与小提琴图」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《导航实测的环境与小提琴图》。Nature · Ou, Dequan 等 · Fig. 3。
+上方全景标出测试点。
+只移植构图和统计表达。比较各组的集中位置、离散程度与长尾。
+
+先确定统计和图层
+场地全景、四处起点标注、六组归巢轨迹和两排误差小提琴按样本生成，缺真实场地纹理。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+顶部宽幅场景贯穿两栏，视野边沿的彩色区域与下方俯视图一致。右下上下两行小提琴共享类别顺序，标清中位和四分位标记。
+下方俯视图对应分组分布。
+原图像素 1768 × 1587，宽高比约 1.114。示例画布 10.13 × 9.143 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.4%、59.7%、99.2%、37.9%〕  draw_fieldView，第 349 行。图元用 #262930 填充、#181B1E 描边 0.38 pt、#EBAE37 填充、#AA802F 描边 0.35 pt。
+面板 b 〔5.9%、21%、33.2%、35.2%〕  draw_flightTraces，第 365 行。横轴 x (m) -5 → 5，刻度 −4、−2、0 … 4，8.28 pt。纵轴 y (m) -5 → 5，刻度 −4、−2、0 … 4，8.28 pt。图元用 #FCE524 实线 0.66 pt α0.88、#76D337 实线 0.66 pt α0.88、#FF605D 实线 0.66 pt α0.88、#D74DDC 实线 0.66 pt α0.88。
+面板 c 〔55.3%、36.4%、43.2%、19.5%〕  draw_flightWidths，第 382 行。纵轴 Heading error (°) -4.4674 → 94.167，刻度 0、20、40 … 80，8.28 pt。图元用 #67696F 实线 0.55 pt、#FCE524 填充面 α0.84、#76D337 填充面 α0.84、#FF605D 填充面 α0.84。
+面板 d 〔55.3%、14.5%、43.2%、19.4%〕  draw_flightWidths，第 382 行。横轴 Control system 0.3738 → 6.6262，刻度 Unit A, live (n=87)、Unit A, batch (n=109)、Unit A, hybrid (n=161) … Unit B, hybrid (n=105)，7.22 pt，转角 40°。纵轴 Distance error (m) -1.2786 → 2.4765，刻度 −0.8、0.0、0.8 … 2.4，8.28 pt。图元用 #67696F 实线 0.55 pt、#FCE524 填充面 α0.84、#76D337 填充面 α0.84、#FF605D 填充面 α0.84。
+
+字体和颜色
+测得的常用字号为 Arial 8.28 pt、Arial 7.45 pt、Arial 7.22 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔13.09%、6.8%、18.82%、5.26%〕，文字 7.45 pt，示例项 Unit A, live、Unit A, batch、Unit A, hybrid、Unit B, live、Unit B, batch、Unit B, hybrid。脚本图层中可见 #262930、#181B1E、#EBAE37、#AA802F、#F0C269、#DBB238、#25272B、#6B6360。基础色板 #969578 #DD6666 #FFE871 #2A849A。局部固定色以绘图函数为准。
+
+替换输入
+N148.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（1 组，首组含 role、image、source、required、fit），marks（4 × 2 数组），target（2 项），seed=7805。
+b  paths（48 组，首组含 color、name、xy），home（2 项），radius=0.54，extent=5。
+c  bodies（6 组，首组含 values、caption、color），ylabel=Heading error (°)，xlabel=Control system。
+d  bodies（6 组，首组含 values、caption、color），ylabel=Distance error (m)，xlabel=Control system。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Hangar panorama 必填 cover。
+
+必须核对
+注明样本量、分位数或密度尺度，保留异常点。保留朝向标及组内中值。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N148.py --write-example data.json
+python N148.py --data data.json --out figures --format svg pdf png --dpi 300

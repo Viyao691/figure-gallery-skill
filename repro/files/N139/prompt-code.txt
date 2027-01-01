@@ -1,0 +1,45 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N139 算法与流程 · 光学计算机的系统与实物」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《光学计算机的系统与实物》。Nature · Kalinin, Kirill P. 等 · Fig. 1。
+光路置顶。
+只移植构图和统计表达。把输入、关键模块与实际输出明确对应。
+
+先确定统计和图层
+多层光路和四个应用窗独立，已限制探测板落点。仪器、特征图、重建图另备，示意图不含算法结果。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+顶部细光路贯穿整页，折转点不要压住器件标签。中排是原型总览和同尺度局部窗，最下排依次交代输入、变换与读出。
+硬件实物和局部细节居中，底排补验证。
+原图像素 2150 × 1903，宽高比约 1.130。示例画布 11.18 × 10.136 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.8%、72.6%、98.3%、26%〕  draw_benchRays，第 242 行。图元用 #31373B 实线 0.69 pt、#E1E7EB 填充、#676970 描边 0.79 pt、#596A80 实线 0.81 pt。
+面板 b 〔0.8%、46.6%、98.1%、25.2%〕  draw_benchPictures，第 264 行。图元用 #ADACA8 描边 0.28 pt、#ADACA8 实线 0.2 pt、#303F46 填充、#2D3B41 填充。
+面板 c 〔0.6%、23.7%、98.8%、20.5%〕  draw_benchLogic，第 282 行。图元用 #6A6588 实线 0.39 pt、#6A6588 描边 0.72 pt、#B84854 实线 0.59 pt、#C13333 填充。
+面板 d 〔0.5%、2.7%、98.9%、20.3%〕  draw_benchCases，第 302 行，含 2 个附属轴。图元用 #A6433E 实线 0.39 pt、#5B8C56 实线 0.39 pt、#1FA592 填充、#A6433E 描边 0.72 pt。
+
+附属轴定位摘录
+N139-d-axis1-detail1 〔28.08%、6.52%、7.84%、8.64%〕。图元用 #CB754A 实线 0.52 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.21 pt、Arial 7.52 pt、Arial 8.25 pt。基础轴线 0.73 pt。脚本图层中可见 #31373B、#E1E7EB、#676970、#596A80、#F01A1A、#AD1B1B、#F02626、#F24141。基础色板 #8BD1C4 #49586B #ED6248 #369BD3。局部固定色以绘图函数为准。
+
+替换输入
+N139.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  ray_end（7 项），titles（4 项）。
+b  assets（5 组，首组含 role、image、source、required、fit），labels（4 项）。
+c  assets（1 组，首组含 role、image、source、required、fit），layers（3 项），seed=28805。
+d  assets（3 组，首组含 role、image、source、required、fit），values（10 项），seed=13336，tags（4 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+b.assets[0] Bench 必填 contain、b.assets[1] Source 必填 contain、b.assets[2] Scale 必填 contain、b.assets[3] Shift 必填 contain、b.assets[4] Processing 必填 contain、c.assets[0] Objective map 必填 cover、d.assets[0] Examples 必填 contain、d.assets[1] Baseline 必填 contain、d.assets[2] Output 必填 contain。
+
+必须核对
+模型层、实物层和数据层分别标注，核对连接方向。光线成束，器件只画关键厚度。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N139.py --write-example data.json
+python N139.py --data data.json --out figures --format svg pdf png --dpi 300

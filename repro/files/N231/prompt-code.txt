@@ -1,0 +1,39 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N231 矩阵与多面板 · 三角洲沉降强度与局部影像」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《三角洲沉降强度与局部影像》。Nature · Ohenhen, L. O. 等 · Fig. 2。
+中心环形排行以周围同尺寸的暗底局部地图围合。
+只移植构图和统计表达。在紧凑空间内组织多类别对应关系。
+
+先确定统计和图层
+四档环形百分比柱按分区留缝，外围十二个圆角影像位。合成纹理只演示密度，实际影像的分级与色标需另核。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+十二幅深底局部窗口围成四边框，中间留给多层径向柱。沿外圈建立固定编号，局部区域与径向扇区一一对应，各自色标单列。
+可从原图取色点选用 #FFFF99 与 #F9A975，标注需保证对比度。
+原图像素 2166 × 2156，宽高比约 1.005。示例画布 10.32 × 10.52 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.6%、2.2%、98.7%、97.4%〕  draw_deltaRing，第 350 行，含 1 个附属轴。图元用 #181B1E 描边 0.49 pt、#FFF99A 填充、#8B0B0B 填充、#FFBB51 填充。
+
+附属轴定位摘录
+N231-a-axis1-detail1 〔26.85%、29.06%、13.52%、1.26%〕。Rate (cm/yr)。横轴 -2 → 0.5，刻度 −2.0、−1.5、−1.0 … 0.5，5.83 pt。图元用 #181B1E 线段 0.36 pt、coast 色标 -2 至 0.5。
+
+字体和颜色
+测得的常用字号为 Arial 6.96 pt、Arial 8.14 pt、Arial 7.38 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#FFF99A、#8B0B0B、#FFBB51、#F73D3F、#303035、#DADADC、#5B6064。基础色板 #FFFF99 #F9A975 #FF3F45 #9D0142。局部固定色以绘图函数为准。
+
+替换输入
+N231.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（12 组，首组含 role、image、source、required、fit），tiles（12 组，首组含 xy、label、seed），rivers（35 组，首组含 name、counts、region），levels（4 项），regions（5 项），bounds（2 项），colors（4 项），unit=Rate (cm/yr)。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Basin A 必填 contain、a.assets[1] Basin B 必填 contain、a.assets[2] Basin C 必填 contain、a.assets[3] Basin D 必填 contain、a.assets[4] Basin E 必填 contain、a.assets[5] Basin F 必填 contain、a.assets[6] Basin G 必填 contain、a.assets[7] Basin H 必填 contain、a.assets[8] Basin I 必填 contain、a.assets[9] Basin J 必填 contain、a.assets[10] Basin K 必填 contain、a.assets[11] Basin L 必填 contain。
+
+必须核对
+固定扇区顺序，说明量值由半径、弧长还是面积表示。外框同边长，中央标签只留短码。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N231.py --write-example data.json
+python N231.py --data data.json --out figures --format svg pdf png --dpi 300

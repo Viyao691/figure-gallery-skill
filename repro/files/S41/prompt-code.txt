@@ -1,0 +1,46 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S41 算法与流程 · 行人与机器人交互的评估框架」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《行人与机器人交互的评估框架》。Science Advances · Wojcikiewicz Dominik 等 · Fig. 1。
+场景实拍和轨迹映射位于上方。
+只移植构图和统计表达。按数据依赖排列步骤，使读者能追溯结果。
+
+先确定统计和图层
+街景双帧、检测框、带方向的多条轨迹和三张回归线关联，斜率随观测重算。点云与人物细节仅教学。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+左上两帧现场图上下对应，右侧大空间图同时标感知点与交互轨迹。下排三窗等宽，方法色和密度类别顺序固定，横轴从低到高。
+下排展示距离变化。
+原图像素 760 × 582，宽高比约 1.306。示例画布 10.19 × 8.102 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.4%、69.4%、34.2%、30.2%〕  draw_streetFrame，第 339 行。图元用 #242B31 填充、#181B1E 描边 0.27 pt、#DD946A 填充、#A06E52 描边 0.35 pt。
+面板 b 〔0.4%、39%、34.2%、30.1%〕  draw_streetFrame，第 339 行。图元用 #242B31 填充、#DD946A 填充、#A06E52 描边 0.35 pt、#DF9972 填充。
+面板 c 〔35.3%、39%、64.1%、60.2%〕  draw_streetScan，第 376 行。图元用 #F6F6F7 线段 2 pt、#33394A 填充、#33394A 描边 0.91 pt、#181B1E 描边 1 pt。
+面板 d 〔11.8%、10.8%、21.2%、21.3%〕  draw_walkTrend，第 393 行。横轴 Pedestrian spacing (m) -0.0225 → 0.4725，刻度 0.0、0.1、0.2 … 0.4，8.85 pt。纵轴 Separation (m) -0.06 → 0.522，刻度 0.00、0.15、0.30、0.45，8.85 pt。图元用 #98982A 实线 1.8 pt、#98982A 虚线 0.83 pt、#5AB1ED 实线 1.8 pt、#5AB1ED 虚线 0.83 pt。
+面板 e 〔44.2%、10.8%、21.2%、21.3%〕  draw_walkTrend，第 393 行。横轴 Robot speed (m/s) 0.0025 → 1.3775，刻度 0.3、0.6、0.9、1.2，8.85 pt。纵轴 Clearance (m) 0 → 2，刻度 0.0、0.4、0.8 … 2.0，8.85 pt。图元用 #98982A 实线 1.8 pt、#98982A 虚线 0.83 pt、#5AB1ED 实线 1.8 pt、#5AB1ED 虚线 0.83 pt。
+面板 f 〔76.6%、10.8%、21.2%、21.3%〕  draw_walkTrend，第 393 行。横轴 Walking speed (m/s) -0.011 → 1.661，刻度 0.0、0.4、0.8 … 1.6，8.85 pt。纵轴 Clearance (m) 0 → 2，刻度 0.0、0.4、0.8 … 2.0，8.85 pt。图元用 #98982A 实线 1.8 pt、#98982A 虚线 0.83 pt、#5AB1ED 实线 1.8 pt、#5AB1ED 虚线 0.83 pt。
+
+字体和颜色
+测得的常用字号为 Arial 8.85 pt、Arial 8.96 pt、Arial 8.25 pt。基础轴线 0.73 pt。首个图例排 4 列，位置〔9.41%、33.2%、33.2%、2.71%〕，文字 9.12 pt，示例项 Lower、Middle、Higher、1:1。脚本图层中可见 #242B31、#181B1E、#DD946A、#A06E52、#DF9972、#E3A683、#E9B99D、#F0D1BE。基础色板 #495466 #D4E9FC #58B3E8 #999935。局部固定色以绘图函数为准。
+
+替换输入
+S41.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（1 组，首组含 role、image、source、required、fit），seed=52870，boxes（空数组）。
+b  assets（1 组，首组含 role、image、source、required、fit），seed=54087，boxes（3 × 4 数组）。
+c  cloud（1497 × 2 数组），routes（10 组，首组含 x、y、interact），ego（2 项），sensors（2 × 3 数组），labels（2 × 3 数组）。
+d  series（3 组，首组含 x、y、name、color），ylabel=Separation (m)，xlabel=Pedestrian spacing (m)，ylim（2 项）。
+e  series（3 组，首组含 x、y、name、color），ylabel=Clearance (m)，xlabel=Robot speed (m/s)，ylim（2 项）。
+f  series（3 组，首组含 x、y、name、color），ylabel=Clearance (m)，xlabel=Walking speed (m/s)，ylim（2 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Street view 必填 cover、b.assets[0] Recognition overlay 必填 cover。
+
+必须核对
+区分处理、判断和回传，核对每条箭头的起点。运动方向加箭，人机区别形状。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S41.py --write-example data.json
+python S41.py --data data.json --out figures --format svg pdf png --dpi 300

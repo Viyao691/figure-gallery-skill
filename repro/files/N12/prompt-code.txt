@@ -1,0 +1,50 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N12 矩阵与多面板 · 原始影像到构成分解」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《原始影像到构成分解》。Nature · 出版方配图 · Fig. 2。
+上部影像邻接分布与汇总，中部用流程解释分组，h 的顶注释条与 i 的横向比例条相互对照，底部回到原始条带。
+只移植构图和统计表达。从分类结果矩阵提取顶栏类别色，用相同顺序画每组构成条，旁边保留一份原始观测。
+
+先确定统计和图层
+两行通道、三组峰带与点柱、顶注释热图、逐行占比以及六个独立影像格重排。分布按行归一化，流程只保留读图顺序。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+左上暗底成像网格控制在一行带内，统计小窗用白底。中段把红橙紫的组合横条移向右边，末段的灰度小图按列对齐并留出统一色阶。
+黑底影像用白标尺，统计图区留白。蓝紫橙红对应离散簇，灰段单列未检出。长类名移到条外，细白缝分行。
+原图像素 1822 × 2278，宽高比约 0.800。示例画布 11.792 × 14.671 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.7%、82.4%、98.4%、16.6%〕  draw_filmRow，第 546 行，含 3 个附属轴。图元用 #06070D 填充、#A7A7AB 实心标记 0.02–7.85 pt² α0.37、#A7A7AB 实心标记 0.03–14.6 pt² α0.37、#15A14D 实心标记 0.02–15.4 pt² α0.37。
+面板 b 〔0.9%、62.1%、97.8%、18.2%〕  draw_balanceRow，第 561 行，含 6 个附属轴。直接标注 d、e、f，11.852 pt。
+面板 c 〔0.7%、39%、98.2%、21.4%〕  draw_compositionBoard，第 569 行，含 5 个附属轴。图元用 #ADACA8 描边 0.35 pt、#ADACA8 实线 0.25 pt、#D1DCEA 填充、#BCC6D2 填充。
+面板 d 〔0.9%、2.4%、98.1%、35.2%〕  draw_signalFilms，第 620 行，含 6 个附属轴。图元用 #4063B6 填充、sample 色标 0 至 1、#181B1E 描边 0.55 pt、#D8EDFB 填充。
+
+附属轴定位摘录
+N12-a-axis1-detail1 〔54.65%、84.83%、7.69%、11.14%〕。横轴 -0.638 → 1.638，刻度 A、B，6.48 pt。纵轴 Signal 0 → 28.312，刻度 0、10、20，6.48 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N12-a-axis1-detail2 〔67.76%、86.16%、11.15%、9.57%〕。Signal range。横轴 Level 0 → 10，刻度 0、4、8，6.73 pt。纵轴 0 → 3.04，刻度 A、B、C，6.3 pt。图元用 #7D91A0 实线 0.69 pt、#7D91A0 实线 0.46 pt、#B3ACF7 实线 0.69 pt、#B3ACF7 实线 0.46 pt。
+N12-a-axis1-detail3 〔84.63%、84.83%、13.26%、11.14%〕。横轴 -0.638 → 3.638，刻度 A、B、C、D，6.39 pt。纵轴 Signal 0 → 32.458，刻度 0、15、30，6.39 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 11 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N12-b-axis1-detail1 〔3.45%、66.26%、11.68%、11.2%〕。Signal range。横轴 Level 0 → 10，刻度 0、4、8，7.16 pt。纵轴 0 → 3.04，刻度 A、B、C，6.7 pt。图元用 #7D91A0 实线 0.69 pt、#7D91A0 实线 0.46 pt、#B3ACF7 实线 0.69 pt、#B3ACF7 实线 0.46 pt。
+N12-b-axis1-detail4 〔53.77%、65.42%、11.08%、11.8%〕。横轴 -0.638 → 1.638，刻度 A、B，6.69 pt。纵轴 Signal 0 → 31.839，刻度 0、15、30，6.69 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N12-b-axis1-detail6 〔85.67%、65.42%、11.08%、11.8%〕。横轴 -0.638 → 2.638，刻度 A、B、C，6.69 pt。纵轴 Signal 0 → 31.81，刻度 0、15、30，6.69 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+
+字体和颜色
+测得的常用字号为 Arial 6.3 pt、Arial 6.69 pt、Arial 6.84 pt。基础轴线 0.73 pt。首个图例排 1 列，位置〔82.97%、55.21%、5.23%、4.15%〕，文字 6.65 pt，示例项 Group A、Group B、Group C、Group D、Other。脚本图层中可见 #06070D、#A7A7AB、#15A14D、#E4390E、#CE20E0、#178D2C、#F5552D、#D52BDA。基础色板 #3853A3 #80509F #F9A31A #EC1E24 #E5E5E5。局部固定色以绘图函数为准。
+
+替换输入
+N12.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（10 组，首组含 role、image、source、required、fit），tiles（10 组，首组含 seed、tones、mode），captions（5 项），cases（2 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … size），rows（2 项），band（对象，x、bands、title、xlabel）。
+b  bands（3 组，首组含 x、bands、title、xlabel），cases（3 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … size）。
+c  labels（19 项），categories（5 项），composition（19 × 5 数组），heat（3 × 152 数组），feature_names（3 项），key=Relative score，tags（3 项），position（152 项），traces（对象，x、bands、title、xlabel）。
+d  assets（6 组，首组含 role、image、source、required、fit），seed=1575，traces（6 组，首组含 series、title、ylim），tags（2 项），captions（6 项），legend=Distribution。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Set A Raw 必填 contain、a.assets[1] Set A Ch. 1 必填 contain、a.assets[2] Set A Ch. 2 必填 contain、a.assets[3] Set A Ch. 3 必填 contain、a.assets[4] Set A Overlay 必填 contain、a.assets[5] Set B Raw 必填 contain、a.assets[6] Set B Ch. 1 必填 contain、a.assets[7] Set B Ch. 2 必填 contain、a.assets[8] Set B Ch. 3 必填 contain、a.assets[9] Set B Overlay 必填 contain、d.assets[0] Record 1 必填 contain、d.assets[1] Record 2 必填 contain、d.assets[2] Record 3 必填 contain、d.assets[3] Record 4 必填 contain、d.assets[4] Record 5 必填 contain、d.assets[5] Record 6 必填 contain。
+
+必须核对
+分母、未知项和类别映射。未检出、缺失和零分开。汇总条需逐行核加总。灰段未检出不等于数值零，需在邻近图例注明。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N12.py --write-example data.json
+python N12.py --data data.json --out figures --format svg pdf png --dpi 300

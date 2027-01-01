@@ -1,0 +1,33 @@
+请参照「N375 多通道显微图与区域占比定量」设计一幅可编辑的学术图。Nature Aging · Menzel, Lutz 等 · Extended Data Fig. 4。
+
+阅读顺序
+e 中段按组分两行、按通道分列，右侧并排合成视野，底部同序排列各通道的面积占比图。
+中段黑底影像以相同视场逐通道排列，合并图列宽稍大。下方按通道同序排面积占比，保留原始点和组色，避免把显示亮度直接当作比例。
+
+构图尺寸
+原图像素 1278 × 1231，宽高比约 1.038。示例画布 12.053 × 11.64 英寸。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。以下位置来自重绘示例，用于搭版。
+面板 a 〔0.5%、76.2%、99%、22.9%〕
+面板 b 〔0.8%、51%、98.2%、23.5%〕
+面板 c 〔0.9%、26.7%、98.1%、22.9%〕
+面板 d 〔0.8%、2.3%、98.5%、22.1%〕
+
+视觉层次
+黑底保留通道的红绿青色，白色比例尺贴近边缘。白底统计图另用洋红与灰标组。
+参考色为 #CF1521 #2CC533 #03BFBA #D60253。将参考图等分为九格，各区的代表色约为 左上 #91A973，上中 #4C0C0F，右上 #500511，左中 #4F0707，中心 #4D0404，右中 #4A3015，左下 #0A514F，下中 #500203，右下 #6C4F2C。这些颜色只帮助定位，不替代色标数值。
+测得的常用字号为 Arial 5.29 pt、Arial 6.23 pt、Arial 5.87 pt。基础轴线 0.73 pt。
+
+可直接试用的图元参数
+#181B1E 实线 4 pt，#C79978 实线 5.3 pt，#A9B2A4 实线 9.3 pt，#A9B2A4 实线 6.6 pt，#C9D3C1 实线 9.3 pt，#C9D3C1 实线 6.6 pt，#D0DBC8 实线 14 pt，#CE9C79 填充。
+
+标注位置示例
+N375-a-axis1 的“a”用 10.443 pt #181B1E，文字框〔0.66%、97.38%、0.67%、1.2%〕。
+N375-b-axis1 的“e”用 9.192 pt #181B1E，文字框〔1.25%、73.34%、0.59%、1%〕。
+N375-c-axis1 的“g”用 9.422 pt #181B1E，文字框〔1.54%、48.44%、0.67%、1%〕。
+这些边界按示例文字实测。换数后重算文字、锚点和避让距离。
+
+素材位按同号脚本 --write-example 生成的 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Outline L 必填 contain、a.assets[1] Outline R 必填 contain、b.assets[0] Channel 1 必填 contain、b.assets[1] Channel 2 必填 contain、b.assets[2] Channel 3 必填 contain、b.assets[3] Channel 4 必填 contain、c.assets[0] Block 1 必填 contain、c.assets[1] Block 2 必填 contain、c.assets[2] Block 3 必填 contain、c.assets[3] Block 4 必填 contain、c.assets[4] Block 5 必填 contain、c.assets[5] Block 6 必填 contain、c.assets[6] Block 7 必填 contain、c.assets[7] Block 8 必填 contain、c.assets[8] Block 9 必填 contain、c.assets[9] Block 10 必填 contain、c.assets[10] Block 11 必填 contain、c.assets[11] Block 12 必填 contain、d.assets[0] Region 1 必填 contain、d.assets[1] Region 2 必填 contain、d.assets[2] Region 3 必填 contain、d.assets[3] Region 4 必填 contain、d.assets[4] Region 5 必填 contain、d.assets[5] Region 6 必填 contain。
+
+交图前
+通道名放在图外，保留比例尺和分母，再减少展示通道。检查空间配准、裁切范围、像素尺寸和阈值。统计回到原始影像计算，多个视野不能自动算作独立样本。
+初始数值及示意对象为独立演示。保留示例标记。图像与专业结构需用有来源的素材，未给出的位置只能标作示意。若没有输入数据，先给线框与待填字段，禁止绘制看似实测的结果。最后按实际论文栏宽检查细线、符号和色条标签是否仍能分辨。

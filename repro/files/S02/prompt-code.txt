@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S02 分布与比较 · 真实城市网络与模拟网络比较」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《真实城市网络与模拟网络比较》。Science Advances · Benati Giacomo 等 · Fig. 2。
+六格箱线共用红绿两组颜色。
+只移植构图和统计表达。比较各组的集中位置、离散程度与长尾。
+
+先确定统计和图层
+红蓝箱体配独立参考线，允许每格有不同基准。写清参考线来源及样本数。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+三行两列分别看不同网络量，左红右青箱线在各窗位置固定。水平红色参考线来自真实网络，随机样本的离散度独立由箱体与须线表达。
+虚线横向标定参照。
+原图像素 1600 × 1614，宽高比约 0.991。示例画布 6.9 × 6.96 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.1%、73.13%、40.72%、22.99%〕  plot_distribution，第 333 行。横轴 -0.56 → 1.56，刻度 Observed、Simulated，7.1 pt。纵轴 Response 0.09293 → 0.92414，刻度 0.2、0.4、0.6、0.8，7.1 pt。图元用 #F68E8A 实线 0.83 pt、#5CC9CB 实线 0.83 pt、#1C2024 实线 1 pt、#F68E8A 虚线 0.83 pt。
+面板 b 〔57.1%、73.13%、40.72%、22.99%〕  plot_distribution，第 333 行。横轴 -0.56 → 1.56，刻度 Observed、Simulated，7.1 pt。纵轴 Response 0.048688 → 0.96089，刻度 0.2、0.4、0.6、0.8，7.1 pt。图元用 #F68E8A 实线 0.83 pt、#5CC9CB 实线 0.83 pt、#1C2024 实线 1 pt、#F68E8A 虚线 0.83 pt。
+面板 c 〔7.1%、39.8%、40.72%、22.99%〕  plot_distribution，第 333 行。横轴 -0.56 → 1.56，刻度 Observed、Simulated，7.1 pt。纵轴 Response 0.022788 → 1.0072，刻度 0.2、0.4、0.6 … 1.0，7.1 pt。图元用 #F68E8A 实线 0.83 pt、#5CC9CB 实线 0.83 pt、#1C2024 实线 1 pt、#F68E8A 虚线 0.83 pt。
+面板 d 〔57.1%、39.8%、40.72%、22.99%〕  plot_distribution，第 333 行。横轴 -0.56 → 1.56，刻度 Observed、Simulated，7.1 pt。纵轴 Response 0.018504 → 1.0467，刻度 0.25、0.50、0.75、1.00，7.1 pt。图元用 #F68E8A 实线 0.83 pt、#5CC9CB 实线 0.83 pt、#1C2024 实线 1 pt、#F68E8A 虚线 0.83 pt。
+面板 e 〔7.1%、9.34%、40.72%、20.12%〕  plot_distribution，第 333 行。横轴 -0.56 → 1.56，刻度 Observed、Simulated，7.1 pt。纵轴 Response 0.074378 → 1.0076，刻度 0.4、0.8，7.1 pt。图元用 #F68E8A 实线 0.83 pt、#5CC9CB 实线 0.83 pt、#1C2024 实线 1 pt、#F68E8A 虚线 0.83 pt。
+面板 f 〔57.1%、9.34%、40.72%、20.12%〕  plot_distribution，第 333 行。横轴 -0.56 → 1.56，刻度 Observed、Simulated，7.1 pt。纵轴 Response 0.1498 → 1.0275，刻度 0.3、0.6、0.9，7.1 pt。图元用 #F68E8A 实线 0.83 pt、#5CC9CB 实线 0.83 pt、#1C2024 实线 1 pt、#F68E8A 虚线 0.83 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.1 pt、Arial 9 pt、Arial 6.5 pt。基础轴线 0.74 pt。脚本图层中可见 #F68E8A、#5CC9CB、#1C2024、#000000、#FABBB9、#9DDFE0。基础色板 #F68E8A #5CC9CB #D41926 #381D1B。局部固定色以绘图函数为准。
+
+替换输入
+S02.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  categories（2 项），series（1 组，首组含 name、samples），ylabel=Response，benchmark=0.52。
+b  categories（2 项），series（1 组，首组含 name、samples），ylabel=Response，benchmark=0.52。
+c  categories（2 项），series（1 组，首组含 name、samples），ylabel=Response，benchmark=0.52。
+d  categories（2 项），series（1 组，首组含 name、samples），ylabel=Response，benchmark=0.52。
+e  categories（2 项），series（1 组，首组含 name、samples），ylabel=Response，benchmark=0.52。
+f  categories（2 项），series（1 组，首组含 name、samples），ylabel=Response，benchmark=0.52。
+
+必须核对
+注明样本量、分位数或密度尺度，保留异常点。基准位置随指标调，组色不变。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S02.py --write-example data.json
+python S02.py --data data.json --out figures --format svg pdf png --dpi 300

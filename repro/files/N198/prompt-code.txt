@@ -1,0 +1,52 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N198 地图与空间 · 气候情景与纬向热安全裕度」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《气候情景与纬向热安全裕度》。Nature · Pottier, Patrice 等 · Fig. 3。
+地图分行对照。
+只移植构图和统计表达。先标出热点，再用同一范围的对照图解释变化。
+
+先确定统计和图层
+现状和情景同色限，末列从两列空间场重算各纬带均值及分位范围。原图的黑色区域及生物图标未复原。
+先定地理边界、投影和坐标方向，再加栅格或分区，再标观测点和连线。核对色尺的分级端点、越界值与缺测掩膜。若只有轮廓示例，不能把轮廓当作正式地理底图。
+
+布置画面
+三行生境、两列情景加右侧纬向带。两张地图同一色域，右侧青粉散点和平均曲线共享纬度轴。有遮罩的陆地或海域单独标缺测。
+末列沿纬度设置细窄曲线。
+原图像素 2188 × 1219，宽高比约 1.795。示例画布 9.4 × 7.61 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔3.5%、72.9%、36.3%、21%〕  draw_latitudeField，第 482 行。Current。图元用 #666666 虚线 0.38 pt α0.67、plasma_r 色标 0 至 40、#EF6489 实心标记 3.9 pt²、#FCFCFC 填充。
+面板 b 〔41.9%、72.9%、36.3%、21%〕  draw_latitudeField，第 482 行。Scenario。图元用 #666666 虚线 0.38 pt α0.67、plasma_r 色标 0 至 40、#EF6489 实心标记 3.9 pt²、#FCFCFC 填充。
+面板 c 〔84.4%、72.9%、13.1%、21%〕  draw_transect，第 509 行。横轴 -2 → 42，刻度 0、15、30，5.7 pt。纵轴 Latitude -56 → 73，刻度 −30、0、30、60，5.7 pt。图元用 #4BD4D3 实线 0.91 pt、#EC4286 实线 0.91 pt、#4BD4D3 填充面 α0.31、#EC4286 填充面 α0.31。
+面板 d 〔3.5%、47%、36.3%、21%〕  draw_latitudeField，第 482 行。图元用 #666666 虚线 0.38 pt α0.67、plasma_r 色标 0 至 40、#EF6489 实心标记 3.9 pt²、#FCFCFC 填充。
+面板 e 〔41.9%、47%、36.3%、21%〕  draw_latitudeField，第 482 行。
+面板 f 〔84.4%、47%、13.1%、21%〕  draw_transect，第 509 行。
+面板 g 〔3.5%、21.1%、36.3%、21%〕  draw_latitudeField，第 482 行，含 1 个附属轴。
+面板 h 〔41.9%、21.1%、36.3%、21%〕  draw_latitudeField，第 482 行。
+面板 i 〔84.4%、21.1%、13.1%、21%〕  draw_transect，第 509 行。
+
+附属轴定位摘录
+N198-g-axis1-detail1 〔12.61%、17.45%、18.08%、1.62%〕。横轴 function 0 → 40，刻度 0.00、13.33、26.67、40.00，6 pt。图元用 #181B1E 线段 0.36 pt、plasma_r 色标 0 至 40、#F0F921 填充、#0D0887 填充。
+
+字体和颜色
+测得的常用字号为 Arial 5.7 pt、Arial 7.2 pt、Arial 6 pt。基础轴线 0.73 pt。脚本图层中可见 #666666、#EF6489、#FCFCFC、#DEDEDE、#999999、#4BD4D3、#EC4286、#181B1E。基础色板 #4bd4d3 #ec4286。局部固定色以绘图函数为准。
+
+替换输入
+N198.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  lon（133 项），lat（69 项），field（69 × 133 数组），x（80 项），y（80 项），cmap=plasma_r，bounds（2 项），colorbar=false，title=Current，accent=#ef6489。
+b  lon（133 项），lat（69 项），field（69 × 133 数组），x（80 项），y（80 项），cmap=plasma_r，bounds（2 项），colorbar=false，title=Scenario，accent=#ef6489。
+c  keys（2 项），ylabel=Latitude。
+d  lon（133 项），lat（69 项），field（69 × 133 数组），x（80 项），y（80 项），cmap=plasma_r，bounds（2 项），colorbar=false，title=，accent=#ef6489。
+e  lon（133 项），lat（69 项），field（69 × 133 数组），x（80 项），y（80 项），cmap=plasma_r，bounds（2 项），colorbar=false，title=，accent=#ef6489。
+f  keys（2 项），ylabel=Latitude。
+g  lon（133 项），lat（69 项），field（69 × 133 数组），x（80 项），y（80 项），cmap=plasma_r，bounds（2 项），colorbar=true，title=，accent=#ef6489。
+h  lon（133 项），lat（69 项），field（69 × 133 数组），x（80 项），y（80 项），cmap=plasma_r，bounds（2 项），colorbar=false，title=，accent=#ef6489。
+i  keys（2 项），ylabel=Latitude。
+
+必须核对
+投影与分级边界要可比，缺测地区单独标识。右侧纬度剖面沿用情景色。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N198.py --write-example data.json
+python N198.py --data data.json --out figures --format svg pdf png --dpi 300

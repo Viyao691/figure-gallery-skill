@@ -1,0 +1,5 @@
+numpy>=2.0
+matplotlib>=3.10
+# Reading contest attachments
+pandas>=2.2
+openpyxl>=3.1

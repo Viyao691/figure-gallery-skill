@@ -1,0 +1,48 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N372 分布与比较 · 影像分级与百分比堆叠柱」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《影像分级与百分比堆叠柱》。Nature Aging · Menzel, Lutz 等 · Fig. 5。
+a 左侧四个实样定义等级，右侧每组两根等高堆叠柱，b 按原等级展开散点再展示合并分组。
+只移植构图和统计表达。展示路面损伤时，先放四个等级的典型样本，再按路段比较各级占比，旁列原始评分的离散点。
+
+先确定统计和图层
+分级四图、按组归一的分组构成、双组回归与十四幅分区点图联排。删去原文结论与检验符号，底片和部分注记需补。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+左上影像分级窗旁紧接百分比堆叠柱，保持分级顺序一致。中下排影像对照与个体点统计相邻，右下趋势窗单独给横轴单位，显著性只采用实测结果。
+洋红、青绿、蓝、灰标记四级，图例顺序与柱段自下而上一致。实样边界以短虚线提示。
+原图像素 1473 × 1068，宽高比约 1.379。示例画布 15.47 × 11.349 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.9%、68%、98.3%、30.8%〕  draw_denseTop，第 406 行，含 6 个附属轴。图元用 sample 色标 -0.986 至 0.987。
+面板 b 〔0.8%、34.9%、98.3%、31.6%〕  draw_denseMiddle，第 435 行，含 8 个附属轴。图元用 #DEE5ED 填充、#F5E7E2 填充。
+面板 c 〔0.8%、3.3%、98.1%、30.1%〕  draw_denseLower，第 446 行，含 11 个附属轴。直接标注 i、j、k，10.162 pt。
+
+附属轴定位摘录
+N372-a-axis1-detail1 〔22.32%、74.12%、10.08%、18.55%〕。横轴 -0.4773 → 2.4773，刻度 A、B、C，6.54 pt。纵轴 Share (%) 0 → 100，刻度 0、25、50 … 100，6.54 pt。图元用 #181B1E 描边 0.56 pt、#B72033 填充、#358FA4 填充、#B5CDD7 填充。
+N372-a-axis1-detail4 〔87.86%、74.3%、10.21%、19.07%〕。横轴 -0.638 → 3.638，刻度 A、B、C、D，6.52 pt。纵轴 Response 0 → 11.748，刻度 0、3、6、9，6.52 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N372-a-axis1-detail6 〔74.75%、72.41%、6.81%、8.93%〕。Group 2。图元用 #565759 实线 0.62 pt、#181B1E 实心标记 1.51 pt² α0.36。
+N372-b-axis1-detail1 〔4.83%、41.25%、12.98%、18.21%〕。横轴 Bin 0.928 → 4.072，刻度 1.6、2.4、3.2、4.0，6.83 pt。纵轴 Index 5.3457 → 19.053，刻度 8、12、16，6.83 pt。图元用 #BD3649 实线 1.1 pt、#BD3649 符号 o 2.7 pt、#22242A 实线 1.1 pt、#22242A 符号 o 2.7 pt。
+N372-b-axis1-detail5 〔66.84%、51.21%、7.18%、8.59%〕。Group 1。图元用 #565759 实线 0.62 pt、#181B1E 实心标记 1.51 pt² α0.36。
+N372-b-axis1-detail8 〔74.78%、40.05%、7.18%、8.59%〕。Group 4。图元用 #565759 实线 0.62 pt、#181B1E 实心标记 1.51 pt² α0.36。
+
+字体和颜色
+测得的常用字号为 Arial 6.78 pt、Arial 6.52 pt、Arial 6.66 pt。基础轴线 0.73 pt。首个图例排 4 列，位置〔25.01%、93.31%、4.7%、1.16%〕，文字 5.84 pt，示例项 0、1、2、3。脚本图层中可见 #181B1E、#B72033、#358FA4、#B5CDD7、#CACACC、#BD3649、#22242A、#F6E2E5。基础色板 #D00554 #37BDB7 #6094EF #7F7F7F。局部固定色以绘图函数为准。
+
+替换输入
+N372.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（4 组，首组含 role、image、source、required、fit），seed=5994，fraction（3 × 4 数组），title=Field scores，scatter（2 组，首组含 x、y、tone），tests（2 组，首组含 names、samples、ylabel、tones、view、error、fade、solid、size），clouds（2 组，首组含 x、y、limits、tag）。
+b  tests（3 组，首组含 names、samples、ylabel、tones、view、error、fade、solid、size），clouds（4 组，首组含 x、y、limits、tag），profiles（对象，series、ylabel、xlabel）。
+c  tests（2 组，首组含 names、samples、ylabel、tones、view、error、fade、solid、size），clouds（8 组，首组含 x、y、limits、tag），history（对象，series、xlabel、ylabel）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Graded sample 0 必填 contain、a.assets[1] Graded sample 1 必填 contain、a.assets[2] Graded sample 2 必填 contain、a.assets[3] Graded sample 3 必填 contain。
+
+必须核对
+逐柱标明分母与缺测量，核实各段合计为百分之百。有序等级未经论证不能按等距解释斜率。等级图例贴近堆叠柱，稀小段改用外置数字。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N372.py --write-example data.json
+python N372.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,35 @@
+请参照「S26 功能网络枢纽与空间指标关系」设计一幅可编辑的学术图。Science Advances · Barrantes-Cepas Mar 等 · Fig. 3。
+
+阅读顺序
+上方双视角投影。
+上排红蓝两组多视角空间图分开标色尺，下排每色对应两张散点。左右组内视角顺序一致，少量区域汇总点与大量个体点不要共用样本量。
+
+构图尺寸
+原图像素 1600 × 678，宽高比约 2.360。示例画布 12.6 × 5.584 英寸。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。以下位置来自重绘示例，用于搭版。
+面板 a 〔0.7%、53.9%、48%、45.1%〕
+面板 b 〔51.7%、53.9%、47.7%、45.1%〕
+面板 c 〔6.5%、15.7%、18%、29.4%〕
+面板 d 〔29.6%、15.7%、16.5%、29.4%〕
+面板 e 〔56.6%、15.7%、18.4%、29.4%〕
+面板 f 〔80.8%、15.7%、17.1%、29.4%〕
+
+视觉层次
+下方同色散点与回归线。
+参考色为 #1A4777 #CA3845 #771727 #E97865。将参考图等分为九格，各区的代表色约为 左上 #AD293A，上中 #6F1627，右上 #71AED1，左中 #A9221D，中心 #314B77，右中 #566887，左下 #981810，下中 #2E4972。这些颜色只帮助定位，不替代色标数值。
+测得的常用字号为 Arial 7.12 pt、Arial 6.57 pt、Arial 11.49 pt。基础轴线 0.73 pt。
+
+可直接试用的图元参数
+#EFB8A6 填充，#8A141F 描边 0.64 pt，#8A141F 描边 0.59 pt，#D1877E 实线 2.1 pt，#B15353 实线 1.3 pt，#D38B81 实线 1.7 pt，#9B2F35 实线 2.1 pt，#E1A193 实线 1.2 pt。
+
+标注位置示例
+S26-a-axis1 的“High”用 6.572 pt #181B1E，文字框〔30.51%、57.52%、1.48%、1.46%〕。
+S26-b-axis1 的“High”用 6.572 pt #181B1E，文字框〔81.33%、57.63%、1.48%、1.46%〕。
+S26-c-axis1 的“r = 0.36 n = 94”用 7.116 pt #181B1E，文字框〔21.2%、40.81%、2.67%、3.14%〕。
+这些边界按示例文字实测。换数后重算文字、锚点和避让距离。
+
+素材位按同号脚本 --write-example 生成的 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Projection 1 必填 contain、a.assets[1] Projection 2 必填 contain、a.assets[2] Projection 3 必填 contain、a.assets[3] Projection 4 必填 contain、a.assets[4] Projection 5 必填 contain、a.assets[5] Projection 6 必填 contain、a.assets[6] Projection 7 必填 contain、a.assets[7] Projection 8 必填 contain、b.assets[0] Projection 1 必填 contain、b.assets[1] Projection 2 必填 contain、b.assets[2] Projection 3 必填 contain、b.assets[3] Projection 4 必填 contain、b.assets[4] Projection 5 必填 contain、b.assets[5] Projection 6 必填 contain、b.assets[6] Projection 7 必填 contain、b.assets[7] Projection 8 必填 contain。
+
+交图前
+视点固定，颜色符号随对照翻转需释。若展示拟合，交代样本量、拟合范围和区间定义。
+初始数值及示意对象为独立演示。保留示例标记。图像与专业结构需用有来源的素材，未给出的位置只能标作示意。若没有输入数据，先给线框与待填字段，禁止绘制看似实测的结果。最后按实际论文栏宽检查细线、符号和色条标签是否仍能分辨。

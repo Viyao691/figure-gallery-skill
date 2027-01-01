@@ -1,0 +1,49 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S27 矩阵与多面板 · 分组空间图与统计分布的纵向联排」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《分组空间图与统计分布的纵向联排》。Science Advances · Barrantes-Cepas Mar 等 · Fig. 6。
+顶部组别小提琴图对应中间空间投影和底部组内差异。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+两排分组半小提琴与点列、三十二个图位、底部十二张双组分布。示例为空间轮廓，须换逐视角图和统一色阶。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+先排两层跨类别的点和分布，再用多视角矩阵解释空间位置，底部两排局部比较窗保持相同分组色。按列核对类别名称及样本数。
+可从原图取色点选用 #771526 与 #F8E8D9，标注需保证对比度。
+原图像素 1600 × 2016，宽高比约 0.794。示例画布 12.276 × 15.31 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.4%、81.1%、97.5%、17.5%〕  draw_subjectLevels，第 340 行，含 1 个附属轴。图元用 #336095 实线 1.1 pt、#268660 实线 1.1 pt、#BB8942 实线 1.1 pt、#804794 实线 1.1 pt。
+面板 b 〔1.4%、61.6%、97.5%、16.9%〕  draw_subjectLevels，第 340 行，含 1 个附属轴。
+面板 c 〔2.4%、26.7%、96.5%、33.6%〕  draw_subjectMaps，第 361 行。图元用 #F0DDD6 填充、#8B171D 描边 0.64 pt、#F4DECE 填充、#527C9B 描边 0.64 pt。
+面板 d 〔1.1%、2.3%、98%、22.2%〕  draw_subjectChange，第 374 行，含 12 个附属轴。直接标注 Subgroup contrasts，9.141 pt。
+
+附属轴定位摘录
+S27-a-axis1-detail1 〔6.6%、85.11%、89.47%、8.59%〕。横轴 -0.52 → 11.52，刻度 TA、TB、TC … TL，6.13 pt。纵轴 Score 0.34644 → 3.1977，刻度 0.8、1.6、2.4，6.13 pt。图元用 #181B1E 实线 0.78 pt、#7896B9 填充面 α0.94、#336095 实心标记 2.15 pt² α0.72、#6FAF96 填充面 α0.94。
+S27-b-axis1-detail1 〔6.6%、65.31%、89.47%、8.59%〕。横轴 -0.52 → 11.52，刻度 TA、TB、TC … TL，6.13 pt。纵轴 Counts -0.33952 → 7.1319，刻度 0、2、4、6，6.13 pt。图元用 #336095 实线 1.5 pt、#268660 实线 1.5 pt、#336095 实心标记 1.33 pt² α0.38、#268660 实心标记 1.33 pt² α0.38。
+S27-d-axis1-detail1 〔5.2%、14.03%、12.61%、6.44%〕。Region 1。横轴 -0.569 → 1.569，刻度 I、II，5.74 pt。纵轴 -4.4187 → 4.128，刻度 −3、0、3，5.74 pt。图元用 #181B1E 符号 o 2 pt、#181B1E 线段 0.75 pt、#505050 点线 0.54 pt、#356A9B 填充面 α0.73。
+S27-d-axis1-detail7 〔5.2%、4.43%、12.61%、6.44%〕。Region 7。横轴 -0.569 → 1.569，刻度 I、II，5.74 pt。纵轴 -3.7026 → 4.2783，刻度 −3、0、3，5.74 pt。图元用 #181B1E 符号 o 2 pt、#181B1E 线段 0.75 pt、#505050 点线 0.54 pt、#356A9B 填充面 α0.73。
+S27-d-axis1-detail12 〔85.55%、4.43%、12.61%、6.44%〕。Region 12。横轴 -0.569 → 1.569，刻度 I、II，5.74 pt。纵轴 -3.7317 → 5.8299，刻度 0、4，5.74 pt。图元用 #181B1E 符号 o 2 pt、#181B1E 线段 0.75 pt、#505050 点线 0.54 pt、#356A9B 填充面 α0.73。
+
+字体和颜色
+测得的常用字号为 Arial 5.74 pt、Arial 6.13 pt、Arial 6.74 pt。基础轴线 0.73 pt。脚本图层中可见 #336095、#268660、#BB8942、#804794、#9F9FA2、#181B1E、#7896B9、#6FAF96。基础色板 #771526 #F8E8D9 #4B78A6 #87A7C5。局部固定色以绘图函数为准。
+
+替换输入
+S27.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  levels（12 × 136 数组），keys（12 项），names（4 项），title=Individual profiles，ylabel=Score，colors（4 项）。
+b  levels（12 × 221 数组），keys（12 项），names（4 项），title=Distribution by subset，ylabel=Counts，colors（4 项）。
+c  assets（32 组，首组含 role、image、source、required、fit），seed=13860，titles（2 项）。
+d  tests（12 组，首组含 values、name），heading=Subgroup contrasts。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+c.assets[0] Region 1 / angle 1 必填 contain、c.assets[1] Region 1 / angle 2 必填 contain、c.assets[2] Region 1 / angle 3 必填 contain、c.assets[3] Region 1 / angle 4 必填 contain、c.assets[4] Region 1 / angle 5 必填 contain、c.assets[5] Region 1 / angle 6 必填 contain、c.assets[6] Region 1 / angle 7 必填 contain、c.assets[7] Region 1 / angle 8 必填 contain、c.assets[8] Region 2 / angle 1 必填 contain、c.assets[9] Region 2 / angle 2 必填 contain、c.assets[10] Region 2 / angle 3 必填 contain、c.assets[11] Region 2 / angle 4 必填 contain、c.assets[12] Region 2 / angle 5 必填 contain、c.assets[13] Region 2 / angle 6 必填 contain、c.assets[14] Region 2 / angle 7 必填 contain、c.assets[15] Region 2 / angle 8 必填 contain、c.assets[16] Region 3 / angle 1 必填 contain、c.assets[17] Region 3 / angle 2 必填 contain、c.assets[18] Region 3 / angle 3 必填 contain、c.assets[19] Region 3 / angle 4 必填 contain、c.assets[20] Region 3 / angle 5 必填 contain、c.assets[21] Region 3 / angle 6 必填 contain、c.assets[22] Region 3 / angle 7 必填 contain、c.assets[23] Region 3 / angle 8 必填 contain、c.assets[24] Region 4 / angle 1 必填 contain、c.assets[25] Region 4 / angle 2 必填 contain、c.assets[26] Region 4 / angle 3 必填 contain、c.assets[27] Region 4 / angle 4 必填 contain、c.assets[28] Region 4 / angle 5 必填 contain、c.assets[29] Region 4 / angle 6 必填 contain、c.assets[30] Region 4 / angle 7 必填 contain、c.assets[31] Region 4 / angle 8 必填 contain。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。顶栏色签贯通类别，脑图各配尺。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S27.py --write-example data.json
+python S27.py --data data.json --out figures --format svg pdf png --dpi 300

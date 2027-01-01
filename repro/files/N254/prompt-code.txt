@@ -1,0 +1,48 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N254 矩阵与多面板 · 风光资源选址与装机优化」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《风光资源选址与装机优化》。Nature · Wang, Yijing 等 · Fig. 1。
+全国分布图下接周期出力曲线与成本边界。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+六宫格分别绘制带阶段和规模的站点图、四季出力与目标、效率和成本上下界。保留局部嵌套柱。底图和局部细节简化，部分标注缺失。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+上排两幅资源图保留独立色带和点形图例。中排从日内波动读到损失曲线，下排成本范围配嵌入对照图。统一颜色代表的技术类别。
+可从原图取色点选用 #A9FEFE 与 #F9D5BD，标注需保证对比度。
+原图像素 2124 × 1921，宽高比约 1.106。示例画布 8.41 × 9.59 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔10.1%、74.8%、34.6%、22.8%〕  draw_siteResources，第 474 行，含 1 个附属轴。横轴 Longitude 70.49 → 138.22，刻度 75、90、105 … 135，7.16 pt。纵轴 Latitude 16.366 → 55.294，刻度 24、32、40、48，7.16 pt。图元用 #D1FCFB 填充、#8A8982 描边 0.53 pt、site 色标 0 至 327、#C44CBF 空心标记 0.41–64 pt²。
+面板 b 〔62.2%、74.8%、34.6%、22.8%〕  draw_siteResources，第 474 行，含 1 个附属轴。横轴 Longitude 70.49 → 138.22，刻度 75、90、105 … 135，7.16 pt。纵轴 Latitude 16.366 → 55.294，刻度 24、32、40、48，7.16 pt。图元用 #D1FCFB 填充、#8A8982 描边 0.53 pt、site 色标 0 至 880、#C44CBF 空心标记 0.21–74.6 pt²。
+面板 c 〔10.1%、43.1%、36.1%、20.5%〕  draw_dispatchCycles，第 495 行。横轴 0 → 95，刻度 Spring、Summer、Autumn、Winter，6.87 pt。纵轴 Hourly output (TWh) 0 → 6.4405，刻度 0.0、1.5、3.0 … 6.0，7.16 pt。图元用 #6B6B6B 虚线 0.56 pt、#1920F3 实线 1 pt、#1920F3 虚线 0.99 pt、#FBD2B4 填充面。
+面板 d 〔61.1%、43.1%、35.7%、21.1%〕  draw_lossCurves，第 508 行。横轴 Added capacity (TW) 0 → 8，刻度 0、2、4 … 8，7.16 pt。纵轴 Efficiency (%) 0 → 101.92，刻度 0、25、50 … 100，7.16 pt。图元用 #1920F3 实线 0.83 pt、#5FC7FC 实线 0.83 pt、#A8FFFF 实线 0.83 pt、#F9D4BC 实线 0.83 pt。
+面板 e 〔10.1%、9.9%、36.1%、21.7%〕  draw_costBounds，第 518 行，含 1 个附属轴。横轴 Added capacity (TW) -0.85 → 17.85，刻度 0、4、8 … 16，7.16 pt。纵轴 Unit cost 0.013379 → 0.073382，刻度 0.015、0.030、0.045、0.060，7.16 pt。图元用 #666666 虚线 0.62 pt、#E3E3E3 填充面。
+面板 f 〔61.1%、9.9%、35.7%、21.7%〕  draw_lossCurves，第 508 行。横轴 Added capacity (TW) 0 → 17，刻度 0、4、8 … 16，7.16 pt。纵轴 Annual cost 0 → 428，刻度 0、100、200 … 400，7.16 pt。图元用 #1920F3 实线 0.83 pt、#5FC7FC 实线 0.83 pt、#A8FFFF 实线 0.83 pt、#F9D4BC 实线 0.83 pt。
+
+附属轴定位摘录
+N254-a-axis1-detail1 〔40.44%、78.68%、0.66%、8.82%〕。纵轴 0 → 327，刻度 0、100、200、300，5.83 pt。图元用 #181B1E 线段 0.36 pt、site 色标 0 至 327。
+N254-b-axis1-detail1 〔92.54%、78.68%、0.66%、8.82%〕。纵轴 0 → 880，刻度 0、200、400 … 800，5.83 pt。图元用 #181B1E 线段 0.36 pt、site 色标 0 至 880。
+N254-e-axis1-detail1 〔29.78%、12.2%、15.85%、7.38%〕。横轴 -0.6065 → 3.6065，刻度 2030、2040、2050、2060，5.42 pt。纵轴 0 → 45.46，刻度 0、25，5.42 pt。图元用 #FBCD9E 填充、#BAE8FA 填充、#F2EC8E 填充、#85C48D 填充。
+
+字体和颜色
+测得的常用字号为 Arial 7.16 pt、Arial 6.17 pt、Arial 5.83 pt。基础轴线 0.73 pt。首个图例排 1 列，位置〔47.11%、81.3%、7.78%、11.26%〕，文字 6.94 pt，示例项 2020s、2030s、2040s、2050s、10 GW … 100 GW。脚本图层中可见 #D1FCFB、#8A8982、#C44CBF、#181B1E、#6B6B6B、#1920F3、#FBD2B4、#A3FFFF。基础色板 #1920f3 #5fc7fc #a8ffff #f9d4bc #fbdc40 #ff4f55 #f5120b。局部固定色以绘图函数为准。
+
+替换输入
+N254.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  score（2344 项），polygons（2 组，子项不等长），points（2344 × 2 数组），sites（151 项），capacity（151 项），phase（151 项），periods（4 项），title=PV plants，scale=327，unit=GW。
+b  score（2344 项），polygons（2 组，子项不等长），points（2344 × 2 数组），sites（151 项），capacity（151 项），phase（151 项），periods（4 项），title=Wind plants，scale=880，unit=GW。
+c  x（96 项），outputs（3 × 96 数组），sources（3 项），peak（96 项），target（96 项），periods（4 项），ylabel=Hourly output (TWh)。
+d  x（78 项），values（7 × 78 数组），labels（7 项），xlabel=Added capacity (TW)，ylabel=Efficiency (%)。
+e  x（122 项），low（122 项），high（122 项），mix（4 × 5 数组），years（4 项），xlabel=Added capacity (TW)，ylabel=Unit cost，label=Lower bound。
+f  x（122 项），values（7 × 122 数组），labels（7 项），xlabel=Added capacity (TW)，ylabel=Annual cost，limit=428。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。时间分段保留日内刻度，方案同色。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N254.py --write-example data.json
+python N254.py --data data.json --out figures --format svg pdf png --dpi 300

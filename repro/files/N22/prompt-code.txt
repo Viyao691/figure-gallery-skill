@@ -1,0 +1,41 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N22 趋势与验证 · 误差模型与逐步过滤」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《误差模型与逐步过滤》。Nature · 出版方配图 · Extended Data Fig. 3。
+左侧上下讲误差和时间依赖，右侧三层依次放初筛、迭代、最终序列。年份对齐，纵轴逐步收窄。
+只移植构图和统计表达。实测、候选异常、最后保留三列状态单独存储。同一时间刻度上下对齐，末图保留观测点和模型带。
+
+先确定统计和图层
+用观测误差决定标记范围，滤前滤后共用同一批观测编号。区间随量纲重设。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+左上呈多条随步长发散的误差线，左下给分解轨迹。右侧三窗由原始点过渡到筛后主线，红点标被识别的例外并保留时间索引。
+彩色点线表示实测分组，黑虚线表示模型，黑点与红点区分保留和排除。蓝色区间由浅入深，末图只留一层，数学符号斜体。
+原图像素 1787 × 1470，宽高比约 1.216。示例画布 8.2 × 6.7454 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔8.3%、56.7%、40.9%、41.5%〕  plot_filtering，第 328 行。横轴 Slope (degrees) 3 → 47，刻度 8、16、24 … 40，6.3 pt。纵轴 Variance of differences (m²) 0 → 2457.1，刻度 0、500、1000 … 2000，6.3 pt。图元用 #333333 虚线 0.55 pt、#DF8729 实线 0.81 pt、#DF8729 符号 o 3.5 pt、#3176A0 实线 0.81 pt。
+面板 b 〔8.3%、10.5%、40.9%、38%〕  plot_filtering，第 328 行。横轴 Temporal lag (years) -0.6 → 12.6，刻度 0.0、2.5、5.0 … 12.5，6.3 pt。纵轴 Variance of differences (m²) 0 → 373.46，刻度 0、80、160 … 320，6.3 pt。图元用 #3C7892 实线 0.81 pt、#181818 虚线 0.81 pt、#26A29B 虚线 0.81 pt、#B44A62 虚线 0.81 pt。
+面板 c 〔58.6%、74.6%、40%、23.7%〕  plot_filtering，第 328 行。横轴 Year 1999 → 2021，刻度 2000、2004、2008 … 2020，6.3 pt。纵轴 Elevation (m) -500 → 3204，刻度 0、1500、3000，6.3 pt。图元用 #417794 实线 0.8 pt、#D89239 实线 0.73 pt、#202020 符号 o 2.8 pt、#BA2E30 符号 o 2.8 pt。
+面板 d 〔58.6%、42.1%、40%、23.5%〕  plot_filtering，第 328 行。横轴 Year 1999 → 2021，刻度 2000、2004、2008 … 2020，6.3 pt。纵轴 Elevation (m) 121.85 → 675.52，刻度 200、400、600，6.3 pt。图元用 #75B3D8 填充面 α0.37、#386987 实线 1.1 pt、#202020 符号 o 2.8 pt、#BA2E30 符号 o 2.8 pt。
+面板 e 〔58.6%、10.3%、40%、23.4%〕  plot_filtering，第 328 行。横轴 Year 1999 → 2021，刻度 2000、2004、2008 … 2020，6.3 pt。纵轴 Elevation (m) 121.85 → 567.5，刻度 150、300、450，6.3 pt。图元用 #3837B6 实线 1.1 pt、#202020 符号 o 2.8 pt、#8584FF 填充面 α0.37、#202020 线段 0.54 pt。
+
+字体和颜色
+测得的常用字号为 Arial 6.3 pt、Arial 5.66 pt、Arial 10 pt。基础轴线 0.74 pt。首个图例排 1 列，位置〔23.96%、89.05%、9.58%、8.57%〕，文字 5.66 pt，示例项 Quality group 1、Fitted、Quality group 2、Quality group 3、Quality group 4、Quality group 5。脚本图层中可见 #333333、#DF8729、#3176A0、#B3B93A、#43B6BD、#C9233A、#3C7892、#181818。基础色板 #DBE7F5 #75B3D8 #386987 #8584FF #D32831。局部固定色以绘图函数为准。
+
+替换输入
+N22.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  font=6.3，letter_size=10，x（5 项），series（5 组，首组含 name、y、model、color），xlabel=Slope (degrees)，ylabel=Variance of differences (m²)。
+b  font=6.3，letter_size=10，x（161 项），xlabel=Temporal lag (years)，ylabel=Variance of differences (m²)，series（6 组，首组含 y、name、color）。
+c  x（121 项），observations（40 项），low（121 项），high（121 项），font=6.3，letter_size=10，curve（121 项），t（40 项），uncertainty（40 项），flagged（4 项），xlabel=Year，ylabel=Elevation (m)，另有 1 个参数。
+d  x（121 项），observations（40 项），levels（4 项），font=6.3，letter_size=10，curve（121 项），t（40 项），uncertainty（40 项），flagged（4 项），xlabel=Year，ylabel=Elevation (m)，subtitle=Iterative filtering，另有 1 个参数。
+e  x（121 项），observations（40 项），levels（1 项），font=6.3，letter_size=10，curve（121 项），t（40 项），uncertainty（40 项），flagged（空数组），xlabel=Year，ylabel=Elevation (m)，subtitle=Filtered series，另有 1 个参数。
+
+必须核对
+筛选标准、区间概率及条件、测量误差定义。灰色通过范围、迭代带与最终可信区间不能混写。保留异常红点到筛除步骤，不可贯穿最终估计。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N22.py --write-example data.json
+python N22.py --data data.json --out figures --format svg pdf png --dpi 300

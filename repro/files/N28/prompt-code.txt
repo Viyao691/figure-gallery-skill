@@ -1,0 +1,35 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N28 分布与比较 · 分组柱上的原始点与误差」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《分组柱上的原始点与误差》。Nature Communications · 附件原样 · Fig. 3a（保留局部）。
+上下两排共享五个条件的次序和纵轴范围，每个条件内部灰红蓝固定，图例仅在首排出现。
+只移植构图和统计表达。少量重复可改成带均值的点图。保留柱时从零起。把比较写进对齐的上方注释行，避免竖字挤入柱顶。
+
+先确定统计和图层
+组间虚线、重复点和样本量一起读。样本标准差只解释离散性，显著性另算。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+上下两组用同一组三色并列柱，每个样本以小点覆盖柱顶，误差线端帽高于填色。样本量、比较对象和检验标注分别占位，未提供检验结果时留空。
+细虚线划组，柱端叠黑点与短帽。粗体条件名区别于窄轴字，纵排统计量占高，右上图例挤压标注空间。
+原图像素 822 × 1040，宽高比约 0.790。示例画布 4.4 × 5.567 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔17.8%、55%、78.8%、34.9%〕  plot_replicates，第 298 行。Response I。横轴 -0.46 → 4.46，刻度 Control、B、C … E，10.8 pt。纵轴 Relative response to control 0 → 1.17，刻度 0.0、0.2、0.4 … 1.0，10.8 pt。图元用 #000000 实心标记 10 pt²、#1F77B4 符号 _ 4.6 pt、#444444 填充、#9C2C2A 填充。
+面板 b 〔17.8%、9%、78.8%、35.3%〕  plot_replicates，第 298 行。Response II。横轴 -0.46 → 4.46，刻度 Control、B、C … E，10.8 pt。纵轴 Relative response to control 0 → 1.17，刻度 0.0、0.2、0.4 … 1.0，10.8 pt。图元用 #000000 实心标记 10 pt²、#1F77B4 符号 _ 4.6 pt、#444444 填充、#9C2C2A 填充。
+
+字体和颜色
+测得的常用字号为 Arial 10.8 pt、Arial 8.4 pt、Arial 7.3 pt。基础轴线 0.74 pt。首个图例排 1 列，位置〔81.62%、82.23%、14.75%、7.31%〕，文字 7.3 pt，示例项 Control、Group 1、Group 2。脚本图层中可见 #000000、#1F77B4、#444444、#9C2C2A、#3A7CB6、#1C2024。基础色板 #444444 #9C2C2A #3A7CB6。局部固定色以绘图函数为准。
+
+替换输入
+N28.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  categories（5 项），title=Response I，font=10.8，weight=bold，panel_label=A，letter_size=16，ylabel=Relative response to control，series（3 组，首组含 name、samples），ylim（2 项），legend=true，labels=n。
+b  categories（5 项），title=Response II，font=10.8，weight=bold，panel_label=B，letter_size=16，ylabel=Relative response to control，series（3 组，首组含 name、samples），ylim（2 项），legend=false，labels=n。
+
+必须核对
+重复单位、归一化分母、误差类型和比较对象。没有检验结果就去掉显著性文本。竖排显著性数字密集时优先移到表中。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N28.py --write-example data.json
+python N28.py --data data.json --out figures --format svg pdf png --dpi 300

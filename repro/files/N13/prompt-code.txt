@@ -1,0 +1,64 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N13 分布与比较 · 双条件原始观测与散点汇总」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《双条件原始观测与散点汇总》。Nature · 出版方配图 · Fig. 3。
+每块先并列两张原始视图，再在窄栏交汇总。中间用极简示意图切换实验，后半沿用相同比较次序。
+只移植构图和统计表达。模型改进前后各放一张误差空间图，右边叠每次重复的点和中心估计。
+
+先确定统计和图层
+两组各六个图位、五对分区散点及样本汇总分开换数。角标为右上象限占比，点图用独立样本，示意几何仅保留轮廓。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+两条条件各保留一组黑底观察窗和一个窄汇总窗，成对的散点分区框尺寸一致。颜色代表通道时，另用横轴位置区分组别。
+黑与浅蓝标记组别。荧光红蓝和密度颜色留在各自图内。细十字分区、角落比例、短误差帽与顶端比较线分开。
+原图像素 2096 × 2342，宽高比约 0.895。示例画布 11.716 × 13.413 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.5%、77.9%、39.1%、21.3%〕  draw_twoObjects，第 554 行。图元用 #181B1E 实线 0.76 pt、#181B1E 实线 1.1 pt、#181B1E 描边 1.1 pt。
+面板 b 〔41.2%、77.7%、57.8%、21.5%〕  draw_channelCompare，第 564 行，含 1 个附属轴。图元用 #06070D 填充、#1544D3 实心标记 0.03–17.1 pt² α0.37、#D21612 实心标记 0.02–11.5 pt² α0.37、#1F4BDC 实心标记 0.03–17.1 pt² α0.37。
+面板 c 〔0.9%、62.1%、48.5%、13.6%〕  draw_trialSplit，第 575 行，含 3 个附属轴。直接标注 Coordinate I、Coordinate II，6.773 pt。
+面板 d 〔50.4%、62.1%、48.9%、13.6%〕  draw_trialSplit，第 575 行，含 3 个附属轴。
+面板 e 〔0.9%、45.9%、27.5%、14.4%〕  draw_poolDiagram，第 588 行。图元用 #FA752B 填充、#B45927 描边 0.35 pt、#FA7C36 填充、#FB8C4F 填充。
+面板 f 〔32.9%、49%、10.3%、9.3%〕  draw_individual，第 369 行。横轴 -0.638 → 2.638，刻度 A、B、C，7.18 pt。纵轴 Level 11.444 → 26.75，刻度 12、18、24，7.18 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 13 pt、#181B1E 线段 0.72 pt、#18191E 实心标记 25.2 pt²。
+面板 g 〔45.2%、45.9%、54.2%、14.4%〕  draw_trialSplit，第 575 行，含 4 个附属轴。
+面板 h 〔0.8%、24.2%、42.6%、19.9%〕  draw_poolDiagram，第 588 行。
+面板 i 〔45%、24%、54%、20.2%〕  draw_channelCompare，第 564 行。图元用 #06070D 填充、#1544D3 实心标记 0.02–11.9 pt² α0.37、#D21612 实心标记 0.03–11.8 pt² α0.37、#1F4BDC 实心标记 0.02–11.9 pt² α0.37。
+面板 j 〔0.8%、3.4%、47.2%、18.2%〕  draw_trialSplit，第 575 行，含 3 个附属轴。
+面板 k 〔50.1%、3.4%、48.8%、18.2%〕  draw_trialSplit，第 575 行，含 3 个附属轴。
+
+附属轴定位摘录
+N13-b-axis1-detail1 〔87.64%、81.47%、9.72%、14.1%〕。横轴 -0.638 → 1.638，刻度 A、B，6.74 pt。纵轴 Level 5.1273 → 18.697，刻度 10、15，6.74 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#18191E 实心标记 25.2 pt²。
+N13-c-axis1-detail1 〔3.44%、64.87%、13.83%、8.47%〕。First。图元用 #565759 实线 0.62 pt、turbo 色标 1 至 16。
+N13-c-axis1-detail2 〔17.91%、64.87%、13.83%、8.47%〕。Second。图元用 #565759 实线 0.62 pt、turbo 色标 1 至 13。
+N13-c-axis1-detail3 〔38.59%、65.01%、9.38%、8.2%〕。横轴 -0.638 → 1.638，刻度 A、B，6.36 pt。纵轴 Index (%) 9.1495 → 33.239，刻度 10、20、30，6.36 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 11 pt、#181B1E 线段 0.72 pt、#18191E 实心标记 25.2 pt²。
+N13-d-axis1-detail1 〔52.96%、64.84%、13.95%、8.54%〕。First。图元用 #565759 实线 0.62 pt、turbo 色标 1 至 14。
+N13-d-axis1-detail2 〔67.55%、64.84%、13.95%、8.54%〕。Second。图元用 #565759 实线 0.62 pt、turbo 色标 1 至 11。
+
+字体和颜色
+测得的常用字号为 Arial 6.36 pt、Arial 7.64 pt、Arial 12.22 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#06070D、#1544D3、#D21612、#1F4BDC、#B81824、#18191E、#7FAFD2。基础色板 #1E1F21 #89ACCA #204DA1 #670002。局部固定色以绘图函数为准。
+
+替换输入
+N13.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  tags（2 项），vertices（2 项）。
+b  assets（6 组，首组含 role、image、source、required、fit），tiles（6 组，首组含 seed、tones、mode），groups（2 项），labels（3 项），test（对象，names、samples、ylabel、tones、view、error、solid … brackets）。
+c  clouds（2 组，首组含 x、y、limits、tag），tests（1 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … range），xlabel=Coordinate I，ylabel=Coordinate II。
+d  clouds（2 组，首组含 x、y、limits、tag），tests（1 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … range），xlabel=Coordinate I，ylabel=Coordinate II。
+e  title=Group selection，tags（2 项），points（25 × 2 数组）。
+f  names（3 项），samples（3 × 10 数组），ylabel=Level，tones（2 项），view=points，error=sem，solid=true，ticks=3，fade=0.176，size=19.38，brackets（空数组）。
+g  clouds（2 组，首组含 x、y、limits、tag），tests（2 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … range），xlabel=Coordinate I，ylabel=Coordinate II。
+h  title=Compare groups，tags（4 项），points（33 × 2 数组）。
+i  assets（6 组，首组含 role、image、source、required、fit），tiles（6 组，首组含 seed、tones、mode），groups（2 项），labels（3 项）。
+j  clouds（2 组，首组含 x、y、limits、tag），tests（1 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … range），xlabel=Coordinate I，ylabel=Coordinate II。
+k  clouds（2 组，首组含 x、y、limits、tag），tests（1 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … range），xlabel=Coordinate I，ylabel=Coordinate II。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+b.assets[0] Set 1 Ch. A 必填 contain、b.assets[1] Set 1 Ch. B 必填 contain、b.assets[2] Set 1 Overlay 必填 contain、b.assets[3] Set 2 Ch. A 必填 contain、b.assets[4] Set 2 Ch. B 必填 contain、b.assets[5] Set 2 Overlay 必填 contain、i.assets[0] Set 1 Ch. A 必填 contain、i.assets[1] Set 1 Ch. B 必填 contain、i.assets[2] Set 1 Overlay 必填 contain、i.assets[3] Set 2 Ch. A 必填 contain、i.assets[4] Set 2 Ch. B 必填 contain、i.assets[5] Set 2 Overlay 必填 contain。
+
+必须核对
+重复单位、相同阈值、汇总定义。密集点的数量与独立试验数分开写。保持两组阈线位置可核对，区分密度色和组别色。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N13.py --write-example data.json
+python N13.py --data data.json --out figures --format svg pdf png --dpi 300

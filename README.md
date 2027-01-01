@@ -2,6 +2,10 @@
 
 从美赛论文、期刊重绘和原创模板中找画法，选择图例，下载 Python 源码，再用自己的数据绘图。
 
+**[在线浏览](https://gallery.viyao.cn/) · [第四版逐图源码](repro/) · [下载源码与提示词 ZIP](https://github.com/Viyao691/figure-gallery-skill/releases/download/repro-v4.0.0/figure-gallery-repro-v4-public.zip) · [下载离线提示词册](https://github.com/Viyao691/figure-gallery-skill/releases/download/repro-v4.0.0/prompt-book.html)**
+
+第四版收录 **516 份绘图源码和 1,032 份中文提示词**。可从 [N31 双层箱线图](repro/files/N31/) 或 [M07945 水位差与流量](repro/files/M07945/) 开始，也可查阅[逐图索引](repro/INDEX.md)。452 份期刊脚本自行生成演示输入。64 份美赛脚本中，55 份用自备赛题附件计算，2 份需自行提供图面读数，7 份生成模拟数据。网页继续提供第三版的图例检索和单图下载。
+
 **[下载网页版 ZIP](https://github.com/Viyao691/figure-gallery-skill/releases/download/web-v3.0.0/figure-gallery-web-v3.zip)** · [网页源码与构建](web/) · [部署说明](web/deploy/README.md) · [安装本地 Skill](#安装-skill)
 
 ![绘图例馆网页，展示传球网络、全球分布图和山脊图](docs/web-gallery.png)

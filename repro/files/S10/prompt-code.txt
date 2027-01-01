@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S10 矩阵与多面板 · 城市树木排放的来源与日周期」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《城市树木排放的来源与日周期》。Science Advances · He Xianjun 等 · Fig. 1。
+扇区间引线连接来源细分。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+四个饼图以构成量定角度，小项引至外圈，颜色键与日内曲线分区。分项名、引线和面板之间的空隙做了缩减。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+上排两张饼加一张日曲线，下排两张来源饼和一个共用图例。各个扇区标百分数，给微小分量外置引线，日曲线横轴保持本地小时。
+右侧折线复用类别颜色。
+原图像素 1600 × 1039，宽高比约 1.540。示例画布 11.16 × 7.48 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔3.4%、56%、25.7%、35.9%〕  draw_sliceCallouts，第 270 行。Components of flux。图元用 #ED861A 填充、#8C778F 填充、#7C8FB4 填充、#FD8583 填充。
+面板 b 〔38.2%、56%、25.4%、35.9%〕  draw_sliceCallouts，第 270 行。Components of response。图元用 #8C778F 填充、#B3BDBC 填充、#7C8FB4 填充、#FD8583 填充。
+面板 c 〔77.9%、58.9%、19.6%、28.2%〕  draw_dailyParts，第 308 行。Diurnal patterns。横轴 Hour of day -0.504 → 24.504，刻度 0、4、8 … 24，9.51 pt。纵轴 Flux (a.u.) -1.9046 → 33.43，刻度 0、8、16 … 32，9.51 pt。图元用 #FD8583 实线 1.6 pt、#225C8B 实线 1.6 pt、#E4AB36 实线 1.6 pt、#5DC4C5 实线 1.2 pt。
+面板 d 〔2.8%、4.6%、26.9%、35.1%〕  draw_sourcePie，第 295 行。Sources of flux。图元用 #00A285 填充、#E84932 填充、#49BADA 填充、#855995 填充。
+面板 e 〔37.3%、4.6%、27.3%、35.1%〕  draw_sourcePie，第 295 行。Sources of response。图元用 #00A285 填充、#E84932 填充、#49BADA 填充、#855995 填充。
+面板 f 〔73.3%、9.3%、24.6%、22.5%〕  draw_sourceKey，第 302 行。图元用 #181B1E 描边 0.62 pt。
+
+字体和颜色
+测得的常用字号为 Arial 9.51 pt、Arial 7.68 pt、Arial 8.84 pt。基础轴线 0.73 pt。首个图例排 3 列，位置〔81.22%、88.49%、12.96%、4.04%〕，文字 8.57 pt，示例项 A、B、C、D、E。脚本图层中可见 #ED861A、#8C778F、#7C8FB4、#FD8583、#799C77、#B3BDBC、#225C8B、#161611。基础色板 #00a285 #e84932 #855995 #49bada #799c77 #fd8583 #7c8fb4 #8c778f #225c8b #ed861a #b3bdbc #161611。局部固定色以绘图函数为准。
+
+替换输入
+S10.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  labels（9 项），values（9 项），title=Components of flux，order（9 项），angle=93。
+b  labels（9 项），values（9 项），title=Components of response，order（9 项），angle=-90。
+c  x（25 项），series（5 组，首组含 y、label），xlabel=Hour of day，ylabel=Flux (a.u.)，heading=Diurnal patterns。
+d  title=Sources of flux，values（4 项），order（4 项）。
+e  title=Sources of response，values（4 项），order（4 项）。
+f  keys（4 项）。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。来源色和化合物色分开，细扇引出。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S10.py --write-example data.json
+python S10.py --data data.json --out figures --format svg pdf png --dpi 300

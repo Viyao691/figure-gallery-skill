@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N93 材料与工艺 · 多材料器件的分层结构与变形证据」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《多材料器件的分层结构与变形证据》。Nature Communications · Zhang, Lin 等 · Fig. 2。
+上方分解器件层次，下方配对样件、形变和模拟场。
+只移植构图和统计表达。从材料构成推进到功能验证。
+
+先确定统计和图层
+两套分层结构、六臂示意、响应曲线和十个影像位。彩色变形只示范版式，未做力学求解，正式不能将色阶解释为仿真结果。
+按阶段锁定图层、观察方向和标号，再核对截面与放大图的对应关系。比例尺和图像来源单列，概念图与实际观测保持可辨识。
+
+布置画面
+第一排把层间留白和轮毂结构画清，第二排对照小构件。后两排把弯曲响应曲线放在每行左端，后接同角度形变帧和轮廓图。
+相同部件复用同色，实物小图沿网格对齐。
+原图像素 2050 × 2293，宽高比约 0.894。示例画布 10.383 × 11.885 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.2%、79%、98.1%、20.3%〕  draw_layerRobots，第 351 行。图元用 #181B1E 描边 0.48 pt、#181B1E 填充、#181B1E 描边 0.47 pt、#A6583D 实线 0.69 pt。
+面板 b 〔0.6%、56.6%、98.6%、21.9%〕  draw_devicePhotos，第 387 行。图元用 #73668A 实线 0.39 pt、#73668A 描边 0.72 pt、#B67615 填充、#B67615 描边 0.45 pt。
+面板 c 〔0.7%、4.7%、98.6%、50.4%〕  draw_bendResponse，第 404 行，含 1 个附属轴。图元用 #B67615 填充、#B67615 描边 0.45 pt、#BB7F25 填充、#BB7F25 描边 0.45 pt。
+
+附属轴定位摘录
+N93-c-axis1-detail1 〔6.59%、26.66%、14.63%、11.95%〕。横轴 Temperature (°C) -5 → 105，刻度 0、40、80，5.84 pt。纵轴 Angle (°) -9.9309 → 120.44，刻度 0、50、100，5.84 pt。图元用 #929AA0 实线 1.2 pt、#447EA7 实线 1.2 pt、#E8B347 实线 1.2 pt。
+
+字体和颜色
+测得的常用字号为 Arial 5.84 pt、Arial 6.74 pt、Arial 7.98 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#A6583D、#A48D91、#557386、#AD943E、#B0B3B3、#DD3552、#303D74。基础色板 #0002FD #DBF3FB #5A6579 #984807。局部固定色以绘图函数为准。
+
+替换输入
+N93.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  materials（2 × 4 数组），headings（3 项），labels（4 项），angle=14。
+b  assets（3 组，首组含 role、image、source、required、fit），tags（3 项）。
+c  assets（7 组，首组含 role、image、source、required、fit），angles（6 项），x（73 项），curve（3 × 73 数组），xlabel=Temperature (°C)，ylabel=Angle (°)，tones（3 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+b.assets[0] Array 必填 contain、b.assets[1] Patterned film 必填 contain、b.assets[2] Folded device 必填 contain、c.assets[0] Top I 必填 cover、c.assets[1] Top II 必填 cover、c.assets[2] Top III 必填 cover、c.assets[3] Top IV 必填 cover、c.assets[4] Side I 必填 cover、c.assets[5] Side II 必填 cover、c.assets[6] Test piece 必填 cover。
+
+必须核对
+渲染与实验照片分开标识，色标须有物理量与单位。同姿态照片与仿真紧邻配对。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N93.py --write-example data.json
+python N93.py --data data.json --out figures --format svg pdf png --dpi 300

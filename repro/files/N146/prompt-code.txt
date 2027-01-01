@@ -1,0 +1,44 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N146 科学插画 · 蜜蜂归巢与机器人导航策略」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《蜜蜂归巢与机器人导航策略》。Nature · Ou, Dequan 等 · Fig. 1。
+真实场景切入。
+只移植构图和统计表达。在说明模型前交代场景和关键变量。
+
+先确定统计和图层
+把示教虫体、归巢路径、学习环、传感器和记忆网络分开，d、e 恢复原位。显微细节和两幅飞行器底片需替换。
+先画对象的整体轮廓与遮挡层次，再接细节窗，最后加图例。手绘替代层要标为示意，比例、方向和专业结构需回到本题素材核对。
+
+布置画面
+左上留一张参照视图，右侧多条细线从同一起点分岔。中间并排放局部环绕和回程路径，底部将仿生运动和计算框图分开。
+沿彩色轨迹串起局部示意。
+原图像素 2161 × 2091，宽高比约 1.033。示例画布 10.09 × 9.79 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.8%、67.4%、28.7%、31%〕  draw_radioTag，第 346 行。图元用 #9C6A2B 填充、#735227 描边 0.35 pt、#A17236 填充、#AD834F 填充。
+面板 b 〔31.7%、67.4%、67.1%、30.9%〕  draw_returnPaths，第 366 行。图元用 #181B1E 填充、#181B1E 描边 0.72 pt、#415B6B 实线 1.4 pt、#415B6B 实线 1.8 pt。
+面板 c 〔1.2%、36.8%、28.7%、28.8%〕  draw_learningLoops，第 385 行。图元用 #D18626 填充、#986524 描边 0.35 pt、#D38C31 填充、#D99B4B 填充。
+面板 d 〔33.1%、35.4%、66.2%、29.5%〕  draw_modelRoute，第 396 行。图元用 #078F79 填充、#078F79 描边 0.94 pt、#459630 填充、#181B1E 描边 0.48 pt。
+面板 e 〔0.6%、3%、98.7%、31.8%〕  draw_droneEvidence，第 411 行。图元用 #181B1E 实线 0.39 pt、#262930 填充、#181B1E 描边 0.38 pt、#EBAE37 填充。
+
+字体和颜色
+测得的常用字号为 Arial 8.01 pt、Arial 7.76 pt、Arial 11.84 pt。基础轴线 0.73 pt。脚本图层中可见 #9C6A2B、#735227、#A17236、#AD834F、#BE9D74、#D4BEA3、#342B1D、#2B261D。基础色板 #4EA72E #465A65 #878667 #2A9D8F。局部固定色以绘图函数为准。
+
+替换输入
+N146.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（1 组，首组含 role、image、source、required、fit）。
+b  legs（4 组，首组含 points、color、name），home（2 项），radius=67。
+c  path（144 × 2 数组），landmarks（3 × 2 数组），title=Learning path。
+d  path（106 × 2 数组），home（2 项），landmarks（3 × 2 数组），title=Visual return，outbound=Global route，inbound=Distance-based return。
+e  assets（2 组，首组含 role、image、source、required、fit），layers（4 项），distance=69，direction=37，labels（6 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Tagged insect 必填 cover、e.assets[0] Sensor carrier 必填 contain、e.assets[1] Side view 必填 contain。
+
+必须核对
+注明非等比例示意，区分实测图与概念图。路径拐角用小箭头，起点圈出。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N146.py --write-example data.json
+python N146.py --data data.json --out figures --format svg pdf png --dpi 300

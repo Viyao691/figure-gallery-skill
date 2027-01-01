@@ -1,0 +1,50 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N375 矩阵与多面板 · 多通道显微图与区域占比定量」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《多通道显微图与区域占比定量》。Nature Aging · Menzel, Lutz 等 · Extended Data Fig. 4。
+e 中段按组分两行、按通道分列，右侧并排合成视野，底部同序排列各通道的面积占比图。
+只移植构图和统计表达。展示材料截面或遥感分割。把同一位置的各通道和叠加结果相邻排放，右侧逐样本展示目标面积占有效区域的比例。
+
+先确定统计和图层
+二十四个影像位、五通道与合并视图、十三张统计小图分别对位。比例值检查范围，示例为色点纹理和合成样本，未复制显著性。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+中段黑底影像以相同视场逐通道排列，合并图列宽稍大。下方按通道同序排面积占比，保留原始点和组色，避免把显示亮度直接当作比例。
+黑底保留通道的红绿青色，白色比例尺贴近边缘。白底统计图另用洋红与灰标组。
+原图像素 1278 × 1231，宽高比约 1.038。示例画布 12.053 × 11.64 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.5%、76.2%、99%、22.9%〕  draw_channelSummary，第 417 行，含 3 个附属轴。图元用 #181B1E 实线 4 pt、#C79978 实线 5.3 pt、#A9B2A4 实线 9.3 pt、#A9B2A4 实线 6.6 pt。
+面板 b 〔0.8%、51%、98.2%、23.5%〕  draw_channelViews，第 431 行，含 2 个附属轴。图元用 #06070D 填充、#E23432 实心标记 0.04–20.1 pt² α0.37、#14DEE4 实心标记 0.06–19.5 pt² α0.45、#14DEE4 实心标记 0.03–10.7 pt² α0.52。
+面板 c 〔0.9%、26.7%、98.1%、22.9%〕  draw_channelSplit，第 442 行。图元用 #06070D 填充、#34BE49 实心标记 0.03–7.76 pt² α0.37、#34BE49 实心标记 0.02–13.5 pt² α0.37、#14DEE4 实心标记 0.02–9.66 pt² α0.37。
+面板 d 〔0.8%、2.3%、98.5%、22.1%〕  draw_channelTotals，第 453 行，含 8 个附属轴。图元用 #06070D 填充、#E23432 实心标记 0.02–9.26 pt² α0.37、#34BE49 实心标记 0.04–10.3 pt² α0.37、#14DEE4 实心标记 0.02–12.9 pt² α0.37。
+
+附属轴定位摘录
+N375-a-axis1-detail1 〔31.08%、79.98%、14.66%、15.83%〕。横轴 -0.638 → 3.638，刻度 A、B、C、D，6.23 pt。纵轴 Share (%) 0 → 114.29，刻度 0、30、60、90，6.23 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 11 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N375-a-axis1-detail2 〔55.2%、79.98%、17.18%、15.83%〕。横轴 -0.638 → 5.638，刻度 A、B、C … F，6.23 pt。纵轴 Share (%) 0 → 99.835，刻度 0、25、50、75，6.23 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 11 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N375-a-axis1-detail3 〔80.9%、79.98%、17.18%、15.83%〕。横轴 -0.638 → 5.638，刻度 A、B、C … F，6.23 pt。纵轴 Share (%) 0 → 114.29，刻度 0、30、60、90，6.23 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 11 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N375-b-axis1-detail1 〔75.39%、53.9%、7.62%、17.22%〕。横轴 -0.638 → 3.638，刻度 A、B、C、D，5.87 pt。纵轴 Share (%) 0 → 86.505，刻度 0、25、50、75，5.87 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 10 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N375-b-axis1-detail2 〔90.47%、53.9%、7.62%、17.22%〕。横轴 -0.638 → 1.638，刻度 A、B，5.87 pt。纵轴 Share (%) 0 → 49.104，刻度 0、15、30、45，5.87 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 10 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N375-d-axis1-detail1 〔35.25%、5.69%、5.76%、14.36%〕。Band 1。横轴 -0.638 → 1.638，刻度 A、B，5.29 pt。纵轴 Share (%) 0 → 79.461，刻度 0、20、40、60，5.29 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 9.4 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+
+字体和颜色
+测得的常用字号为 Arial 5.29 pt、Arial 6.23 pt、Arial 5.87 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#C79978、#A9B2A4、#C9D3C1、#D0DBC8、#CE9C79、#96745D、#D0A180。基础色板 #CF1521 #2CC533 #03BFBA #D60253。局部固定色以绘图函数为准。
+
+替换输入
+N375.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（2 组，首组含 role、image、source、required、fit），titles（2 项），tests（3 组，首组含 names、samples、ylabel、tones、view、error、solid、fade … range）。
+b  assets（4 组，首组含 role、image、source、required、fit），tiles（4 组，首组含 seed、tones、mode），tags（4 项），tests（2 组，首组含 names、samples、ylabel、tones、view、error、solid、fade … range）。
+c  assets（12 组，首组含 role、image、source、required、fit），tiles（12 组，首组含 seed、tones、mode），labels（6 项）。
+d  assets（6 组，首组含 role、image、source、required、fit），tiles（6 组，首组含 seed、tones、mode），tests（8 组，首组含 names、samples、ylabel、tones、view、error、solid、fade … title）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Outline L 必填 contain、a.assets[1] Outline R 必填 contain、b.assets[0] Channel 1 必填 contain、b.assets[1] Channel 2 必填 contain、b.assets[2] Channel 3 必填 contain、b.assets[3] Channel 4 必填 contain、c.assets[0] Block 1 必填 contain、c.assets[1] Block 2 必填 contain、c.assets[2] Block 3 必填 contain、c.assets[3] Block 4 必填 contain、c.assets[4] Block 5 必填 contain、c.assets[5] Block 6 必填 contain、c.assets[6] Block 7 必填 contain、c.assets[7] Block 8 必填 contain、c.assets[8] Block 9 必填 contain、c.assets[9] Block 10 必填 contain、c.assets[10] Block 11 必填 contain、c.assets[11] Block 12 必填 contain、d.assets[0] Region 1 必填 contain、d.assets[1] Region 2 必填 contain、d.assets[2] Region 3 必填 contain、d.assets[3] Region 4 必填 contain、d.assets[4] Region 5 必填 contain、d.assets[5] Region 6 必填 contain。
+
+必须核对
+检查空间配准、裁切范围、像素尺寸和阈值。统计回到原始影像计算，多个视野不能自动算作独立样本。通道名放在图外，保留比例尺和分母，再减少展示通道。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N375.py --write-example data.json
+python N375.py --data data.json --out figures --format svg pdf png --dpi 300

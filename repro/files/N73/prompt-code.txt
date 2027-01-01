@@ -1,0 +1,48 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N73 分布与比较 · 多情景散点与合并样本的主次布局」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《多情景散点与合并样本的主次布局》。Nature Communications · Werner, Alexandra S. 等 · Fig. 4。
+左侧按情景分成六格，右侧大图合并全部样本。
+只移植构图和统计表达。同时读分组特征与总体趋势。
+
+先确定统计和图层
+六格分别计算饼图占比，右侧合并同批点。把饼放在预留高度，点云疏密随输入变化，阈值按题重设。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+左侧六个窄散点窗各在顶部嵌入类别构成饼，右侧合并图跨两行。点的色相在局部和总图重复，同一条边界线必须服从相同的坐标变换。
+小图内圆形面积分区补充类别比例，散点色序统一。
+原图像素 2000 × 1999，宽高比约 1.001。示例画布 8.2 × 8.32 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.9%、55.6%、11.9%、35.1%〕  draw_scenarioCloud，第 270 行，含 1 个附属轴。Random。纵轴 1.5167 → 8.4943，刻度 3.0、4.5、6.0、7.5，6.4 pt。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 4.8 pt² α0.9、#5896CE 实心标记 4.8 pt² α0.9、#94E5D9 实心标记 4.8 pt² α0.9。
+面板 b 〔23.1%、55.6%、11.9%、35.1%〕  draw_scenarioCloud，第 270 行，含 1 个附属轴。Productivity。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 4.8 pt² α0.9、#5896CE 实心标记 4.8 pt² α0.9、#94E5D9 实心标记 4.8 pt² α0.9。
+面板 c 〔38.3%、55.6%、11.9%、35.1%〕  draw_scenarioCloud，第 270 行，含 1 个附属轴。Prices。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 4.8 pt² α0.9、#5896CE 实心标记 4.8 pt² α0.9、#94E5D9 实心标记 4.8 pt² α0.9。
+面板 d 〔7.9%、10.7%、11.9%、35.1%〕  draw_scenarioCloud，第 270 行，含 1 个附属轴。Similarity。横轴 -0.12259 → 2.5745，刻度 0、1、2，6.4 pt。纵轴 Group mean 1.5167 → 8.4943，刻度 3.0、4.5、6.0、7.5，6.4 pt。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 4.8 pt² α0.9、#5896CE 实心标记 4.8 pt² α0.9、#94E5D9 实心标记 4.8 pt² α0.9。
+面板 e 〔23.1%、10.7%、11.9%、35.1%〕  draw_scenarioCloud，第 270 行，含 1 个附属轴。Balance。横轴 -0.12259 → 2.5745，刻度 0、1、2，6.4 pt。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 4.8 pt² α0.9、#5896CE 实心标记 4.8 pt² α0.9、#94E5D9 实心标记 4.8 pt² α0.9。
+面板 f 〔38.3%、10.7%、11.9%、35.1%〕  draw_scenarioCloud，第 270 行，含 1 个附属轴。Distance。横轴 -0.12259 → 2.5745，刻度 0、1、2，6.4 pt。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 4.8 pt² α0.9、#5896CE 实心标记 4.8 pt² α0.9、#94E5D9 实心标记 4.8 pt² α0.9。
+面板 g 〔55.1%、10.7%、42.5%、80%〕  draw_scenarioCloud，第 270 行。横轴 Within-group standard deviation -0.12259 → 2.5745，刻度 0.0、0.6、1.2 … 2.4，6.4 pt。纵轴 1.5167 → 6.7239，刻度 3.0、4.5、6.0，6.4 pt。图元用 #474747 虚线 0.68 pt、#28359D 实心标记 6.7 pt² α0.9、#5896CE 实心标记 6.7 pt² α0.9、#94E5D9 实心标记 6.7 pt² α0.9。
+
+附属轴定位摘录
+N73-a-axis1-detail1 〔10.22%、81.59%、9.4%、9.27%〕。图元用 #28359D 填充、#5896CE 填充、#94E5D9 填充、#DFEB98 填充。
+
+字体和颜色
+测得的常用字号为 Arial 6.4 pt、Arial 7.5 pt、Arial 8.6 pt。基础轴线 0.73 pt。首个图例排 5 列，位置〔40.52%、96.22%、18.95%、2.44%〕，文字 8.6 pt，示例项 Count、0、1、2、3。脚本图层中可见 #474747、#28359D、#5896CE、#94E5D9、#DFEB98。基础色板 #28359d #5896ce #94e5d9 #dfeb98。局部固定色以绘图函数为准。
+
+替换输入
+N73.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（815 项），y（815 项），group（815 项），categories（4 项），xlim（2 项），ylim（2 项），xlabel=，ylabel=，title=Random，key=Count，cut=0.61，aggregate=false。
+b  x（815 项），y（815 项），group（815 项），categories（4 项），xlim（2 项），ylim（2 项），xlabel=，ylabel=，title=Productivity，key=Count，cut=0.61，aggregate=false。
+c  x（815 项），y（815 项），group（815 项），categories（4 项），xlim（2 项），ylim（2 项），xlabel=，ylabel=，title=Prices，key=Count，cut=0.61，aggregate=false。
+d  x（815 项），y（815 项），group（815 项），categories（4 项），xlim（2 项），ylim（2 项），xlabel=，ylabel=Group mean，title=Similarity，key=Count，cut=0.61，aggregate=false。
+e  x（815 项），y（815 项），group（815 项），categories（4 项），xlim（2 项），ylim（2 项），xlabel=，ylabel=，title=Balance，key=Count，cut=0.61，aggregate=false。
+f  x（815 项），y（815 项），group（815 项），categories（4 项），xlim（2 项），ylim（2 项），xlabel=，ylabel=，title=Distance，key=Count，cut=0.61，aggregate=false。
+g  categories（4 项），xlim（2 项），ylim（2 项），xlabel=Within-group standard deviation，ylabel=，title=，key=Count，cut=0.61，aggregate=true，pool（6 项）。
+
+必须核对
+合并前核对样本权重，避免总体趋势掩盖分组差异。每个饼须指明与哪组散点同源。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N73.py --write-example data.json
+python N73.py --data data.json --out figures --format svg pdf png --dpi 300

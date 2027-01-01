@@ -1,0 +1,55 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N271 算法与流程 · 隧道通风与热场剖面」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《隧道通风与热场剖面》。Nature Communications · Fan, Haoyang 等 · Fig. 4。
+截面、局部二维场和三维曲面逐级展开。
+只移植构图和统计表达。把输入、关键模块与实际输出明确对应。
+
+先确定统计和图层
+截面中心与场数据均可换，三套方案按约束重选成本最低格点。热图和曲面共享数据与标记。合成场和截面标注与原文不同。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+首排两个圆形横截面由箭头相接，第二排三幅俯视等值场与第三排三幅响应面按列对应。每列标题条给场景名称，等值线与三维高度取同一个数组。
+可从原图取色点选用 #880000 与 #B37E7E，标注需保证对比度。
+原图像素 2000 × 2017，宽高比约 0.992。示例画布 9.81 × 9.99 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.8%、61.9%、95.3%、34.8%〕  draw_sectionCompare，第 264 行，含 4 个附属轴。图元用 #B87B7D 填充、#98241A 填充、#FDB51A 填充、#871108 填充。
+面板 b 〔8.2%、40.4%、17.9%、15.9%〕  draw_constraintFace，第 306 行，含 1 个附属轴。Output (A) ≥ 1824。横轴 Wind speed (m/s) 0 → 3，刻度 0.0、0.6、1.2 … 3.0，7.46 pt。纵轴 Distance (km) 1 → 8，刻度 1.5、3.0、4.5 … 7.5，7.46 pt。图元用 YlOrBr_r 色标 550 至 2150、from_list 色标 400 至 2200、from_list 色标 1824 至 1824、#EB6970 实心标记 74.8 pt²。
+面板 c 〔40.3%、40.4%、17.9%、15.9%〕  draw_constraintFace，第 306 行，含 1 个附属轴。Output (A) ≥ 2089。横轴 Wind speed (m/s) 0 → 3，刻度 0.0、0.6、1.2 … 3.0，7.46 pt。纵轴 Distance (km) 1 → 8，刻度 1.5、3.0、4.5 … 7.5，7.46 pt。图元用 magma 色标 800 至 2650、from_list 色标 800 至 2800、from_list 色标 2089 至 2089、#FFD364 实心标记 74.8 pt²。
+面板 d 〔72.1%、40.4%、17.9%、15.9%〕  draw_constraintFace，第 306 行，含 1 个附属轴。Output (A) ≥ 3650。横轴 Wind speed (m/s) 0 → 3，刻度 0.0、0.6、1.2 … 3.0，7.46 pt。纵轴 Distance (km) 1 → 8，刻度 1.5、3.0、4.5 … 7.5，7.46 pt。图元用 viridis 色标 2280 至 4320、from_list 色标 2250 至 4500、from_list 色标 3650 至 3650、#AAE43D 实心标记 74.8 pt²。
+面板 e 〔4.4%、14%、23.1%、22.2%〕  draw_costSurface，第 318 行，含 1 个附属轴。图元用 inferno_r 色标 581 至 957.6、#AFF032 实心标记 66 pt²。
+面板 f 〔36.3%、14%、23.2%、22.2%〕  draw_costSurface，第 318 行，含 1 个附属轴。图元用 inferno_r 色标 328.1 至 693.4、#AFF032 实心标记 66 pt²。
+面板 g 〔68.1%、14%、23%、22.2%〕  draw_costSurface，第 318 行，含 1 个附属轴。图元用 inferno_r 色标 241.4 至 595.6、#AFF032 实心标记 66 pt²。
+面板 h 〔1.6%、2.9%、95.7%、9.4%〕  draw_choiceBand，第 328 行。图元用 #F57913 填充、#F14B5A 填充、#59C362 填充。
+
+附属轴定位摘录
+N271-a-axis1-detail1 〔8.04%、72.83%、24.49%、24.05%〕。图元用 #F9C353 填充、#181B1E 描边 0.54 pt、#A86040 填充、#181B1E 描边 0.32 pt。
+N271-a-axis1-detail2-detail1 〔91.6%、73.16%、1.05%、22.22%〕。°C。纵轴 function 21.727 → 93.791，刻度 21.73、33.26、44.79 … 90.91，6.59 pt。图元用 #181B1E 线段 0.36 pt、section 色标 21.73 至 93.79。
+N271-b-axis1-detail1 〔27.25%、40.4%、1.15%、15.9%〕。纵轴 function 550 → 2150，刻度 550、750、950 … 2150，6.58 pt。图元用 #181B1E 线段 0.36 pt、YlOrBr_r 色标 550 至 2150。
+N271-c-axis1-detail1 〔59.35%、40.4%、1.15%、15.9%〕。纵轴 function 800 → 2650，刻度 800、1000、1200 … 2600，6.58 pt。图元用 #181B1E 线段 0.36 pt、magma 色标 800 至 2650。
+N271-d-axis1-detail1 〔91.15%、40.4%、1.15%、15.9%〕。纵轴 function 2280 → 4320，刻度 2280、2520、2760 … 4200，6.58 pt。图元用 #181B1E 线段 0.36 pt、viridis 色标 2280 至 4320。
+N271-e-axis1-detail1 〔27.89%、18.97%、1.15%、12.57%〕。纵轴 580.96 → 957.57，刻度 600、700、800、900，6.66 pt。图元用 #181B1E 线段 0.36 pt、inferno_r 色标 581 至 957.6。
+
+字体和颜色
+测得的常用字号为 Arial 6.82 pt、Arial 7.46 pt、Arial 6.58 pt。基础轴线 0.73 pt。脚本图层中可见 #B87B7D、#98241A、#FDB51A、#871108、#F9C353、#181B1E、#A86040、#523E38。基础色板 #f57913 #f14b5a #59c362 #98241a #b87b7d。局部固定色以绘图函数为准。
+
+替换输入
+N271.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  centres（2 × 2 数组），x（68 项），cases（2 组，首组含 field、summary），heading（2 项），unit=°C。
+b  capacity（31 × 31 数组），cost（31 × 31 数组），x（31 项），y（31 项），minimum=1824，caption=Round assembly，labels（4 项）。
+c  capacity（31 × 31 数组），cost（31 × 31 数组），x（31 项），y（31 项），minimum=2089，caption=Stacked assembly，labels（4 项）。
+d  capacity（31 × 31 数组），cost（31 × 31 数组），x（31 项），y（31 项），minimum=3650，caption=Insulated tunnel，labels（4 项）。
+e  surface_from=b。
+f  surface_from=c。
+g  surface_from=d。
+h  items（3 项），foot=Minimise cost among feasible grid cells.…，rule=Capacity limits and fields are independe…。
+
+必须核对
+模型层、实物层和数据层分别标注，核对连接方向。颜色识别工况，最优点前置。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N271.py --write-example data.json
+python N271.py --data data.json --out figures --format svg pdf png --dpi 300

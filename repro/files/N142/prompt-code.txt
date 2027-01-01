@@ -1,0 +1,48 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N142 矩阵与多面板 · 光学计算任务的性能比较」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《光学计算任务的性能比较》。Nature · Kalinin, Kirill P. 等 · Fig. 4。
+左侧图像样例和右侧网络小图各自对应下方指标。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+上下扫描图配切线、网络、阶梯与比例、收敛带和对数柱，基准时间与比值联动。原扫描及还原效果需外接。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+左栏以黑底输入和重建小图开场，右栏先放稀疏网络再放青色性能线。右下正负条共用零基线，红色复杂度曲线另开坐标轴。
+可从原图取色点选用 #49C5B1 与 #2CA02C，标注需保证对比度。
+原图像素 1716 × 1447，宽高比约 1.186。示例画布 11.879 × 10.203 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.9%、51.6%、43.9%、46.5%〕  draw_scanComparisons，第 256 行。图元用 sample 色标 -0.986 至 0.987、#595959 填充、#1B1B1B 填充、#A5A5A5 填充。
+面板 b 〔48.7%、78.5%、49.9%、19.5%〕  draw_contactNetwork，第 269 行。图元用 #4F9F53 实线 0.66 pt、#BF3838 实线 0.66 pt、#4F9F53 实线 1.2 pt、#BF3838 实线 1.2 pt。
+面板 c 〔53.7%、53.8%、44.8%、21.3%〕  draw_networkScore，第 282 行。横轴 Update steps 0 → 10，刻度 0、2、4 … 10，7.88 pt。纵轴 Matched count 0 → 43.648，刻度 0、10、20 … 40，7.88 pt。图元用 #58BFA8 填充、#469E89 实线 0.78 pt、#666667 虚线 0.79 pt、#E2E3E5 填充 α0.61。
+面板 d 〔7.5%、28.2%、35.1%、14.3%〕  draw_opticalSpeed，第 295 行。横轴 Problem size -4.45 → 115.45，刻度 0、25、50 … 100，7.88 pt。纵轴 Samples 对数 0.64791 → 966.18，刻度 $\mathdefault{10^{0}}$、$\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$，7.88 pt。图元用 #20977B 实线 0.95 pt、#58C9B5 填充面 α0.47、#181B1E 虚线 0.79 pt。
+面板 e 〔7.5%、9.2%、35.1%、13.2%〕  draw_phaseTraces，第 303 行。横轴 Time 0 → 30，刻度 0、6、12 … 30，7.88 pt。纵轴 Output (V) -1.3712 → 1.3208，刻度 −1.2、−0.6、0.0 … 1.2，7.88 pt。图元用 #59C5AC 实线 0.89 pt α0.84、#9DD9CC 填充 α0.33。
+面板 f 〔54.3%、27.6%、43.9%、16.7%〕  draw_relativeTime，第 309 行。纵轴 Time ratio 对数 0.02669 → 139.03，刻度 $\mathdefault{10^{-1}}$、$\mathdefault{10^{0}}$、$\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$，7.88 pt。图元用 #181B1E 描边 0.76 pt、#329937 填充、#CE3229 填充。
+面板 g 〔54.3%、12.1%、43.9%、12.9%〕  draw_rawTimings，第 317 行。横轴 Example -0.45 → 9.45，刻度 T1、T2、T3 … T10，7.88 pt，转角 43°。纵轴 Time (s) 对数 1.4723 → 67920，刻度 $\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$、$\mathdefault{10^{3}}$、$\mathdefault{10^{4}}$，7.88 pt。图元用 #CA3128 虚线 0.92 pt、#CA3128 符号 o 4.3 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.88 pt、Arial 6.26 pt、Arial 11.21 pt。基础轴线 0.73 pt。脚本图层中可见 #595959、#1B1B1B、#A5A5A5、#CECECE、#999999、#F1F1F1、#898989、#757575。基础色板 #49C5B1 #2CA02C #DBF3EF #D62728。局部固定色以绘图函数为准。
+
+替换输入
+N142.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（4 组，首组含 role、image、source、required、fit），profiles（3 × 41 数组），labels（4 项），seed=23190。
+b  points（42 × 2 数组），edges（72 × 2 数组），group（42 项），labels（4 项）。
+c  x（287 项），y（287 项），rates（10 项），xlabel=Update steps，ylabel=Matched count。
+d  families（2 组，首组含 x、y），xlabel=Problem size，ylabel=Samples。
+e  x（75 项），y（11 × 75 数组），xlabel=Time，ylabel=Output (V)。
+f  time（10 项），other（10 项），labels（10 项），ylabel=Time ratio。
+g  timing_source=f，xlabel=Example，ylabel=Time (s)。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Target 必填 contain、a.assets[1] Rate I 必填 contain、a.assets[2] Rate II 必填 contain、a.assets[3] Rate III 必填 contain。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。保留原始对比度，分开量纲。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N142.py --write-example data.json
+python N142.py --data data.json --out figures --format svg pdf png --dpi 300

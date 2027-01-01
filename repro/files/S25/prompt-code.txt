@@ -1,0 +1,45 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S25 算法与流程 · 多源影像数据分析路线」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《多源影像数据分析路线》。Science Advances · Barrantes-Cepas Mar 等 · Fig. 1。
+左侧三组样本输入。
+只移植构图和统计表达。按数据依赖排列步骤，使读者能追溯结果。
+
+先确定统计和图层
+样本、九处图示、各层矩阵和四组拟合分别绘制。解剖轮廓仅示意，可换本地影像，正式科研需真实素材。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+三行不同颜色的队列从左往右穿过各自的预处理图，中间结果用小矩阵展示，右边同位置放统计关系。保持同一行样本单位和颜色一致。
+中间展示处理层，右侧分支列输出。
+原图像素 1600 × 980，宽高比约 1.633。示例画布 13.911 × 8.888 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.2%、4.9%、11.7%、89.4%〕  draw_cohorts，第 386 行。图元用 #181B1E 填充、#181B1E 描边 0.99 pt、#873388 实线 3.1 pt、#873388 实线 2.4 pt。
+面板 b 〔14.1%、4.9%、51.4%、89.4%〕  draw_brainInputs，第 416 行。图元用 #737475 实线 0.64 pt、#8D2F24 实线 0.64 pt、#4E4678 实线 0.64 pt、#446981 实线 0.64 pt。
+面板 c 〔67.5%、4.9%、32%、89.4%〕  draw_cohortStats，第 440 行，含 4 个附属轴。直接标注 Statistical analyses、Disconnection … Feature association，12.084 pt。
+
+附属轴定位摘录
+S25-c-axis1-detail1 〔70.04%、71.92%、9.1%、11.95%〕。横轴 x 0.080865 → 1.0211。纵轴 y 0.065294 → 1.1801。图元用 #8E898B 实线 0.67 pt、#822E94 实心标记 8.42 pt²。
+S25-c-axis1-detail3 〔70.04%、31.26%、9.1%、11.95%〕。横轴 x -0.025837 → 0.74417。纵轴 y -0.20224 → 1.0155。图元用 #8E898B 实线 0.67 pt、#822E94 实心标记 8.42 pt²。
+S25-c-axis1-detail4 〔70.04%、10.94%、9.1%、11.95%〕。横轴 x 0.0025712 → 1.0469。纵轴 y -0.0035178 → 0.99641。图元用 #8E898B 实线 0.67 pt、#822E94 实心标记 8.42 pt²。
+
+字体和颜色
+测得的常用字号为 Arial 7.5 pt、Arial 8.51 pt、Arial 10.28 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#873388、#904190、#985099、#A15EA1、#AA6EAB、#B27DB3、#BB8BBB。基础色板 #36617C #FDD9C8 #A8B5CA #8A4C7A。局部固定色以绘图函数为准。
+
+替换输入
+S25.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  labels（3 项），counts（3 项），tones（3 项），title=Datasets。
+b  title=Preprocessing，assets（9 组，首组含 role、image、source、required、fit），maps（4 组，子项不等长），labels（11 项），style=diagram，spots（38 × 2 数组）。
+c  title=Statistical analyses，titles（4 项），labels（4 项），groups（4 组，首组含 x、y）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+b.assets[0] View 1 可选 contain、b.assets[1] View 2 可选 contain、b.assets[2] View 3 可选 contain、b.assets[3] View 4 可选 contain、b.assets[4] View 5 可选 contain、b.assets[5] View 6 可选 contain、b.assets[6] View 7 可选 contain、b.assets[7] View 8 可选 contain、b.assets[8] View 9 可选 contain。
+
+必须核对
+区分处理、判断和回传，核对每条箭头的起点。用虚线区分辅助数据，矩阵紧靠来源。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S25.py --write-example data.json
+python S25.py --data data.json --out figures --format svg pdf png --dpi 300

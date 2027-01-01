@@ -1,0 +1,33 @@
+请参照「S27 分组空间图与统计分布的纵向联排」设计一幅可编辑的学术图。Science Advances · Barrantes-Cepas Mar 等 · Fig. 6。
+
+阅读顺序
+顶部组别小提琴图对应中间空间投影和底部组内差异。
+先排两层跨类别的点和分布，再用多视角矩阵解释空间位置，底部两排局部比较窗保持相同分组色。按列核对类别名称及样本数。
+
+构图尺寸
+原图像素 1600 × 2016，宽高比约 0.794。示例画布 12.276 × 15.31 英寸。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。以下位置来自重绘示例，用于搭版。
+面板 a 〔1.4%、81.1%、97.5%、17.5%〕
+面板 b 〔1.4%、61.6%、97.5%、16.9%〕
+面板 c 〔2.4%、26.7%、96.5%、33.6%〕
+面板 d 〔1.1%、2.3%、98%、22.2%〕
+
+视觉层次
+可从原图取色点选用 #771526 与 #F8E8D9，标注需保证对比度。
+参考色为 #771526 #F8E8D9 #4B78A6 #87A7C5。将参考图等分为九格，各区的代表色约为 左上 #4C78A6，上中 #70AF91，右上 #D5B793，左中 #76152A，中心 #74142B，右中 #761330，左下 #6C101C，下中 #6F121C，右下 #70121C。这些颜色只帮助定位，不替代色标数值。
+测得的常用字号为 Arial 5.74 pt、Arial 6.13 pt、Arial 6.74 pt。基础轴线 0.73 pt。
+
+可直接试用的图元参数
+#336095 实线 1.1 pt，#268660 实线 1.1 pt，#BB8942 实线 1.1 pt，#804794 实线 1.1 pt，#9F9FA2 描边 0.61 pt，#181B1E 实线 0.78 pt，#7896B9 填充面 α0.94，#336095 实心标记 2.15 pt² α0.72。
+
+标注位置示例
+S27-a-axis1 的“Individual profiles”用 8.581 pt #181B1E，文字框〔45.73%、97.17%、7.43%、0.65%〕。
+S27-b-axis1 的“Distribution by subset”用 8.581 pt #181B1E，文字框〔44.82%、77.37%、9.23%、0.65%〕。
+S27-c-axis1 的“Component II”用 10.423 pt #181B1E，文字框〔71.97%、57.83%、7.07%、0.9%〕。
+这些边界按示例文字实测。换数后重算文字、锚点和避让距离。
+
+素材位按同号脚本 --write-example 生成的 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+c.assets[0] Region 1 / angle 1 必填 contain、c.assets[1] Region 1 / angle 2 必填 contain、c.assets[2] Region 1 / angle 3 必填 contain、c.assets[3] Region 1 / angle 4 必填 contain、c.assets[4] Region 1 / angle 5 必填 contain、c.assets[5] Region 1 / angle 6 必填 contain、c.assets[6] Region 1 / angle 7 必填 contain、c.assets[7] Region 1 / angle 8 必填 contain、c.assets[8] Region 2 / angle 1 必填 contain、c.assets[9] Region 2 / angle 2 必填 contain、c.assets[10] Region 2 / angle 3 必填 contain、c.assets[11] Region 2 / angle 4 必填 contain、c.assets[12] Region 2 / angle 5 必填 contain、c.assets[13] Region 2 / angle 6 必填 contain、c.assets[14] Region 2 / angle 7 必填 contain、c.assets[15] Region 2 / angle 8 必填 contain、c.assets[16] Region 3 / angle 1 必填 contain、c.assets[17] Region 3 / angle 2 必填 contain、c.assets[18] Region 3 / angle 3 必填 contain、c.assets[19] Region 3 / angle 4 必填 contain、c.assets[20] Region 3 / angle 5 必填 contain、c.assets[21] Region 3 / angle 6 必填 contain、c.assets[22] Region 3 / angle 7 必填 contain、c.assets[23] Region 3 / angle 8 必填 contain、c.assets[24] Region 4 / angle 1 必填 contain、c.assets[25] Region 4 / angle 2 必填 contain、c.assets[26] Region 4 / angle 3 必填 contain、c.assets[27] Region 4 / angle 4 必填 contain、c.assets[28] Region 4 / angle 5 必填 contain、c.assets[29] Region 4 / angle 6 必填 contain、c.assets[30] Region 4 / angle 7 必填 contain、c.assets[31] Region 4 / angle 8 必填 contain。
+
+交图前
+顶栏色签贯通类别，脑图各配尺。各格注明单位，相同对象在不同面板保持同色。
+初始数值及示意对象为独立演示。保留示例标记。图像与专业结构需用有来源的素材，未给出的位置只能标作示意。若没有输入数据，先给线框与待填字段，禁止绘制看似实测的结果。最后按实际论文栏宽检查细线、符号和色条标签是否仍能分辨。

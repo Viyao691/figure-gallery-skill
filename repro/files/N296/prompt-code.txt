@@ -1,0 +1,37 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N296 问题背景图 · 机器人操作任务与物品归位」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《机器人操作任务与物品归位》。Nature Machine Intelligence · Triantafyllidis, Eleftherios 等 · Fig. 1。
+上排全景标目标，下排连续动作拆成关键帧。
+只移植构图和统计表达。用四到六个关键动作说明任务的成功条件。
+
+先确定统计和图层
+概览外接七张分镜，框选目标和姿态可分开编辑。机械臂为矢量示教，实物细节及快门叠影待场景图。
+先交代对象与情境，再用局部框指明待研究的部分。只有已经给出的地理位置、量值和步骤可以落图，背景不能成为额外证据。
+
+布置画面
+上方宽幅灰度全景标出七个目标，下面七帧等高窄切图一一对应。每个目标的强调色跨帧固定，动作痕迹只来自真实连续帧。
+背景去色，待操作对象与目的地同色。
+原图像素 2162 × 1323，宽高比约 1.634。示例画布 10.04 × 6.27 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.5%、3%、99%、96.7%〕  draw_actionFrames，第 259 行。图元用 #D1D0D0 填充、#F2F1F0 填充、#ADACA8 实线 0.2 pt、#ADACA8 描边 0.29 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.25 pt、Arial 6.2 pt。基础轴线 0.73 pt。脚本图层中可见 #D1D0D0、#F2F1F0、#ADACA8、#B5B6B8、#BEBFC0、#C7C8C9、#D0D1D2、#D9D9DA。基础色板 #F1C233 #33B5CC #B9C7D2 #35A90A。局部固定色以绘图函数为准。
+
+替换输入
+N296.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（8 组，首组含 role、image、source、required、fit），targets（7 组，首组含 box、color、label、visible），pose（4 项），prefix=Target，keyframes（7 × 4 数组）。
+
+本例只复刻版位、线条和标注。需要专用原始素材才能表现对象细节。
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Overview 必填 cover、a.assets[1] Switch 必填 cover、a.assets[2] Tray 必填 cover、a.assets[3] Bottle 必填 cover、a.assets[4] Rack 必填 cover、a.assets[5] Latch 必填 cover、a.assets[6] Lid 必填 cover、a.assets[7] Drawer 必填 cover。
+
+必须核对
+让读者能指出研究对象、发生地点或环境，以及要解决的矛盾。无需实测值的示意图应标清示意性质。下排动作帧裁同尺寸，颜色承接。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N296.py --write-example data.json
+python N296.py --data data.json --out figures --format svg pdf png --dpi 300

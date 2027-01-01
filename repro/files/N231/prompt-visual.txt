@@ -1,0 +1,28 @@
+请参照「N231 三角洲沉降强度与局部影像」设计一幅可编辑的学术图。Nature · Ohenhen, L. O. 等 · Fig. 2。
+
+阅读顺序
+中心环形排行以周围同尺寸的暗底局部地图围合。
+十二幅深底局部窗口围成四边框，中间留给多层径向柱。沿外圈建立固定编号，局部区域与径向扇区一一对应，各自色标单列。
+
+构图尺寸
+原图像素 2166 × 2156，宽高比约 1.005。示例画布 10.32 × 10.52 英寸。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。以下位置来自重绘示例，用于搭版。
+面板 a 〔0.6%、2.2%、98.7%、97.4%〕
+
+视觉层次
+可从原图取色点选用 #FFFF99 与 #F9A975，标注需保证对比度。
+参考色为 #FFFF99 #F9A975 #FF3F45 #9D0142。将参考图等分为九格，各区的代表色约为 左上 #F9F3B2，上中 #FBCE94，右上 #FDEEAD，左中 #F9AB77，中心 #FFFF99，右中 #F9AA76，左下 #FBCE93，下中 #FDEEAD，右下 #FCEFAF。这些颜色只帮助定位，不替代色标数值。
+测得的常用字号为 Arial 6.96 pt、Arial 8.14 pt、Arial 7.38 pt。基础轴线 0.73 pt。
+
+可直接试用的图元参数
+#181B1E 描边 0.49 pt，#FFF99A 填充，#8B0B0B 填充，#FFBB51 填充，#F73D3F 填充，coast 色标 -0.218 至 1.378，#303035 填充，#DADADC 描边 0.71 pt。
+
+标注位置示例
+N231-a-axis1 的“b”用 8.141 pt #FFFFFF，文字框〔2.03%、96.5%、0.67%、0.97%〕。
+这些边界按示例文字实测。换数后重算文字、锚点和避让距离。
+
+素材位按同号脚本 --write-example 生成的 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Basin A 必填 contain、a.assets[1] Basin B 必填 contain、a.assets[2] Basin C 必填 contain、a.assets[3] Basin D 必填 contain、a.assets[4] Basin E 必填 contain、a.assets[5] Basin F 必填 contain、a.assets[6] Basin G 必填 contain、a.assets[7] Basin H 必填 contain、a.assets[8] Basin I 必填 contain、a.assets[9] Basin J 必填 contain、a.assets[10] Basin K 必填 contain、a.assets[11] Basin L 必填 contain。
+
+交图前
+外框同边长，中央标签只留短码。固定扇区顺序，说明量值由半径、弧长还是面积表示。
+初始数值及示意对象为独立演示。保留示例标记。图像与专业结构需用有来源的素材，未给出的位置只能标作示意。若没有输入数据，先给线框与待填字段，禁止绘制看似实测的结果。最后按实际论文栏宽检查细线、符号和色条标签是否仍能分辨。

@@ -1,0 +1,16 @@
+# Keep local user data and generated artwork out of version control.
+inputs/
+figures/
+dist/
+*.json
+*.xlsx
+*.tsv
+*.csv
+!catalog.csv
+*.jsonl
+*.zip
+*.png
+*.svg
+*.pdf
+prompt-book.html
+SHA256SUMS.txt

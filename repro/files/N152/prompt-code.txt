@@ -1,0 +1,50 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N152 趋势与验证 · 再生收益的地区差异」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《再生收益的地区差异》。Nature · Wang, Chen 等 · Fig. 3。
+多格散点下方匹配独立色带。
+只移植构图和统计表达。同时展示整体关联和局部偏离。
+
+先确定统计和图层
+两排八格分别按上、下指标着色，底部色带移入画布。当前各带单独取界，跨列比色前先统一范围。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+地区差异用两排四列散点呈现，同一列的情景标签对齐。下沿紧贴各列设置色标，冷暖两端指明对应的第三变量，不能用点密度代替颜色定义。
+突出指标分组。
+原图像素 1785 × 1490，宽高比约 1.198。示例画布 8.1 × 6.75 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔7.9%、64.9%、17.5%、30.9%〕  draw_benefit，第 238 行。横轴 Unit saving 6.6236 → 14.133，刻度 8、10、12、14，6.6 pt。纵轴 Total gain 29.188 → 2446.9，刻度 500、1000、1500、2000，6.6 pt。图元用 effect 色标 139.1 至 2337 α0.94。
+面板 b 〔32.1%、64.9%、17.5%、30.9%〕  draw_benefit，第 238 行。横轴 Unit saving 5.8499 → 14.243，刻度 7.5、10.0、12.5，6.6 pt。纵轴 36.649 → 2395，刻度 500、1000、1500、2000，6.6 pt。图元用 effect 色标 143.8 至 2288 α0.94。
+面板 c 〔56.5%、64.9%、17.5%、30.9%〕  draw_benefit，第 238 行。横轴 Unit saving 6.9414 → 14.322，刻度 8、10、12、14，6.6 pt。纵轴 -9.8656 → 2464.8，刻度 0、500、1000 … 2000，6.6 pt。图元用 effect 色标 102.6 至 2352 α0.94。
+面板 d 〔80.3%、64.9%、17.5%、30.9%〕  draw_benefit，第 238 行。横轴 Unit saving 6.4527 → 14.208，刻度 8、10、12、14，6.6 pt。纵轴 -8.5578 → 2380.4，刻度 0、500、1000 … 2000，6.6 pt。图元用 effect 色标 100 至 2272 α0.94。
+面板 e 〔7.9%、26.1%、17.5%、30.2%〕  draw_benefit，第 238 行，含 2 个附属轴。横轴 Unit saving 6.6461 → 13.951，刻度 8、10、12，6.6 pt。纵轴 Net gain -5.6512 → 168.92，刻度 0、40、80 … 160，6.6 pt。图元用 effect 色标 6.978 至 13.62 α0.94。
+面板 f 〔32.1%、26.1%、17.5%、30.2%〕  draw_benefit，第 238 行，含 2 个附属轴。横轴 Unit saving 6.0776 → 14.25，刻度 7.5、10.0、12.5，6.6 pt。纵轴 -6.8875 → 181.55，刻度 0、40、80 … 160，6.6 pt。图元用 effect 色标 6.449 至 13.88 α0.94。
+面板 g 〔56.5%、26.1%、17.5%、30.2%〕  draw_benefit，第 238 行，含 2 个附属轴。横轴 Unit saving 6.3819 → 14.137，刻度 8、10、12、14，6.6 pt。纵轴 -7.527 → 197.53，刻度 0、50、100、150，6.6 pt。图元用 effect 色标 6.734 至 13.78 α0.94。
+面板 h 〔80.3%、26.1%、17.5%、30.2%〕  draw_benefit，第 238 行，含 2 个附属轴。横轴 Unit saving 6.544 → 14.08，刻度 8、10、12、14，6.6 pt。纵轴 -7.3275 → 199.32，刻度 0、50、100、150，6.6 pt。图元用 effect 色标 6.887 至 13.74 α0.94。
+
+附属轴定位摘录
+N152-e-axis1-detail1 〔8.04%、13.14%、17.17%、2.75%〕。图元用 effect 色标 0 至 1。
+
+字体和颜色
+测得的常用字号为 Arial 6.6 pt、Arial 6.3 pt、Arial 7.4 pt。基础轴线 0.73 pt。基础色板 #f6bd21 #2aa7de #ca0e12 #263880。局部固定色以绘图函数为准。
+
+替换输入
+N152.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Total gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+b  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Total gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+c  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Total gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+d  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Total gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+e  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Net gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+f  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Net gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+g  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Net gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+h  x（168 项），y（168 项），group（168 项），xlabel=Unit saving，ylabel=Net gain，categories（4 项），scales（2 组，首组含 name、bounds），hue（168 项），shade（168 项）。
+
+必须核对
+若展示拟合，交代样本量、拟合范围和区间定义。点色与分类形状分开说明。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N152.py --write-example data.json
+python N152.py --data data.json --out figures --format svg pdf png --dpi 300

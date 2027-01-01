@@ -1,0 +1,37 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S05 趋势与验证 · 天气模型精度与计算成本」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《天气模型精度与计算成本》。Science Advances · Couairon Guillaume 等 · Fig. 1。
+直接标注模型名。
+只移植构图和统计表达。同时展示整体关联和局部偏离。
+
+先确定统计和图层
+对数预算与零基准连用，右侧拆开两个指标。改用短标签并重新避让，原文的长模型名与图内基准说明尚未复原。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+左边大方图展示总比较，右边两个半高窗展开分指标。横向预算用对数刻度，横虚线标基准，点名避开相邻气泡并保留算法色。
+右列拆开近邻方案。
+原图像素 787 × 444，宽高比约 1.773。示例画布 9.22 × 5.31 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔9.2%、17.7%、42.9%、74.5%〕  draw_places，第 458 行。横轴 Training budget 对数 3.8478 → 12480，刻度 $\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$、$\mathdefault{10^{3}}$、$\mathdefault{10^{4}}$，7.7 pt。纵轴 Score gain (%) -18.539 → 21.005，刻度 −16、−8、0 … 16，7.7 pt。图元用 #181B1E 虚线 0.83 pt、#96625B 实心标记 43.7–87.9 pt²。
+面板 b 〔61.7%、65%、36%、28.2%〕  draw_places，第 458 行。横轴 Training budget 对数 3.5562 → 13412，刻度 $\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$、$\mathdefault{10^{3}}$、$\mathdefault{10^{4}}$，7.7 pt。纵轴 Cost gain (%) -3.3943 → 4.5202，刻度 −2、0、2、4，7.7 pt。图元用 #181B1E 虚线 0.83 pt、#96625B 实心标记 37.1–115 pt²。
+面板 c 〔61.7%、16.1%、36%、29.1%〕  draw_places，第 458 行。横轴 Training budget 对数 4.1646 → 14328，刻度 $\mathdefault{10^{1}}$、$\mathdefault{10^{2}}$、$\mathdefault{10^{3}}$、$\mathdefault{10^{4}}$，7.7 pt。纵轴 Skill gain (%) -2.8375 → 4.003，刻度 −1.5、0.0、1.5、3.0，7.7 pt。图元用 #181B1E 虚线 0.83 pt、#96625B 实心标记 31.6–113 pt²。
+
+字体和颜色
+测得的常用字号为 Arial 7.7 pt、Arial 7.6 pt、Arial 8.5 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#96625B。基础色板 #96625b #027120 #30719e #9f6281 #d49e34 #0c8793 #8aaa4a #bb5b41。局部固定色以绘图函数为准。
+
+替换输入
+S05.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  x（7 项），y（7 项），mode=budget，labels（7 项），area（7 项），xlabel=Training budget，ylabel=Score gain (%)。
+b  x（5 项），y（5 项），mode=budget，labels（5 项），area（5 项），xlabel=Training budget，ylabel=Cost gain (%)。
+c  x（5 项），y（5 项），mode=budget，labels（5 项），area（5 项），xlabel=Training budget，ylabel=Skill gain (%)。
+
+必须核对
+若展示拟合，交代样本量、拟合范围和区间定义。重点名加粗贴点，零线虚化。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S05.py --write-example data.json
+python S05.py --data data.json --out figures --format svg pdf png --dpi 300

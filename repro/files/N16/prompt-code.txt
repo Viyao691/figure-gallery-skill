@@ -1,0 +1,50 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N16 趋势与验证 · 阈值筛选与动态响应」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《阈值筛选与动态响应》。Nature · 出版方配图 · Fig. 4。
+左上两个阈值图并列，右侧补实验时间线，中部成排放分布和点柱，底部由响应曲线提取汇总。
+只移植构图和统计表达。把两时点筛选结果排成同尺度对照，选中对象再放时间轨迹与峰值。用单独图例区分筛选色和组别色。
+
+先确定统计和图层
+双阈值散点、同轴峰带、独立点柱、事件线、底部配对分区次序贴近。阈值只给出颜色分区，右上图像需自备。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+首排两幅阈值散点并列，红色只标越过阈值的点。下方按时间对齐两色波形和终点柱，左侧原始轨迹要比右侧单个柱窗宽。
+红蓝配深浅和空实点。横竖虚线界定阈值，短干预名放轴上方，细线连接采样点，重复图共享图例。
+原图像素 2168 × 2397，宽高比约 0.904。示例画布 13.297 × 14.958 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.5%、68.1%、99%、31%〕  draw_thresholdTop，第 582 行，含 4 个附属轴。图元用 #181B1E 描边 0.71 pt、#181B1E 填充、#181B1E 描边 0.82 pt、sample 色标 0 至 1。
+面板 b 〔0.5%、34.7%、98.9%、32%〕  draw_repeatedBands，第 598 行，含 14 个附属轴。图元用 #181B1E 实线 0.68 pt。
+面板 c 〔0.8%、17.7%、98%、15.8%〕  draw_eventOverview，第 615 行，含 6 个附属轴。直接标注 h、i、j，12.224 pt。
+面板 d 〔0.7%、2.4%、49.8%、14.1%〕  draw_cloudLinks，第 627 行，含 3 个附属轴。直接标注 k，12.343 pt。
+
+附属轴定位摘录
+N16-a-axis1-detail1 〔4.4%、72.18%、20.28%、23.62%〕。Profile A。横轴 Change -13.93 → 13.93，刻度 −8、0、8，7.33 pt。纵轴 Score 0 → 5.4385，刻度 0.0、1.5、3.0、4.5，7.33 pt。图元用 #181B1E 虚线 0.78 pt、#181B1E 虚线 0.65 pt、#181B1E 实心标记 3.18 pt²、#EC1730 实心标记 4.72 pt²。
+N16-a-axis1-detail3 〔70.03%、73.19%、12.34%、11.09%〕。横轴 Level 0 → 10，刻度 0、4、8，7.31 pt。纵轴 0 → 4.04，刻度 A、B、C、D，6.84 pt。图元用 #1716ED 实线 0.69 pt、#1716ED 实线 0.46 pt、#928AFB 实线 0.69 pt、#928AFB 实线 0.46 pt。
+N16-a-axis1-detail4 〔88.29%、73.19%、9.82%、11.09%〕。横轴 -0.638 → 3.638，刻度 A、B、C、D，6.87 pt。纵轴 Value 0 → 34.301，刻度 0、15、30，6.87 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N16-b-axis1-detail1 〔2.52%、53.72%、9.45%、9.41%〕。横轴 Level 0 → 10，刻度 0、4、8，6.67 pt。纵轴 0 → 4.04，刻度 A、B、C、D，6.25 pt。图元用 #1716ED 实线 0.69 pt、#1716ED 实线 0.46 pt、#928AFB 实线 0.69 pt、#928AFB 实线 0.46 pt。
+N16-b-axis1-detail8 〔41.7%、37.82%、7.06%、9.52%〕。横轴 -0.638 → 3.638，刻度 A、B、C、D，6.51 pt。纵轴 Value 0 → 20.007，刻度 0、8、16，6.51 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+N16-b-axis1-detail14 〔81.89%、37.71%、14.36%、10.75%〕。横轴 -0.638 → 7.638，刻度 A、B、C … H，6.79 pt。纵轴 Value 0 → 35.251，刻度 0、15、30，6.79 pt。图元用 #181B1E 符号 _ 3.9 pt、#181B1E 符号 _ 12 pt、#181B1E 线段 0.72 pt、#181B1E 描边 0.72 pt。
+
+字体和颜色
+测得的常用字号为 Arial 6.51 pt、Arial 6.67 pt、Arial 7.33 pt。基础轴线 0.73 pt。首个图例排 2 列，位置〔32.43%、30.97%、6.4%、1.35%〕，文字 6.28 pt，示例项 Set A、Set B、Set C、Set D。脚本图层中可见 #181B1E、#1618FF、#F60A14、#EC1730、#DD1421、#1716ED、#928AFB、#EE142D。基础色板 #FB0207 #0000FF #FFCCCC #CCCCFF。局部固定色以绘图函数为准。
+
+替换输入
+N16.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  maps（2 组，首组含 x、y、xcut、ycut、title、xlabel、ylabel、labels），assets（1 组，首组含 role、image、source、required、fit），seed=2672，samples（对象，names、samples、ylabel、tones、view、error、solid … size），band（对象，x、bands、title、xlabel），steps（3 项）。
+b  bands（7 组，首组含 x、bands、title、xlabel），tests（7 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … size），titles（3 项）。
+c  waves（2 组，首组含 series、events、tags、xlabel、ylabel），band（对象，x、bands、title、xlabel），tests（3 组，首组含 names、samples、ylabel、tones、view、error、solid、ticks … size）。
+d  clouds（2 组，首组含 x、y、limits、tag），samples（对象，names、samples、ylabel、tones、view、error、solid … paired）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Optical record 必填 contain。
+
+必须核对
+变换、阈值依据、真实事件时刻及峰值窗口。标签过密时只引出事先定义的重点。红色既用于筛选又用于组别时，需要局部图例切断歧义。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N16.py --write-example data.json
+python N16.py --data data.json --out figures --format svg pdf png --dpi 300

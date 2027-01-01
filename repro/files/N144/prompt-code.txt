@@ -1,0 +1,39 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N144 分布与比较 · 土壤食物网效应量的森林图」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《土壤食物网效应量的森林图》。Nature · Henneron, Ludovic 等 · Fig. 3。
+行标签分色。
+只移植构图和统计表达。对齐多个估计值，比较方向与可信范围。
+
+先确定统计和图层
+重叠效应线按行内错位，左侧阴影标中性区，右侧份额另用横轴。缩印后核对行标题和正负方向，未沿用原文的显著性符号。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+四幅森林图按两行两列对齐类别，左列以竖虚线标零效应，右列展示解释量。圆点压在区间线上方，同色标记对应同一机制，长标签在两列之间只写一次。
+中心估计及区间围绕垂直基准排列。
+原图像素 1780 × 1354，宽高比约 1.315。示例画布 9.2 × 7.35 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔20.1%、54.7%、37.7%、31.5%〕  draw_overlaid，第 252 行。横轴 -0.1975 → 0.22377，刻度 −0.1、0.0、0.1、0.2，7.35 pt。纵轴 Two predictors 11.55 → -0.7，刻度 Growth、Foraging、Harvest … Total，8.2 pt。图元用 #666666 实线 0.58 pt、#40C17E 线段 0.88 pt、#00AC53 实心标记 21 pt²、#E9E9E9 填充。
+面板 b 〔59.7%、54.7%、37.9%、31.5%〕  draw_overlaid，第 252 行。横轴 3.2172 → 72.179，刻度 15、30、45、60，7.35 pt。图元用 #40C17E 线段 0.88 pt、#00AC53 实心标记 21 pt²、#E78048 线段 0.88 pt、#DF550B 实心标记 21 pt²。
+面板 c 〔20.1%、13.2%、37.7%、34.4%〕  draw_overlaid，第 252 行。横轴 Effect estimate -0.18473 → 0.5793，刻度 0.0、0.2、0.4，7.35 pt。纵轴 Five predictors 11.55 → -0.7，刻度 Growth、Foraging、Harvest … Total，8.2 pt。图元用 #666666 实线 0.58 pt、#40C17E 线段 0.88 pt、#00AC53 实心标记 21 pt²、#E78048 线段 0.88 pt。
+面板 d 〔59.7%、13.2%、37.9%、34.4%〕  draw_overlaid，第 252 行。横轴 Variance share (%) 4.8301 → 67.552，刻度 15、30、45、60，7.35 pt。图元用 #40C17E 线段 0.88 pt、#00AC53 实心标记 21 pt²、#E78048 线段 0.88 pt、#DF550B 实心标记 21 pt²。
+
+字体和颜色
+测得的常用字号为 Arial 8.2 pt、Arial 7.35 pt、Arial 7.9 pt。基础轴线 0.73 pt。首个图例排 3 列，位置〔70.92%、87.29%、26.76%、4.85%〕，文字 7.9 pt，示例项 Diversity、Function、Composition、Region、Location。脚本图层中可见 #666666、#40C17E、#00AC53、#E9E9E9、#E78048、#DF550B、#EFCB59、#EABA22。基础色板 #00ac53 #df550b #eaba22 #846ca2 #187c77。局部固定色以绘图函数为准。
+
+替换输入
+N144.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  series（1 组，首组含 name、value、spread），categories（12 项），xlabel=，ylabel=Two predictors，neutral（2 项）。
+b  series（5 组，首组含 name、value、spread），categories（12 项），xlabel=，ylabel=，neutral=None。
+c  series（4 组，首组含 name、value、spread），categories（12 项），xlabel=Effect estimate，ylabel=Five predictors，neutral（2 项）。
+d  series（5 组，首组含 name、value、spread），categories（12 项），xlabel=Variance share (%)，ylabel=，neutral=None。
+
+必须核对
+查看基准是零还是一，说明区间水平。分组名着色，零点参考带置底。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N144.py --write-example data.json
+python N144.py --data data.json --out figures --format svg pdf png --dpi 300

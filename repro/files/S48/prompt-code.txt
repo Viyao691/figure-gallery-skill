@@ -1,0 +1,39 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S48 分布与比较 · 不同就业组的向上流动概率」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《不同就业组的向上流动概率》。Science Advances · Song Xi 等 · Fig. 5。
+两个对照组上排并列。
+只移植构图和统计表达。对齐多个估计值，比较方向与可信范围。
+
+先确定统计和图层
+上方两组统一横域，转移组合按估计排序，下方比例条跟随同一行序。示例用二项 Wilson 区间，替换时同步更新计数和分母。
+先明确每个点、每组和每个分母代表什么。排序时同时移动名称、样本和误差项。分布由有效样本计算，标清区间的统计定义，不能只调轮廓模拟结果。
+
+布置画面
+两个上窗用点与水平区间表示不同就业组的概率，底部大窗给具体转移组合。右侧比例横条严格对齐大窗每一行，概率刻度与构成比例独立。
+下方按条件细分并附样本构成。
+原图像素 800 × 637，宽高比约 1.256。示例画布 8.36 × 6.53 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔11.8%、58%、36.3%、34%〕  draw_ratesCI，第 244 行。Leaving a group。横轴 Probability 0.30817 → 0.4977，刻度 0.32、0.36、0.40 … 0.48，7.9 pt。纵轴 Group 2.53 → -0.53，刻度 Growth、Stable、Decline，7.9 pt。图元用 #D9CAE5 线段 4.8 pt、#641896 实心标记 29 pt²。
+面板 b 〔60.7%、58%、36.1%、34%〕  draw_ratesCI，第 244 行。Entering a group。横轴 Probability 0.30817 → 0.4977，刻度 0.32、0.36、0.40 … 0.48，7.9 pt。纵轴 Group 2.53 → -0.53，刻度 Growth、Stable、Decline，7.9 pt。图元用 #D9CAE5 线段 4.8 pt、#641896 实心标记 29 pt²。
+面板 c 〔20.1%、13.4%、55.5%、32.5%〕  draw_ratesCI，第 244 行。Transitions between groups。横轴 Probability 0.29912 → 0.53455，刻度 0.30、0.35、0.40 … 0.50，7.9 pt。纵轴 Transition 8.53 → -0.53，刻度 Decline → Stable、Decline → Growth、Stable → Growth … Stable → Decline，7.9 pt。图元用 #D9CAE5 线段 4.8 pt、#641896 实心标记 29 pt²。
+面板 d 〔81.5%、13.4%、16.1%、32.5%〕  draw_population，第 267 行。横轴 Share (%) 0 → 21.306，刻度 0、8、16，7.9 pt。图元用 #D5D5D5 填充。
+
+字体和颜色
+测得的常用字号为 Arial 7.9 pt、Arial 7.1 pt、Arial 7.5 pt。基础轴线 0.73 pt。脚本图层中可见 #D9CAE5、#641896、#D5D5D5。基础色板 #d9cae5 #641896。局部固定色以绘图函数为准。
+
+替换输入
+S48.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  categories（3 项），yes（3 项），total（3 项），title=Leaving a group，xlabel=Probability，ylabel=Group，critical=1.96，xlim（2 项）。
+b  categories（3 项），yes（3 项），total（3 项），title=Entering a group，xlabel=Probability，ylabel=Group，critical=1.96，xlim（2 项）。
+c  categories（9 项），yes（9 项），total（9 项），title=Transitions between groups，xlabel=Probability，ylabel=Transition，critical=1.96。
+d  count（9 项），xlabel=Share (%)。
+
+必须核对
+查看基准是零还是一，说明区间水平。分子不超过分母，注明区间算法。上下尺度同向，灰条与路径同行。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S48.py --write-example data.json
+python S48.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,42 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N125 地图与空间 · 多国铁路延误的并列网络地图」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《多国铁路延误的并列网络地图》。PLOS ONE · Mark M. Dekker 等 · Fig. 1。
+四个区域地图横排，细线显示铁路骨架。
+只移植构图和统计表达。识别不同地区的故障聚集模式。
+
+先确定统计和图层
+四国铁路使用公开折线和国界，细线先画，延误高值后画，共用底部色尺。示例省略地形纹理。
+先定地理边界、投影和坐标方向，再加栅格或分区，再标观测点和连线。核对色尺的分级端点、越界值与缺测掩膜。若只有轮廓示例，不能把轮廓当作正式地理底图。
+
+布置画面
+四幅地区铁路图同高排列，国界弱化，延误从浅黄经洋红到近黑。下方共用以分钟为单位的横色尺，底图缩放不能改变线宽含义。
+共享色标放在整排下方，深色延误区从底图中凸显。
+原图像素 2050 × 693，宽高比约 2.958。示例画布 11.19 × 3.32 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.8%、21.9%、21.8%、72.3%〕  draw_rail，第 378 行。横轴 ITA 6.34 → 19.04。图元用 #FAF9F1 填充面、#FCFDBF 线段 0.82 pt。
+面板 b 〔25.7%、21.9%、21.8%、72.3%〕  draw_rail，第 378 行，含 1 个附属轴。横轴 DEU 5.65 → 15.34。图元用 #FAF9F1 填充面、#FCFDBF 线段 0.82 pt。
+面板 c 〔49.7%、21.9%、21.8%、72.3%〕  draw_rail，第 378 行。横轴 NLD 3 → 7.4。图元用 #FAF9F1 填充面、#FCFDBF 线段 0.82 pt。
+面板 d 〔73.3%、21.9%、24.8%、72.3%〕  draw_rail，第 378 行。横轴 CHE 5.761 → 10.657。图元用 #FAF9F1 填充面、#FCFDBF 线段 0.82 pt。
+
+附属轴定位摘录
+N125-b-axis1-detail1 〔21.56%、8.6%、57.55%、3.18%〕。横轴 Delay (min) 0 → 60，刻度 0、10、20 … 60，7.41 pt。图元用 #181B1E 线段 0.36 pt、magma_r 色标 0 至 60。
+
+字体和颜色
+测得的常用字号为 Arial 7.41 pt、Arial 8.16 pt、Arial 10 pt。基础轴线 0.73 pt。脚本图层中可见 #FAF9F1、#FCFDBF、#181B1E。基础色板 #FDD797 #D8E9F3 #FD9769 #D94769。局部固定色以绘图函数为准。
+
+替换输入
+N125.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  routes（218 组，子项不等长），stage（4 项），borders（对象，FRA、DEU、AUT、ITA、CHE、LIE、HRV、SVN），zone=ITA，delay（218 项），maximum=60，name=ITA，units=Delay (min)。
+b  routes（1371 组，子项不等长），stage（4 项），borders（对象，FRA、CZE、DEU、LUX、BEL、DNK、POL … LIE），zone=DEU，delay（1371 项），maximum=60，name=DEU，units=Delay (min)。
+c  routes（68 组，子项不等长），stage（4 项），borders（对象，FRA、DEU、BEL、NLD），zone=NLD，delay（68 项），maximum=60，name=NLD，units=Delay (min)。
+d  routes（91 组，子项不等长），stage（4 项），borders（对象，FRA、DEU、AUT、ITA、CHE、LIE），zone=CHE，delay（91 项），maximum=60，name=CHE，units=Delay (min)。
+
+必须核对
+不同地理尺度下不按墨迹总面积比较严重程度。共用横尺，边界弱于数据线。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N125.py --write-example data.json
+python N125.py --data data.json --out figures --format svg pdf png --dpi 300

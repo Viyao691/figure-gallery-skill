@@ -1,0 +1,49 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S57 矩阵与多面板 · 信息暴露与意见分布对读」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《信息暴露与意见分布对读》。Science Advances · Amini Arash 等 · Fig. 5。
+折线引出四种情况。
+只移植构图和统计表达。用一幅图连接主要结论和验证证据。
+
+先确定统计和图层
+策略线与四种情况并列，边际直方图与联合散点共用一组 x，星号按左右侧样本重新求均值。点云密度和零附近形状与原文有差异。
+给行、列和条件建立固定索引。共享类别的图窗使用同一顺序，若色轴范围不同则分别给尺。对角线、缺测、零值和不适用项分开处理。
+
+布置画面
+左侧策略折线在相同意见区间内分段切换，右侧四种信息环境各用一列。上沿直方图与下方点云共享横坐标，红蓝点的身份跨情景不变。
+各色分布与下方联合密度图对应。
+原图像素 780 × 297，宽高比约 2.626。示例画布 12.87 × 5.15 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔8.1%、18.3%、27.6%、66.1%〕  draw_strategyLegend，第 346 行。横轴 Opinion (x) -1.134 → 1.134，刻度 −1、0、1，9.12 pt。纵轴 Credibility (c) -0.145 → 1.153，刻度 0、1，9.12 pt。图元用 #C6C6C6 虚线 0.99 pt、#75D6ED 实线 5.3 pt α0.99、#FFCD42 实线 5.3 pt α0.99、#FD55AA 实线 5.3 pt α0.99。
+面板 b 〔41.4%、17.4%、11.9%、64.2%〕  draw_policyExposure，第 359 行，含 2 个附属轴。直接标注 Right · Factual、Left · Baseline，8.95 pt。
+面板 c 〔56.3%、17.4%、11.9%、64.2%〕  draw_policyExposure，第 359 行，含 2 个附属轴。直接标注 Right · Equilibrium、Left · Baseline，8.95 pt。
+面板 d 〔71.3%、17.4%、11.9%、64.2%〕  draw_policyExposure，第 359 行，含 2 个附属轴。直接标注 Right · Mixed、Left · Baseline，8.95 pt。
+面板 e 〔85.8%、17.4%、11.9%、64.2%〕  draw_policyExposure，第 359 行，含 2 个附属轴。直接标注 Right · Alternative、Left · Baseline，8.95 pt。
+
+附属轴定位摘录
+S57-b-axis1-detail1 〔41.4%、18.88%、11.9%、33.38%〕。横轴 x -1.18 → 1.18，刻度 −1、0、1，8.55 pt。纵轴 0 → 1.659，刻度 0.0、0.5、1.0、1.5，8.55 pt。图元用 seismic 色标 -1 至 1 α0.17、#3BDCE2 实心标记 56 pt²、#8D0B09 实心标记 56 pt²。
+S57-b-axis1-detail2 〔41.4%、55.98%、11.9%、24.27%〕。图元用 #BBEBF6 填充、#75D6ED 描边 0.81 pt。
+S57-c-axis1-detail1 〔56.3%、18.88%、11.9%、33.38%〕。横轴 x -1.18 → 1.18，刻度 −1、0、1，8.55 pt。图元用 seismic 色标 -1 至 1 α0.17、#3BDCE2 实心标记 56 pt²、#8D0B09 实心标记 56 pt²。
+S57-c-axis1-detail2 〔56.3%、55.98%、11.9%、24.27%〕。图元用 #FFE6A2 填充、#FFCD42 描边 0.81 pt。
+S57-d-axis1-detail2 〔71.3%、55.98%、11.9%、24.27%〕。图元用 #FEACD5 填充、#FD55AA 描边 0.81 pt。
+S57-e-axis1-detail1 〔85.8%、18.88%、11.9%、33.38%〕。横轴 x -1.18 → 1.18，刻度 −1、0、1，8.55 pt。纵轴 Exposure 0 → 1.659。图元用 seismic 色标 -1 至 1 α0.17、#3BDCE2 实心标记 56 pt²、#8D0B09 实心标记 56 pt²。
+
+字体和颜色
+测得的常用字号为 Arial 8.55 pt、Arial 8.95 pt、Arial 9.12 pt。基础轴线 0.73 pt。脚本图层中可见 #C6C6C6、#75D6ED、#FFCD42、#FD55AA、#418985、#3BDCE2、#8D0B09、#BBEBF6。基础色板 #75d6ed #ffcd42 #fd55aa #418985。局部固定色以绘图函数为准。
+
+替换输入
+S57.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  left（4 × 2 数组），right（4 × 2 数组），names（2 项），xlabel=Opinion (x)，ylabel=Credibility (c)。
+b  x（6530 项），y（6530 项），head（2 项），xlabel=x，ylabel=Exposure。
+c  x（6530 项），y（6530 项），head（2 项），xlabel=x，ylabel=Exposure。
+d  x（6530 项），y（6530 项），head（2 项），xlabel=x，ylabel=Exposure。
+e  x（6530 项），y（6530 项），head（2 项），xlabel=x，ylabel=Exposure。
+
+必须核对
+各格注明单位，相同对象在不同面板保持同色。同列两图共享意见横轴。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S57.py --write-example data.json
+python S57.py --data data.json --out figures --format svg pdf png --dpi 300

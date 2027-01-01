@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S28 地图与空间 · 热浪与污染重叠的空间变化」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《热浪与污染重叠的空间变化》。Science Advances · Wu Yao 等 · Fig. 1。
+两行两列区分重叠率与趋势。
+只移植构图和统计表达。先标出热点，再用同一范围的对照图解释变化。
+
+先确定统计和图层
+两列分别展示空间分布和差异。使用不同色带时，按各自色尺读值并标明单位。
+先定地理边界、投影和坐标方向，再加栅格或分区，再标观测点和连线。核对色尺的分级端点、越界值与缺测掩膜。若只有轮廓示例，不能把轮廓当作正式地理底图。
+
+布置画面
+四窗全球图上排为两种条件比例，下排是对应的时间趋势。各列标题写明以人天数还是事件天数为分母，趋势色尺在零值两侧均匀展开。
+顺序色与发散色各司其职。
+原图像素 1600 × 1105，宽高比约 1.448。示例画布 6.9 × 4.765 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔4.49%、57.76%、43.91%、37.83%〕  plot_world，第 452 行，含 1 个附属轴。图元用 #B9C1C3 实线 0.28 pt α0.69、#BBC3C5 实线 0.39 pt α0.65、#EBEDED 填充面、YlOrRd 色标 -1 至 1。
+面板 b 〔54.49%、57.76%、43.91%、37.83%〕  plot_world，第 452 行，含 1 个附属轴。
+面板 c 〔4.49%、11.96%、43.91%、33.63%〕  plot_world，第 452 行，含 1 个附属轴。图元用 #B9C1C3 实线 0.28 pt α0.69、#BBC3C5 实线 0.39 pt α0.65、#EBEDED 填充面、RdBu_r 色标 -1 至 1。
+面板 d 〔54.49%、11.96%、43.91%、33.63%〕  plot_world，第 452 行，含 1 个附属轴。
+
+附属轴定位摘录
+S28-a-axis1-detail1 〔13.68%、59.27%、25.55%、1.27%〕。横轴 function -1 → 1，刻度 −1.0、−0.5、0.0 … 1.0，5.4 pt。图元用 #1C2024 线段 0.37 pt、YlOrRd 色标 -1 至 1、#FFFFCC 填充、#800026 填充。
+S28-c-axis1-detail1 〔13.68%、11.37%、25.55%、1.27%〕。横轴 function -1 → 1，刻度 −1.0、−0.5、0.0 … 1.0，5.4 pt。图元用 #1C2024 线段 0.37 pt、RdBu_r 色标 -1 至 1、#053061 填充、#67001F 填充。
+
+字体和颜色
+测得的常用字号为 Arial 5.4 pt、Arial 9 pt、Arial 6.5 pt。基础轴线 0.74 pt。脚本图层中可见 #B9C1C3、#BBC3C5、#EBEDED、#757B7C、#CECECE、#1C2024、#FFFFCC、#800026。基础色板 #FCD978 #E82925 #F88A44 #C9DBEA。局部固定色以绘图函数为准。
+
+替换输入
+S28.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  vmin=-1，vmax=1，colorbar=true，lon（101 项），lat（51 项），values（51 × 101 数组），map_style（对象，rounded、global_field、sea、land、edge、palette）。
+b  vmin=-1，vmax=1，colorbar=true，lon（101 项），lat（51 项），values（51 × 101 数组），map_style（对象，rounded、global_field、sea、land、edge、palette）。
+c  vmin=-1，vmax=1，colorbar=true，lon（101 项），lat（51 项），values（51 × 101 数组），map_style（对象，rounded、global_field、sea、land、edge、palette）。
+d  vmin=-1，vmax=1，colorbar=true，lon（101 项），lat（51 项），values（51 × 101 数组），map_style（对象，rounded、global_field、sea、land、edge、palette）。
+
+必须核对
+投影与分级边界要可比，缺测地区单独标识。比例由浅到深，趋势零点白。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S28.py --write-example data.json
+python S28.py --data data.json --out figures --format svg pdf png --dpi 300

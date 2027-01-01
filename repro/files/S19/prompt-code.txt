@@ -1,0 +1,38 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S19 地图与空间 · 温度预测的逐日地图与误差序列」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《温度预测的逐日地图与误差序列》。Science Advances · Zhong Xiaohui 等 · Fig. 5。
+主图和情景地图共享范围。
+只移植构图和统计表达。先标出热点，再用同一范围的对照图解释变化。
+
+先确定统计和图层
+七格同范围温度与离散度，底部以单独的观测时序和成员时序算误差。选中成员按网格均方根误差确定。
+先定地理边界、投影和坐标方向，再加栅格或分区，再标观测点和连线。核对色尺的分级端点、越界值与缺测掩膜。若只有轮廓示例，不能把轮廓当作正式地理底图。
+
+布置画面
+上面两排暖色天气图用同一经纬范围和温度色阶，参照实况可跨行放在最左端。底部红蓝两个误差窗用浅细线保留成员，粗线强调集合均值。
+下排分色展示随时间的差值。
+原图像素 787 × 566，宽高比约 1.390。示例画布 9.62 × 7.04 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔5.2%、9.5%、91.8%、83.5%〕  draw_ensembleMaps，第 461 行，含 11 个附属轴。直接标注 Comparison of ensemble forecasts and reg…，9.65 pt。
+
+附属轴定位摘录
+S19-a-axis1-detail1 〔5.2%、69.79%、19.37%、20.96%〕。Reference。图元用 warm 色标 18 至 41、from_list 色标 32 至 36、#FCFCFC 填充、#DEDEDE 填充。
+S19-a-axis1-detail6 〔28.24%、43.65%、19.37%、20.96%〕。Set 2 · Closest member。图元用 warm 色标 18 至 41、from_list 色标 32 至 36、#FCFCFC 填充、#DEDEDE 填充。
+S19-a-axis1-detail11 〔74.33%、37.97%、19.37%、1%〕。横轴 0 → 3，刻度 0、1、2、3，6.33 pt。图元用 #181B1E 线段 0.36 pt、warm 色标 0 至 3。
+
+字体和颜色
+测得的常用字号为 Arial 6.38 pt、Arial 7.5 pt、Arial 5.91 pt。基础轴线 0.73 pt。脚本图层中可见 #FCFCFC、#DEDEDE、#181B1E、#E42C30、#3B3BE8。基础色板 #F8D555 #EB5928 #D7D7FB #FDB7B9。局部固定色以绘图函数为准。
+
+替换输入
+S19.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  lon（59 项），lat（47 项），reference（47 × 59 数组），models（2 组，首组含 name、samples、observations、series），x（73 项），limits（2 项），spread（2 项），title=Comparison of ensemble forecasts and reg…，xlabel=Lead time (h)，unit=°C。
+
+必须核对
+投影与分级边界要可比，缺测地区单独标识。集合均线加粗，离散度独立尺度。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S19.py --write-example data.json
+python S19.py --data data.json --out figures --format svg pdf png --dpi 300

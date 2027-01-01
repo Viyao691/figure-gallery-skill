@@ -1,0 +1,43 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N153 趋势与验证 · 光伏收益与离散度的阈值比较」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《光伏收益与离散度的阈值比较》。Nature · Wang, Chen 等 · Fig. 4。
+四个散点面板重复正交虚线。
+只移植构图和统计表达。同时展示整体关联和局部偏离。
+
+先确定统计和图层
+六幅共域，点形区分情景、颜色区分组。交叉线按输入给出多组或单组阈值，行列关系按本题改。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+六个正方形窗统一均值和离散度的归一化规则。上排空心、下排实心，点形标策略，参照值由同色水平和竖直细线交叉定位。
+便于比较象限迁移。
+原图像素 1675 × 1172，宽高比约 1.429。示例画布 8.9 × 6.32 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔8.4%、59%、25.8%、35.5%〕  draw_quadrants，第 246 行。横轴 -0.04 → 1.04，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。纵轴 Response index -0.052 → 1.12，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。图元用 #263880 虚线 1 pt、#DF120D 虚线 1 pt、#FFC100 虚线 1 pt、#39A8DE 虚线 1 pt。
+面板 b 〔39.8%、59%、25.8%、35.5%〕  draw_quadrants，第 246 行。横轴 -0.04 → 1.04，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。纵轴 -0.052 → 1.12，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。图元用 #FFC100 虚线 1 pt、#263880 空心标记 30 pt²、#DF120D 空心标记 30 pt²、#FFC100 空心标记 30 pt²。
+面板 c 〔71.3%、59%、25.8%、35.5%〕  draw_quadrants，第 246 行。横轴 -0.04 → 1.04，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。纵轴 -0.052 → 1.12，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。图元用 #39A8DE 虚线 1 pt、#263880 空心标记 30 pt²、#DF120D 空心标记 30 pt²、#FFC100 空心标记 30 pt²。
+面板 d 〔8.4%、17.8%、25.8%、35.5%〕  draw_quadrants，第 246 行。横轴 Normalized variability -0.04 → 1.04，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。纵轴 Response index -0.052 → 1.12，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。图元用 #263880 虚线 1 pt、#DF120D 虚线 1 pt、#FFC100 虚线 1 pt、#39A8DE 虚线 1 pt。
+面板 e 〔39.8%、17.8%、25.8%、35.5%〕  draw_quadrants，第 246 行。横轴 Normalized variability -0.04 → 1.04，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。纵轴 -0.052 → 1.12，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。图元用 #FFC100 虚线 1 pt、#263880 实心标记 24 pt²、#DF120D 实心标记 24 pt²、#FFC100 实心标记 24 pt²。
+面板 f 〔71.3%、17.8%、25.8%、35.5%〕  draw_quadrants，第 246 行。横轴 Normalized variability -0.04 → 1.04，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。纵轴 -0.052 → 1.12，刻度 0.00、0.25、0.50 … 1.00，7.9 pt。图元用 #39A8DE 虚线 1 pt、#263880 实心标记 24 pt²、#DF120D 实心标记 24 pt²、#FFC100 实心标记 24 pt²。
+
+字体和颜色
+测得的常用字号为 Arial 7.9 pt、Arial 7.8 pt、Arial 10 pt。基础轴线 0.73 pt。首个图例排 4 列，位置〔25.52%、1.1%、54.36%、4.13%〕，文字 7.8 pt，示例项 Low-cost · Local reuse、High-cost · Local reuse、Low-cost · Producer、High-cost · Producer、Low-cost · Trade … High-cost · Regional。脚本图层中可见 #263880、#DF120D、#FFC100、#39A8DE。基础色板 #263880 #df120d #ffc100 #39a8de。局部固定色以绘图函数为准。
+
+替换输入
+N153.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  series（4 组，首组含 x、y、name），cut（2 项），cut_group=1，extras（4 × 3 数组），marker=^，xlabel=，ylabel=Response index，legends（2 项）。
+b  series（4 组，首组含 x、y、name），cut（2 项），cut_group=2，extras（空数组），marker=^，xlabel=，ylabel=，legends（2 项）。
+c  series（4 组，首组含 x、y、name），cut（2 项），cut_group=3，extras（空数组），marker=^，xlabel=，ylabel=，legends（2 项）。
+d  series（4 组，首组含 x、y、name），cut（2 项），cut_group=1，extras（4 × 3 数组），marker=o，xlabel=Normalized variability，ylabel=Response index，legends（2 项）。
+e  series（4 组，首组含 x、y、name），cut（2 项），cut_group=2，extras（空数组），marker=o，xlabel=Normalized variability，ylabel=，legends（2 项）。
+f  series（4 组，首组含 x、y、name），cut（2 项），cut_group=3，extras（空数组），marker=o，xlabel=Normalized variability，ylabel=，legends（2 项）。
+
+必须核对
+若展示拟合，交代样本量、拟合范围和区间定义。弱化辅助线，空心形状辨组。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N153.py --write-example data.json
+python N153.py --data data.json --out figures --format svg pdf png --dpi 300

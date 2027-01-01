@@ -1,0 +1,42 @@
+请用 Python、NumPy 和 Matplotlib 重绘「S74 原理示意图 · 甲虫机器人的抓取与控制」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《甲虫机器人的抓取与控制》。Science Advances · Kim Inho 等 · Fig. 1。
+昆虫、机器部件和人手作为三种尺度参照。
+只移植构图和统计表达。把自然启发、装置和操作逻辑串在同一图版。
+
+先确定统计和图层
+主体装置、手势、四个动作帧和右下控制框可分开编辑。演示夹具和手部为扁平示意，正式需补七幅照片。
+把观察对象、解释性箭头、局部放大和文字分层。只展示已知关系，示意图不按轮廓推算实物尺寸或定量结果。
+
+布置画面
+顶排分开仿生参照、执行器分解图与佩戴动作，底排依次画四种不同运动指令。手势与动作在控制框图中使用同一编号。
+下排重复相同俯视轮廓展示抓取状态。
+原图像素 1600 × 1013，宽高比约 1.579。示例画布 11.48 × 6.446 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔0.6%、35.2%、65.6%、63.3%〕  draw_deviceSketch，第 264 行。图元用 #E6AA45 填充、#A67E39 描边 0.35 pt、#E7AE4E 填充、#EAB865 填充。
+面板 b 〔69.9%、36.9%、29.2%、59.8%〕  draw_deviceGrip，第 283 行。图元用 #E5B696 实线 6.2 pt、#333233 实线 2.6 pt、#E6AA45 填充、#A67E39 描边 0.35 pt。
+面板 c 〔1.2%、2.4%、62.8%、28.5%〕  draw_stepIcons，第 295 行。图元用 #333233 实线 3.2 pt、#E6AA45 填充、#A67E39 描边 0.35 pt、#E7AE4E 填充。
+面板 d 〔67.6%、3.1%、31.3%、27.7%〕  draw_gestureBoard，第 303 行。图元用 #181B1E 描边 0.63 pt、#DCE6F0 填充、#181B1E 填充、#181B1E 描边 0.74 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.32 pt、Arial 8.96 pt、Arial 7.72 pt。基础轴线 0.73 pt。脚本图层中可见 #E6AA45、#A67E39、#E7AE4E、#EAB865、#EFC785、#F4DAAE、#ADACA8、#333233。基础色板 #FDD7B6 #D59B86 #683D03 #966958。局部固定色以绘图函数为准。
+
+替换输入
+S74.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  angles（3 项），headings（5 项），parts（4 项）。
+b  assets（3 组，首组含 role、image、source、required、fit），heading=Gesture modes。
+c  assets（4 组，首组含 role、image、source、required、fit），turns（4 项），labels（4 项）。
+d  labels（7 项）。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+b.assets[0] Grip view 必填 cover、b.assets[1] Open palm 必填 cover、b.assets[2] Closed palm 必填 cover、c.assets[0] Pose A 必填 cover、c.assets[1] Pose B 必填 cover、c.assets[2] Pose C 必填 cover、c.assets[3] Pose D 必填 cover。
+
+必须核对
+标清箭头表示作用、物质流还是信号。区分假设和已验证的关系。硬件沿装配轴展开，动作帧共基线。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python S74.py --write-example data.json
+python S74.py --data data.json --out figures --format svg pdf png --dpi 300

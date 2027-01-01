@@ -1,0 +1,40 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N163 趋势与验证 · 击球瞬间与运动轨迹同步」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《击球瞬间与运动轨迹同步》。Nature · Dürr, Peter 等 · Fig. 4。
+四张连续画面下方以竖带标出关键时段。
+只移植构图和统计表达。把重点轨迹和基准线放在同一时间或参数坐标上。
+
+先确定统计和图层
+四帧和两路速度共用时刻与接触窗，双轨迹和各关节线型可改。人物与球台为矢量示意，正式需四帧本题实拍。
+按实际横轴排序并检查重复观测。数据间断时先确定是否断线。保留拐点，区分中心趋势、单次观测和区间定义。若涉及预测，拟合与验证的分界必须来自输入。
+
+布置画面
+四个动作帧按二乘二排列，保留同一视角与球台基准。下面两排时序窗共用横坐标，以短色带把接触时刻对应到上方帧号。
+可从原图取色点选用 #B68A78 与 #C52A35，标注需保证对比度。
+原图像素 1827 × 1742，宽高比约 1.049。示例画布 8.734 × 8.838 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔6.1%、41.8%、93.2%、57.2%〕  draw_fourRallies，第 369 行。图元用 #AF9289 描边 0.3 pt、#342A27 实线 4.4 pt、#00C398 实线 0.77 pt、#FFA202 实线 0.71 pt。
+面板 b 〔7.9%、25.5%、90.8%、12.8%〕  draw_rallyTrace，第 380 行。横轴 Time (ms) -180 → 900，刻度 −160、−80、0 … 880，7.88 pt。纵轴 Joint speed -1.4711 → 1.4513，刻度 −1、0、1，7.88 pt。图元用 #68686B 实线 0.62 pt、#181B1E 点线 0.78 pt、#EB9B13 实线 0.98 pt、#00A981 实线 0.98 pt。
+面板 c 〔7.9%、8.4%、90.8%、12.8%〕  draw_rallyTrace，第 380 行。横轴 Time (ms) -180 → 900，刻度 −160、−80、0 … 880，7.88 pt。纵轴 Racket speed -2.267 → 2.1704，刻度 −1.5、0.0、1.5，7.88 pt。图元用 #68686B 实线 0.62 pt、#181B1E 点线 0.78 pt、#EB9B13 实线 0.98 pt、#00A981 实线 0.98 pt。
+
+字体和颜色
+测得的常用字号为 Arial 7.88 pt、Arial 6.48 pt、Arial 6.94 pt。基础轴线 0.73 pt。首个图例排 3 列，位置〔61.51%、36.91%、20.65%、1.23%〕，文字 6.94 pt，示例项 Joint 1、Joint 3、Joint 5。脚本图层中可见 #AF9289、#342A27、#00C398、#FFA202、#BC2632、#B88F76、#967B72、#B09089。基础色板 #B68A78 #C52A35 #575877 #E69F00。局部固定色以绘图函数为准。
+
+替换输入
+N163.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  assets（4 组，首组含 role、image、source、required、fit），times（4 项），time_windows（2 项），paths（4 × 2 数组）。
+b  curves（6 组，首组含 x、y、color、name、style），geometry_from=a，events（2 项），xlabel=Time (ms)，ylabel=Joint speed。
+c  curves（6 组，首组含 x、y、color、name、style），geometry_from=a，events（2 项），xlabel=Time (ms)，ylabel=Racket speed。
+
+素材位按 data.json 填写，image 指向同目录或子目录的图片，source 记录来源。contain 完整容纳，cover 等比铺满后裁边。比例尺须先校准。
+a.assets[0] Frame A 必填 cover、a.assets[1] Frame B 必填 cover、a.assets[2] Frame C 必填 cover、a.assets[3] Frame D 必填 cover。
+
+必须核对
+注明横轴间隔与区间含义，避免把不同起点当成同期。帧号对准时间，接触窗窄高亮。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N163.py --write-example data.json
+python N163.py --data data.json --out figures --format svg pdf png --dpi 300

@@ -1,0 +1,36 @@
+请用 Python、NumPy 和 Matplotlib 重绘「N227 算法与流程 · 全球土地系统制图框架」。先运行脚本生成独立示例，按自己的结果表替换数据再画第二次。
+
+参考图《全球土地系统制图框架》。Scientific Data · Gao, Yifan 等 · Fig. 1。
+多块浅色底板按数据来源分区。
+只移植构图和统计表达。把输入、关键模块与实际输出明确对应。
+
+先确定统计和图层
+分区底板、椭圆模型、回路和地图逐件重绘。示例使用国家单元着色，未取得论文的流域分区，形状和颜色归属不代表研究结论。
+先列出输入、操作、输出及反馈关系，再落节点和箭头。并行与串行分别编码。图中每条数据路径都应能在给定流程里找到来源。
+
+布置画面
+左侧在不同底色框内分开地图输入、评价与未来驱动，所有主线汇向中央椭圆模型。右上角放分区底图，右下是独立情景支路，输出回接主线。
+右上直接展示地图结果。
+原图像素 1898 × 1008，宽高比约 1.883。示例画布 11.04 × 5.91 英寸。以下参数从重绘示例的画布量取。〔左、下、宽、高〕是相对整页的百分比，原点在左下角。
+
+面板 a 〔1.6%、3.7%、96.8%、92.5%〕  draw_scenarioFeedback，第 557 行，含 1 个附属轴。图元用 #181B1E 描边 0.71 pt、#181B1E 填充、#181B1E 描边 0.85 pt、#181B1E 实线 0.85 pt。
+
+附属轴定位摘录
+N227-a-axis1-detail1 〔63.36%、62.71%、33.78%、25.71%〕。图元用 #EBBBAF 填充面。
+
+字体和颜色
+测得的常用字号为 Arial 9.67 pt、Arial 9.01 pt、Arial 9.18 pt。基础轴线 0.73 pt。脚本图层中可见 #181B1E、#E1EED7、#F0F0F0、#FAE4D1、#FFE600、#DEF0FB、#FFF3CB、#C6E4FA。基础色板 #def0fb #e1eed7 #fff3cb #f0f0f0 #fae4d1 #c6e4fa。局部固定色以绘图函数为准。
+
+替换输入
+N227.py 以 configure(spec) 读取 _style，再由 render(spec, 数据目录) 绘图。每个顶层小写面板键独立读取，同一对象跨窗出现时保留来源引用。数组长度是生成的示例尺寸，换题时须连同标签、色键、刻度和误差一起更新。
+a  zones（对象，FJI、TZA、SAH、CAN、USA、KAZ、UZB … SDS），headings（5 项），intervals（3 项），base=Land cover，layer=Land system，inputs（4 项），cover=Suitability，model=Land model，method=Parameter calculation，link=Calibration data，wants（4 项），options（2 项），另有 2 个参数。
+
+必须核对
+模型层、实物层和数据层分别标注，核对连接方向。地理和情景分栏，回路外走。
+
+换数验收
+在输入副本中只改一个字段，重绘后核对对应面板、共用图例和统计量。不要把练习结果当作研究结论。
+
+交付可独立运行的源码、输入说明和矢量 SVG、PDF 及 300 dpi PNG。保留可编辑文字。使用示例数值时保留 DEMO DATA 标记。缺测位置按数据说明处理，不从参考图猜数。不要编造显著性或把原图当作绘图背景。
+python N227.py --write-example data.json
+python N227.py --data data.json --out figures --format svg pdf png --dpi 300
